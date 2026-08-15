@@ -261,15 +261,15 @@
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_182.png" />
   </channel>
   <channel id="ch_183">
-    <display-name>Markíza</display-name>
+    <display-name>Markíza HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_183.png" />
   </channel>
   <channel id="ch_184">
-    <display-name>JOJ+</display-name>
+    <display-name>JOJ PLUS HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_184.png" />
   </channel>
   <channel id="ch_185">
-    <display-name>JOJ</display-name>
+    <display-name>JOJ HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_185.png" />
   </channel>
   <channel id="ch_226">
