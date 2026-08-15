@@ -133,7 +133,7 @@
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_67.png" />
   </channel>
   <channel id="ch_68">
-    <display-name>TA3</display-name>
+    <display-name>TA3 HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_68.png" />
   </channel>
   <channel id="ch_72">
@@ -249,15 +249,15 @@
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_158.png" />
   </channel>
   <channel id="ch_180">
-    <display-name>Dvojka</display-name>
+    <display-name>Dvojka HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_180.png" />
   </channel>
   <channel id="ch_181">
-    <display-name>Jednotka</display-name>
+    <display-name>Jednotka HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_181.png" />
   </channel>
   <channel id="ch_182">
-    <display-name>TV Doma</display-name>
+    <display-name>TV Doma HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_182.png" />
   </channel>
   <channel id="ch_183">
@@ -289,7 +289,7 @@
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_357.png" />
   </channel>
   <channel id="ch_358">
-    <display-name>ČT art</display-name>
+    <display-name>ČT :D/art HD</display-name>
     <icon src="https://tvprogram.centrum.cz/static/images/channels/ch_358.png" />
   </channel>
   <channel id="ch_369">
