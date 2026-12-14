@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-14 04:54:36">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-14 22:07:37">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -435,28 +435,28 @@
     <desc lang="cs">SR (2026) (6 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261215055000 +0100" stop="20261215060000 +0100">
+  <programme channel="ch_619" start="20261215055000 +0100" stop="20261215055500 +0100">
     <title lang="cs">Zázračný miniateliér</title>
   </programme>
-  <programme channel="ch_619" start="20261215060000 +0100" stop="20261215061500 +0100">
+  <programme channel="ch_619" start="20261215055500 +0100" stop="20261215061000 +0100">
     <title lang="cs">Môj zvierací miláčik</title>
   </programme>
-  <programme channel="ch_619" start="20261215061500 +0100" stop="20261215062000 +0100">
+  <programme channel="ch_619" start="20261215061000 +0100" stop="20261215062000 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261215062000 +0100" stop="20261215063000 +0100">
+  <programme channel="ch_619" start="20261215062000 +0100" stop="20261215062500 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261215063000 +0100" stop="20261215064000 +0100">
+  <programme channel="ch_619" start="20261215062500 +0100" stop="20261215063500 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261215064000 +0100" stop="20261215064500 +0100">
+  <programme channel="ch_619" start="20261215063500 +0100" stop="20261215064500 +0100">
     <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_619" start="20261215064500 +0100" stop="20261215070000 +0100">
+  <programme channel="ch_619" start="20261215064500 +0100" stop="20261215065500 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
-  <programme channel="ch_619" start="20261215070000 +0100" stop="20261215073000 +0100">
+  <programme channel="ch_619" start="20261215065500 +0100" stop="20261215073000 +0100">
     <title lang="cs">Veselá farma: Predvianočný úlet</title>
   </programme>
   <programme channel="ch_619" start="20261215073000 +0100" stop="20261215080000 +0100">
@@ -474,10 +474,10 @@
   <programme channel="ch_619" start="20261215090000 +0100" stop="20261215095500 +0100">
     <title lang="cs">Regina</title>
   </programme>
-  <programme channel="ch_619" start="20261215095500 +0100" stop="20261215105500 +0100">
+  <programme channel="ch_619" start="20261215095500 +0100" stop="20261215110000 +0100">
     <title lang="cs">To je váš prípad, Šetaffy (1)</title>
   </programme>
-  <programme channel="ch_619" start="20261215105500 +0100" stop="20261215113000 +0100">
+  <programme channel="ch_619" start="20261215110000 +0100" stop="20261215113000 +0100">
     <title lang="cs">Po deviatich rokoch</title>
   </programme>
   <programme channel="ch_619" start="20261215113000 +0100" stop="20261215113500 +0100">
@@ -486,16 +486,16 @@
   <programme channel="ch_619" start="20261215113500 +0100" stop="20261215114500 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_619" start="20261215114500 +0100" stop="20261215115000 +0100">
+  <programme channel="ch_619" start="20261215114500 +0100" stop="20261215115500 +0100">
     <title lang="cs">Pa a Pi</title>
   </programme>
-  <programme channel="ch_619" start="20261215115000 +0100" stop="20261215120000 +0100">
+  <programme channel="ch_619" start="20261215115500 +0100" stop="20261215120000 +0100">
     <title lang="cs">Trpaslíci</title>
   </programme>
-  <programme channel="ch_619" start="20261215120000 +0100" stop="20261215121500 +0100">
+  <programme channel="ch_619" start="20261215120000 +0100" stop="20261215122000 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261215121500 +0100" stop="20261215123000 +0100">
+  <programme channel="ch_619" start="20261215122000 +0100" stop="20261215123000 +0100">
     <title lang="cs">Bežkopotulky</title>
   </programme>
   <programme channel="ch_619" start="20261215123000 +0100" stop="20261215143000 +0100">
@@ -528,10 +528,13 @@
   <programme channel="ch_619" start="20261215185000 +0100" stop="20261215190000 +0100">
     <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_619" start="20261215190000 +0100" stop="20261215192500 +0100">
+  <programme channel="ch_619" start="20261215190000 +0100" stop="20261215193000 +0100">
     <title lang="cs">Prvý sneh zimy</title>
   </programme>
   <programme channel="ch_619" start="20261215192500 +0100" stop="20261215194000 +0100">
+    <title lang="cs">Rodinka líšok a jazvecov</title>
+  </programme>
+  <programme channel="ch_619" start="20261215193000 +0100" stop="20261215194000 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
   <programme channel="ch_619" start="20261215194000 +0100" stop="20261215200000 +0100">
@@ -552,7 +555,7 @@
   <programme channel="ch_619" start="20261215220000 +0100" stop="20261215225500 +0100">
     <title lang="cs">David Lynch: Majster filmovej temnoty</title>
   </programme>
-  <programme channel="ch_619" start="20261215225500 +0100" stop="20261216000000 +0100">
+  <programme channel="ch_619" start="20261215225500 +0100" stop="20261216000100 +0100">
     <title lang="cs">Zrod fenoménu Čeľuste</title>
   </programme>
   <programme channel="ch_625" start="20261214000000 +0100" stop="20261214003000 +0100">
@@ -723,7 +726,7 @@
   <programme channel="ch_625" start="20261215033000 +0100" stop="20261215040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261215040000 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_625" start="20261215040000 +0100" stop="20261215050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20261215050000 +0100" stop="20261215053000 +0100">
@@ -941,7 +944,7 @@
   <programme channel="ch_621" start="20261215035000 +0100" stop="20261215045000 +0100">
     <title lang="cs">Som mama (18)</title>
   </programme>
-  <programme channel="ch_621" start="20261215045000 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_621" start="20261215045000 +0100" stop="20261215054000 +0100">
     <title lang="cs">Noviny TV JOJ</title>
   </programme>
   <programme channel="ch_621" start="20261215054000 +0100" stop="20261215061500 +0100">
@@ -1083,7 +1086,7 @@ Po niekoľkých vášnivých tajných návštevách u Leny si Doug uvedomí, že
   <programme channel="ch_620" start="20261215034000 +0100" stop="20261215042500 +0100">
     <title lang="cs">Nové bývanie</title>
   </programme>
-  <programme channel="ch_620" start="20261215042500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_620" start="20261215042500 +0100" stop="20261215051500 +0100">
     <title lang="cs">Nová záhrada</title>
   </programme>
   <programme channel="ch_620" start="20261215051500 +0100" stop="20261215055000 +0100">
@@ -1226,7 +1229,7 @@ Po niekoľkých vášnivých tajných návštevách u Leny si Doug uvedomí, že
   <programme channel="ch_624" start="20261215043000 +0100" stop="20261215045000 +0100">
     <title lang="cs">Prvé oddelenie</title>
   </programme>
-  <programme channel="ch_624" start="20261215045000 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_624" start="20261215045000 +0100" stop="20261215082000 +0100">
     <title lang="cs">Policajti v akcii</title>
   </programme>
   <programme channel="ch_624" start="20261215082000 +0100" stop="20261215094500 +0100">
@@ -1373,7 +1376,7 @@ Po niekoľkých vášnivých tajných návštevách u Leny si Doug uvedomí, že
   <programme channel="ch_578" start="20261215040500 +0100" stop="20261215042500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_578" start="20261215042500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_578" start="20261215042500 +0100" stop="20261215050000 +0100">
     <title lang="cs">Noviny</title>
   </programme>
   <programme channel="ch_578" start="20261215050000 +0100" stop="20261215053500 +0100">
@@ -1493,7 +1496,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_622" start="20261215023000 +0100" stop="20261215035500 +0100">
     <title lang="cs">Kto rozsvieti Vianoce?</title>
   </programme>
-  <programme channel="ch_622" start="20261215035500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_622" start="20261215035500 +0100" stop="20261215062000 +0100">
     <title lang="cs">Tristan a Izolda</title>
   </programme>
   <programme channel="ch_622" start="20261215062000 +0100" stop="20261215075500 +0100">
@@ -1804,7 +1807,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_589" start="20261215033000 +0100" stop="20261215041500 +0100">
     <title lang="cs">Tajné nacistické základny (3)</title>
   </programme>
-  <programme channel="ch_589" start="20261215041500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_589" start="20261215041500 +0100" stop="20261215060000 +0100">
     <title lang="cs">Roswellská nehoda UFO</title>
   </programme>
   <programme channel="ch_589" start="20261215060000 +0100" stop="20261215070000 +0100">
@@ -1969,7 +1972,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_567" start="20261215034500 +0100" stop="20261215043500 +0100">
     <title lang="cs">Špatný nebo dobrý nacista?</title>
   </programme>
-  <programme channel="ch_567" start="20261215043500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_567" start="20261215043500 +0100" stop="20261215050500 +0100">
     <title lang="cs">Síla přírodních katastrof (4)</title>
   </programme>
   <programme channel="ch_567" start="20261215050500 +0100" stop="20261215060500 +0100">
@@ -2101,7 +2104,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_623" start="20261215031500 +0100" stop="20261215035500 +0100">
     <title lang="cs">Susedské prípady</title>
   </programme>
-  <programme channel="ch_623" start="20261215035500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_623" start="20261215035500 +0100" stop="20261215050000 +0100">
     <title lang="cs">Rodinné prípady</title>
   </programme>
   <programme channel="ch_623" start="20261215050000 +0100" stop="20261215060000 +0100">
@@ -2269,7 +2272,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_618" start="20261215041500 +0100" stop="20261215045500 +0100">
     <title lang="cs">Adela show</title>
   </programme>
-  <programme channel="ch_618" start="20261215045500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_618" start="20261215045500 +0100" stop="20261215054500 +0100">
     <title lang="cs">Oteckovia (7)</title>
   </programme>
   <programme channel="ch_618" start="20261215054500 +0100" stop="20261215063500 +0100">
@@ -2453,7 +2456,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_617" start="20261215023000 +0100" stop="20261215042000 +0100">
     <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_617" start="20261215042000 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_617" start="20261215042000 +0100" stop="20261215060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261215060000 +0100" stop="20261215065500 +0100">
@@ -2612,7 +2615,7 @@ Ráno sa sa Morelovci zobudia s obrovským problémom. Ich telá a duše podstú
   <programme channel="ch_651" start="20261215040500 +0100" stop="20261215045500 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261215045500 +0100" stop="20261215045900 +0100">
+  <programme channel="ch_651" start="20261215045500 +0100" stop="20261215060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261215060000 +0100" stop="20261215071000 +0100">
