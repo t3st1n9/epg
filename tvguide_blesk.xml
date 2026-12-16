@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-16 07:42:00">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-16 18:27:20">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -365,31 +365,14 @@
   <programme channel="ch_619" start="20261216201000 +0100" stop="20261216210500 +0100">
     <title lang="cs">Vianoce v divočine</title>
   </programme>
-  <programme channel="ch_619" start="20261216210000 +0100" stop="20261216215500 +0100">
-    <title lang="cs">Náboženstvo a móda</title>
-  </programme>
   <programme channel="ch_619" start="20261216210500 +0100" stop="20261216220000 +0100">
     <title lang="cs">Náboženstvo a móda</title>
-  </programme>
-  <programme channel="ch_619" start="20261216215500 +0100" stop="20261216224500 +0100">
-    <title lang="cs">Do kríža</title>
   </programme>
   <programme channel="ch_619" start="20261216220000 +0100" stop="20261216225500 +0100">
     <title lang="cs">Do kríža</title>
   </programme>
-  <programme channel="ch_619" start="20261216224500 +0100" stop="20261217000200 +0100">
-    <title lang="cs">Edvard Munch - Výkrik života</title>
-  </programme>
   <programme channel="ch_619" start="20261216225500 +0100" stop="20261217000800 +0100">
     <title lang="cs">Edvard Munch - Výkrik života</title>
-  </programme>
-  <programme channel="ch_619" start="20261217000200 +0100" stop="20261217000400 +0100">
-    <title lang="cs">Hymna SR</title>
-  </programme>
-  <programme channel="ch_619" start="20261217000400 +0100" stop="20261217005500 +0100">
-    <title lang="cs">Správy</title>
-    <desc lang="cs">SR (2026) (50 min)</desc>
-    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_619" start="20261217000800 +0100" stop="20261217001000 +0100">
     <title lang="cs">Hymna SR</title>
@@ -416,10 +399,10 @@
   <programme channel="ch_619" start="20261217062500 +0100" stop="20261217063000 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261217063000 +0100" stop="20261217064000 +0100">
+  <programme channel="ch_619" start="20261217063000 +0100" stop="20261217064500 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261217064000 +0100" stop="20261217065000 +0100">
+  <programme channel="ch_619" start="20261217064500 +0100" stop="20261217065000 +0100">
     <title lang="cs">Bluey</title>
   </programme>
   <programme channel="ch_619" start="20261217065000 +0100" stop="20261217070000 +0100">
@@ -449,25 +432,25 @@
   <programme channel="ch_619" start="20261217105000 +0100" stop="20261217113000 +0100">
     <title lang="cs">Ako sa neoženiť</title>
   </programme>
-  <programme channel="ch_619" start="20261217113000 +0100" stop="20261217114000 +0100">
+  <programme channel="ch_619" start="20261217113000 +0100" stop="20261217114500 +0100">
     <title lang="cs">Obedníček</title>
   </programme>
-  <programme channel="ch_619" start="20261217114000 +0100" stop="20261217114500 +0100">
+  <programme channel="ch_619" start="20261217114500 +0100" stop="20261217115000 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_619" start="20261217114500 +0100" stop="20261217120000 +0100">
+  <programme channel="ch_619" start="20261217115000 +0100" stop="20261217120500 +0100">
     <title lang="cs">Pa a Pi</title>
   </programme>
-  <programme channel="ch_619" start="20261217120000 +0100" stop="20261217123000 +0100">
+  <programme channel="ch_619" start="20261217120500 +0100" stop="20261217122500 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261217123000 +0100" stop="20261217141500 +0100">
+  <programme channel="ch_619" start="20261217122500 +0100" stop="20261217141000 +0100">
     <title lang="cs">Jablonka</title>
   </programme>
-  <programme channel="ch_619" start="20261217141500 +0100" stop="20261217151000 +0100">
+  <programme channel="ch_619" start="20261217141000 +0100" stop="20261217150500 +0100">
     <title lang="cs">Náboženstvo a móda</title>
   </programme>
-  <programme channel="ch_619" start="20261217151000 +0100" stop="20261217160000 +0100">
+  <programme channel="ch_619" start="20261217150500 +0100" stop="20261217160000 +0100">
     <title lang="cs">Vianoce v divočine</title>
   </programme>
   <programme channel="ch_619" start="20261217160000 +0100" stop="20261217163000 +0100">
@@ -479,10 +462,13 @@
   <programme channel="ch_619" start="20261217173000 +0100" stop="20261217183000 +0100">
     <title lang="cs">František, pápež plný prekvapení</title>
   </programme>
-  <programme channel="ch_619" start="20261217183000 +0100" stop="20261217184000 +0100">
+  <programme channel="ch_619" start="20261217183000 +0100" stop="20261217184500 +0100">
     <title lang="cs">Večerníček</title>
   </programme>
   <programme channel="ch_619" start="20261217184000 +0100" stop="20261217185000 +0100">
+    <title lang="cs">Medvedík Pompon</title>
+  </programme>
+  <programme channel="ch_619" start="20261217184500 +0100" stop="20261217185000 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
   <programme channel="ch_619" start="20261217185000 +0100" stop="20261217190000 +0100">
@@ -506,13 +492,19 @@
   <programme channel="ch_619" start="20261217201000 +0100" stop="20261217203500 +0100">
     <title lang="cs">Moja diagnóza</title>
   </programme>
-  <programme channel="ch_619" start="20261217203500 +0100" stop="20261217215500 +0100">
+  <programme channel="ch_619" start="20261217203500 +0100" stop="20261217221000 +0100">
     <title lang="cs">MEDIFUTURA</title>
   </programme>
   <programme channel="ch_619" start="20261217215500 +0100" stop="20261217225000 +0100">
     <title lang="cs">Steven Spielberg: Filmár s dušou dieťaťa</title>
   </programme>
+  <programme channel="ch_619" start="20261217221000 +0100" stop="20261217230500 +0100">
+    <title lang="cs">Steven Spielberg: Filmár s dušou dieťaťa</title>
+  </programme>
   <programme channel="ch_619" start="20261217225000 +0100" stop="20261217234500 +0100">
+    <title lang="cs">Zrod fenoménu Indiana Jones</title>
+  </programme>
+  <programme channel="ch_619" start="20261217230500 +0100" stop="20261218000000 +0100">
     <title lang="cs">Zrod fenoménu Indiana Jones</title>
   </programme>
   <programme channel="ch_619" start="20261217234500 +0100" stop="20261218001500 +0100">
@@ -683,7 +675,7 @@
   <programme channel="ch_625" start="20261217033000 +0100" stop="20261217040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261217040000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_625" start="20261217040000 +0100" stop="20261217050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20261217050000 +0100" stop="20261217053000 +0100">
@@ -907,7 +899,7 @@ V každej časti uvidíme dva samostatné príbehy s ľúbostnou alebo humorne l
   <programme channel="ch_621" start="20261217035500 +0100" stop="20261217045500 +0100">
     <title lang="cs">Inkognito</title>
   </programme>
-  <programme channel="ch_621" start="20261217045500 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_621" start="20261217045500 +0100" stop="20261217054500 +0100">
     <title lang="cs">Noviny TV JOJ</title>
   </programme>
   <programme channel="ch_621" start="20261217054500 +0100" stop="20261217061500 +0100">
@@ -1055,7 +1047,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_620" start="20261217033500 +0100" stop="20261217042500 +0100">
     <title lang="cs">Nové bývanie</title>
   </programme>
-  <programme channel="ch_620" start="20261217042500 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_620" start="20261217042500 +0100" stop="20261217051500 +0100">
     <title lang="cs">Nová záhrada</title>
   </programme>
   <programme channel="ch_620" start="20261217051500 +0100" stop="20261217055500 +0100">
@@ -1189,6 +1181,8 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   </programme>
   <programme channel="ch_624" start="20261217024500 +0100" stop="20261217032500 +0100">
     <title lang="cs">Myšlienky vraha (8)</title>
+    <desc lang="cs">Vo Phoenixe uniesli dvoch mužov. Jedného našli mŕtveho so známkami krutého mučenia. Prípad musia prevziať agenti z profilového tímu FBI.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_624" start="20261217032500 +0100" stop="20261217040500 +0100">
     <title lang="cs">Vraždy cez sviatky (3)</title>
@@ -1199,7 +1193,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_624" start="20261217043000 +0100" stop="20261217045500 +0100">
     <title lang="cs">Prvé oddelenie</title>
   </programme>
-  <programme channel="ch_624" start="20261217045500 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_624" start="20261217045500 +0100" stop="20261217082000 +0100">
     <title lang="cs">Policajti v akcii</title>
   </programme>
   <programme channel="ch_624" start="20261217082000 +0100" stop="20261217094500 +0100">
@@ -1343,7 +1337,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_578" start="20261217040500 +0100" stop="20261217042500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_578" start="20261217042500 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_578" start="20261217042500 +0100" stop="20261217050000 +0100">
     <title lang="cs">Noviny</title>
   </programme>
   <programme channel="ch_578" start="20261217050000 +0100" stop="20261217053500 +0100">
@@ -1463,7 +1457,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_622" start="20261217025000 +0100" stop="20261217041000 +0100">
     <title lang="cs">Láska, lži a vražda</title>
   </programme>
-  <programme channel="ch_622" start="20261217041000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_622" start="20261217041000 +0100" stop="20261217061500 +0100">
     <title lang="cs">Bež, chlapče, bež</title>
   </programme>
   <programme channel="ch_622" start="20261217061500 +0100" stop="20261217074500 +0100">
@@ -1775,7 +1769,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_589" start="20261217034000 +0100" stop="20261217042000 +0100">
     <title lang="cs">Tajné nacistické základny (5)</title>
   </programme>
-  <programme channel="ch_589" start="20261217042000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_589" start="20261217042000 +0100" stop="20261217060000 +0100">
     <title lang="cs">Magnát Onassis</title>
   </programme>
   <programme channel="ch_589" start="20261217060000 +0100" stop="20261217065500 +0100">
@@ -1938,7 +1932,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_567" start="20261217034500 +0100" stop="20261217044000 +0100">
     <title lang="cs">1916: Jutská námořní bitva</title>
   </programme>
-  <programme channel="ch_567" start="20261217044000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_567" start="20261217044000 +0100" stop="20261217051000 +0100">
     <title lang="cs">Síla přírodních katastrof (6)</title>
   </programme>
   <programme channel="ch_567" start="20261217051000 +0100" stop="20261217060500 +0100">
@@ -2078,7 +2072,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_623" start="20261217025500 +0100" stop="20261217034000 +0100">
     <title lang="cs">Susedské prípady</title>
   </programme>
-  <programme channel="ch_623" start="20261217034000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_623" start="20261217034000 +0100" stop="20261217050000 +0100">
     <title lang="cs">Rodinné prípady</title>
   </programme>
   <programme channel="ch_623" start="20261217050000 +0100" stop="20261217060000 +0100">
@@ -2252,7 +2246,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_618" start="20261217040500 +0100" stop="20261217045000 +0100">
     <title lang="cs">Adela show</title>
   </programme>
-  <programme channel="ch_618" start="20261217045000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_618" start="20261217045000 +0100" stop="20261217054000 +0100">
     <title lang="cs">Oteckovia (9)</title>
   </programme>
   <programme channel="ch_618" start="20261217054000 +0100" stop="20261217063000 +0100">
@@ -2439,7 +2433,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_617" start="20261217035000 +0100" stop="20261217044500 +0100">
     <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_617" start="20261217044500 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_617" start="20261217044500 +0100" stop="20261217060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261217060000 +0100" stop="20261217070000 +0100">
@@ -2601,7 +2595,7 @@ U Josého Dusíka (ROMAN LUKNÁR) v krčme Café Bar Riviéra sa zjavuje tatrans
   <programme channel="ch_651" start="20261217035500 +0100" stop="20261217045000 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261217045000 +0100" stop="20261217045900 +0100">
+  <programme channel="ch_651" start="20261217045000 +0100" stop="20261217060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261217060000 +0100" stop="20261217071000 +0100">
