@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-17 13:46:46">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-17 18:42:29">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -397,10 +397,10 @@
   <programme channel="ch_619" start="20261218060000 +0100" stop="20261218061500 +0100">
     <title lang="cs">Môj zvierací miláčik</title>
   </programme>
-  <programme channel="ch_619" start="20261218061500 +0100" stop="20261218062000 +0100">
+  <programme channel="ch_619" start="20261218061500 +0100" stop="20261218062500 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261218062000 +0100" stop="20261218063000 +0100">
+  <programme channel="ch_619" start="20261218062500 +0100" stop="20261218063000 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
   <programme channel="ch_619" start="20261218063000 +0100" stop="20261218064000 +0100">
@@ -427,19 +427,19 @@
   <programme channel="ch_619" start="20261218090000 +0100" stop="20261218095500 +0100">
     <title lang="cs">Regina</title>
   </programme>
-  <programme channel="ch_619" start="20261218095500 +0100" stop="20261218105500 +0100">
+  <programme channel="ch_619" start="20261218095500 +0100" stop="20261218110000 +0100">
     <title lang="cs">To je váš prípad, Šetaffy (4)</title>
   </programme>
-  <programme channel="ch_619" start="20261218105500 +0100" stop="20261218113500 +0100">
+  <programme channel="ch_619" start="20261218110000 +0100" stop="20261218113500 +0100">
     <title lang="cs">Aktovky</title>
   </programme>
   <programme channel="ch_619" start="20261218113500 +0100" stop="20261218114500 +0100">
     <title lang="cs">Obedníček</title>
   </programme>
-  <programme channel="ch_619" start="20261218114500 +0100" stop="20261218115000 +0100">
+  <programme channel="ch_619" start="20261218114500 +0100" stop="20261218115500 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_619" start="20261218115000 +0100" stop="20261218120000 +0100">
+  <programme channel="ch_619" start="20261218115500 +0100" stop="20261218120000 +0100">
     <title lang="cs">Trpaslíci</title>
   </programme>
   <programme channel="ch_619" start="20261218120000 +0100" stop="20261218123000 +0100">
@@ -448,22 +448,22 @@
   <programme channel="ch_619" start="20261218123000 +0100" stop="20261218132000 +0100">
     <title lang="cs">O dievčine Rozprávočke</title>
   </programme>
-  <programme channel="ch_619" start="20261218132000 +0100" stop="20261218134500 +0100">
+  <programme channel="ch_619" start="20261218132000 +0100" stop="20261218135000 +0100">
     <title lang="cs">Babka a dedko čarujú</title>
   </programme>
-  <programme channel="ch_619" start="20261218134500 +0100" stop="20261218141000 +0100">
+  <programme channel="ch_619" start="20261218135000 +0100" stop="20261218141500 +0100">
     <title lang="cs">Čo budeme robiť</title>
   </programme>
-  <programme channel="ch_619" start="20261218141000 +0100" stop="20261218150500 +0100">
+  <programme channel="ch_619" start="20261218141500 +0100" stop="20261218150500 +0100">
     <title lang="cs">Múú! Impozantné rohy (3)</title>
   </programme>
-  <programme channel="ch_619" start="20261218150500 +0100" stop="20261218160000 +0100">
+  <programme channel="ch_619" start="20261218150500 +0100" stop="20261218155500 +0100">
     <title lang="cs">Múú! Impozantné rohy (4)</title>
   </programme>
-  <programme channel="ch_619" start="20261218160000 +0100" stop="20261218162000 +0100">
+  <programme channel="ch_619" start="20261218155500 +0100" stop="20261218162500 +0100">
     <title lang="cs">V karavane po Poľsku (8)</title>
   </programme>
-  <programme channel="ch_619" start="20261218162000 +0100" stop="20261218164000 +0100">
+  <programme channel="ch_619" start="20261218162500 +0100" stop="20261218164000 +0100">
     <title lang="cs">Na domácej pôde</title>
   </programme>
   <programme channel="ch_619" start="20261218164000 +0100" stop="20261218170500 +0100">
@@ -487,8 +487,11 @@
   <programme channel="ch_619" start="20261218184000 +0100" stop="20261218184500 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_619" start="20261218184500 +0100" stop="20261218190000 +0100">
+  <programme channel="ch_619" start="20261218184500 +0100" stop="20261218185500 +0100">
     <title lang="cs">Bluey</title>
+  </programme>
+  <programme channel="ch_619" start="20261218185500 +0100" stop="20261218192000 +0100">
+    <title lang="cs">Tabby McTat</title>
   </programme>
   <programme channel="ch_619" start="20261218190000 +0100" stop="20261218192000 +0100">
     <title lang="cs">Tabby McTat</title>
@@ -508,13 +511,16 @@
   <programme channel="ch_619" start="20261218200000 +0100" stop="20261218203000 +0100">
     <title lang="cs">Veľké činy malých hrdinov</title>
   </programme>
-  <programme channel="ch_619" start="20261218203000 +0100" stop="20261218220000 +0100">
+  <programme channel="ch_619" start="20261218203000 +0100" stop="20261218220500 +0100">
     <title lang="cs">Bílá paní</title>
   </programme>
   <programme channel="ch_619" start="20261218220000 +0100" stop="20261218230500 +0100">
     <title lang="cs">Medzi nami s Katou Martinkovou</title>
   </programme>
-  <programme channel="ch_619" start="20261218230500 +0100" stop="20261219000000 +0100">
+  <programme channel="ch_619" start="20261218220500 +0100" stop="20261218230500 +0100">
+    <title lang="cs">Medzi nami s Katou Martinkovou</title>
+  </programme>
+  <programme channel="ch_619" start="20261218230500 +0100" stop="20261219000300 +0100">
     <title lang="cs">František, pápež plný prekvapení</title>
   </programme>
   <programme channel="ch_625" start="20261217003000 +0100" stop="20261217010000 +0100">
