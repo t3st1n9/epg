@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-18 07:22:25">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-18 14:16:43">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -435,22 +435,11 @@
   <programme channel="ch_619" start="20261218203000 +0100" stop="20261218220500 +0100">
     <title lang="cs">Bílá paní</title>
   </programme>
-  <programme channel="ch_619" start="20261218220000 +0100" stop="20261218230500 +0100">
-    <title lang="cs">Medzi nami s Katou Martinkovou</title>
-  </programme>
   <programme channel="ch_619" start="20261218220500 +0100" stop="20261218230500 +0100">
     <title lang="cs">Medzi nami s Katou Martinkovou</title>
   </programme>
   <programme channel="ch_619" start="20261218230500 +0100" stop="20261219000300 +0100">
     <title lang="cs">František, pápež plný prekvapení</title>
-  </programme>
-  <programme channel="ch_619" start="20261219000000 +0100" stop="20261219000200 +0100">
-    <title lang="cs">Hymna SR</title>
-  </programme>
-  <programme channel="ch_619" start="20261219000200 +0100" stop="20261219005000 +0100">
-    <title lang="cs">Správy</title>
-    <desc lang="cs">SR (2026) (50 min)</desc>
-    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_619" start="20261219000300 +0100" stop="20261219000500 +0100">
     <title lang="cs">Hymna SR</title>
@@ -708,7 +697,7 @@
   <programme channel="ch_625" start="20261219033000 +0100" stop="20261219040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261219040000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_625" start="20261219040000 +0100" stop="20261219050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20261219050000 +0100" stop="20261219053000 +0100">
@@ -923,7 +912,7 @@
   <programme channel="ch_621" start="20261219033500 +0100" stop="20261219044000 +0100">
     <title lang="cs">Divoké kone (20)</title>
   </programme>
-  <programme channel="ch_621" start="20261219044000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_621" start="20261219044000 +0100" stop="20261219051000 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_621" start="20261219051000 +0100" stop="20261219060000 +0100">
@@ -1061,7 +1050,7 @@
   <programme channel="ch_620" start="20261219032500 +0100" stop="20261219041500 +0100">
     <title lang="cs">Nové bývanie</title>
   </programme>
-  <programme channel="ch_620" start="20261219041500 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_620" start="20261219041500 +0100" stop="20261219050000 +0100">
     <title lang="cs">Nová záhrada</title>
   </programme>
   <programme channel="ch_620" start="20261219050000 +0100" stop="20261219060000 +0100">
@@ -1192,6 +1181,8 @@
   </programme>
   <programme channel="ch_624" start="20261219025000 +0100" stop="20261219033500 +0100">
     <title lang="cs">Podviedol ma milionár (3)</title>
+    <desc lang="cs">Pri pátraní po podvodníkoch na Cypre sa okradnutá Britka ocitne v životnom nebezpečenstve a gang ju unesie. Čerstvo rozvedenú ženu počas búrlivého dovolenkového romániku na Cypre okradnú o životné úspory. Sama sa pustí do nebezpečnej hry. Na vlastnú päsť sa pokúša vypátrať podvodníka, jeho komplicov a jeho predchádzajúce obete – ďalšie okradnuté ženy. Ocitne sa však v ohrození života a podvodník Niko ju so zbraňou v ruku odvlečie na jeho vzdialenú farmu, Pomaly sa odhaľujú praktiky medzinárodného gangu. Čerstvo rozvedená Emma sníva o novom začiatku. Na Cypre spozná atraktívneho majiteľa hotela Nika a vrhne sa do vášnivého romániku s milionárom. Čoskoro sa však krásne ľúbostné dobrodružstvo zmení na desivú nočnú moru. Emma Waltersová sníva o novom začiatku. Nedávno sa rozviedla a márne sa snaží zmieriť so svojou dospelou dcérou Susie. Urobí drastické rozhodnutie, utečie z Anglicka a odcestuje si oddýchnuť na Cyprus. Na rajskom ostrove sa Emma zoznámi s bohatým hotelierom Nikom Angelim, a prežíva vášnivý dovolenkový ľúbostný vzťah. Niko má však skryté plány a čoskoro sa skvelé dobrodružstvo lásky zmení na desivú nočnú moru. Keď Emma zistí, že nápadník ju podviedol a pripravil o celoživotné úspory, požiada svojho bývalého manžela Petea, aby jej pomohol peniaze zachrániť.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_624" start="20261219033500 +0100" stop="20261219041500 +0100">
     <title lang="cs">Podviedol ma milionár (4)</title>
@@ -1199,7 +1190,7 @@
   <programme channel="ch_624" start="20261219041500 +0100" stop="20261219044000 +0100">
     <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_624" start="20261219044000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_624" start="20261219044000 +0100" stop="20261219055500 +0100">
     <title lang="cs">Extrémne prípady</title>
   </programme>
   <programme channel="ch_624" start="20261219055500 +0100" stop="20261219082000 +0100">
@@ -1331,7 +1322,7 @@
   <programme channel="ch_578" start="20261219040500 +0100" stop="20261219045500 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_578" start="20261219045500 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_578" start="20261219045500 +0100" stop="20261219051500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_578" start="20261219051500 +0100" stop="20261219055000 +0100">
@@ -1440,7 +1431,7 @@ Za všetkým stojí zločinecký boss Silvio (HARVEY KEITEL). Ten využíva svoj
 Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou, drogovým dílerom Marcom (ANDREA GAROLAFO) a jeho poskokom Wiry Teenom (GIULIANO LOGOS), svojím starým drogovým životom a podsvetím.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20261219032000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_622" start="20261219032000 +0100" stop="20261219061000 +0100">
     <title lang="cs">Posledná hranica</title>
   </programme>
   <programme channel="ch_622" start="20261219061000 +0100" stop="20261219075000 +0100">
@@ -1757,7 +1748,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_589" start="20261219034000 +0100" stop="20261219044000 +0100">
     <title lang="cs">Triády: Čínská mafie dobývá svět (1)</title>
   </programme>
-  <programme channel="ch_589" start="20261219044000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_589" start="20261219044000 +0100" stop="20261219060000 +0100">
     <title lang="cs">Napoleon v exilu</title>
   </programme>
   <programme channel="ch_589" start="20261219060000 +0100" stop="20261219070000 +0100">
@@ -1920,7 +1911,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_567" start="20261219033500 +0100" stop="20261219041500 +0100">
     <title lang="cs">Tajné nacistické základny (1)</title>
   </programme>
-  <programme channel="ch_567" start="20261219041500 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_567" start="20261219041500 +0100" stop="20261219051000 +0100">
     <title lang="cs">Churchill, Roosevelt a Stalin: Nedosažitelný mír</title>
   </programme>
   <programme channel="ch_567" start="20261219051000 +0100" stop="20261219054000 +0100">
@@ -2063,7 +2054,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
     <desc lang="cs">Antoine, starý mládenec a milovník rozlúčok so slobodou, získa nových spolubývajúcich – Jeanne a jej dve deti. Antoine (Arnaud Ducret) je štyridsaťročný slobodný muž, ktorý si naplno užíva bezstarostný život bez záväzkov. Na druhej strane mu však začínajú chýbať peniaze, a tak sa rozhodne prenajať voľnú izbu vo svojom byte. Spočiatku sa zdá, že všetko pôjde hladko – o spolubývanie prejaví záujem jeho kamarát. Ten však napokon musí na dlhší čas odísť za prácou do zahraničia. Sľúbi však, že za seba nájde náhradu. Krátko nato príde Antoinovi správa, že namiesto kamaráta sa k nemu nasťahuje Jeanne (Louise Bourgoin). Žena? V Antoinovom byte nikdy žiadna žena nezostala dlhšie než jednu noc. Každá odišla najneskôr ráno a presne tak mu to vyhovovalo. Hoci má z novej spolubývajúcej zmiešané pocity, finančné problémy ho prinútia súhlasiť. Čoskoro však zistí, že situácia má ešte jeden háčik. Jeanne je síce sympatická a príťažlivá žena, no zároveň slobodná matka dvoch malých detí. Antoine sa tak zo dňa na deň ocitá v domácnosti plnej chaosu, detského smiechu, nečakaných komplikácií a nových výziev. To, čo malo byť len obyčajným prenájmom izby, sa postupne mení na dobrodružstvo, ktoré mu obráti život naruby a prinúti ho prehodnotiť svoje predstavy o láske, rodine a zodpovednosti.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261219043000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_623" start="20261219043000 +0100" stop="20261219051000 +0100">
     <title lang="cs">Susedské prípady</title>
   </programme>
   <programme channel="ch_623" start="20261219051000 +0100" stop="20261219060000 +0100">
@@ -2231,7 +2222,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_618" start="20261219034000 +0100" stop="20261219041000 +0100">
     <title lang="cs">Smotánka</title>
   </programme>
-  <programme channel="ch_618" start="20261219041000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_618" start="20261219041000 +0100" stop="20261219051000 +0100">
     <title lang="cs">Adela show</title>
   </programme>
   <programme channel="ch_618" start="20261219051000 +0100" stop="20261219060000 +0100">
@@ -2401,7 +2392,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
     <desc lang="cs">Stres sa najlepšie odbúrava smiechom. Hovorí sa, že naozaj najlepší je ten škodoradostný. Preto ani dnes si nenechajte ujsť smiechoty - komické situácie zachytené domácim videom. Aj dnešným večerom vás bude sprevádzať Vilo Rozboril.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_617" start="20261219045000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_617" start="20261219045000 +0100" stop="20261219060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261219060000 +0100" stop="20261219064500 +0100">
@@ -2557,7 +2548,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_651" start="20261219035000 +0100" stop="20261219045000 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261219045000 +0100" stop="20261219045900 +0100">
+  <programme channel="ch_651" start="20261219045000 +0100" stop="20261219060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261219060000 +0100" stop="20261219070000 +0100">
