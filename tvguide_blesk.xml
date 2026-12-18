@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-18 14:16:43">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-18 19:03:39">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -454,46 +454,49 @@
     <desc lang="cs">SR (2026) (6 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261219060500 +0100" stop="20261219063000 +0100">
+  <programme channel="ch_619" start="20261219055500 +0100" stop="20261219062000 +0100">
     <title lang="cs">Od východu na východ</title>
   </programme>
-  <programme channel="ch_619" start="20261219063000 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Od východu na východ</title>
-  </programme>
-  <programme channel="ch_619" start="20261219070000 +0100" stop="20261219071000 +0100">
+  <programme channel="ch_619" start="20261219062000 +0100" stop="20261219063500 +0100">
     <title lang="cs">Komu sa nelení, tomu sa zelení</title>
   </programme>
-  <programme channel="ch_619" start="20261219071000 +0100" stop="20261219073000 +0100">
+  <programme channel="ch_619" start="20261219063500 +0100" stop="20261219065000 +0100">
     <title lang="cs">Herbárium</title>
+  </programme>
+  <programme channel="ch_619" start="20261219065000 +0100" stop="20261219073000 +0100">
+    <title lang="cs">Autosalón</title>
   </programme>
   <programme channel="ch_619" start="20261219073000 +0100" stop="20261219080000 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261219080000 +0100" stop="20261219083000 +0100">
+  <programme channel="ch_619" start="20261219080000 +0100" stop="20261219082500 +0100">
     <title lang="cs">Prírodné divy Bielych Karpát</title>
   </programme>
-  <programme channel="ch_619" start="20261219083000 +0100" stop="20261219091500 +0100">
+  <programme channel="ch_619" start="20261219082500 +0100" stop="20261219091500 +0100">
     <title lang="cs">Po Dunaji s Joannou Lumleyovou (1)</title>
   </programme>
   <programme channel="ch_619" start="20261219091500 +0100" stop="20261219100000 +0100">
     <title lang="cs">Po Dunaji s Joannou Lumleyovou (2)</title>
   </programme>
-  <programme channel="ch_619" start="20261219100000 +0100" stop="20261219105500 +0100">
+  <programme channel="ch_619" start="20261219100000 +0100" stop="20261219105000 +0100">
     <title lang="cs">Kľúče od hradov a zámkov (1)</title>
   </programme>
-  <programme channel="ch_619" start="20261219105500 +0100" stop="20261219115000 +0100">
+  <programme channel="ch_619" start="20261219105000 +0100" stop="20261219114500 +0100">
     <title lang="cs">Kľúče od hradov a zámkov (2)</title>
   </programme>
-  <programme channel="ch_619" start="20261219115000 +0100" stop="20261219131500 +0100">
+  <programme channel="ch_619" start="20261219114500 +0100" stop="20261219131500 +0100">
     <title lang="cs">Zbojník Jurko</title>
   </programme>
-  <programme channel="ch_619" start="20261219131500 +0100" stop="20261219145500 +0100">
+  <programme channel="ch_619" start="20261219131500 +0100" stop="20261219145000 +0100">
     <title lang="cs">Knieža</title>
   </programme>
-  <programme channel="ch_619" start="20261219145500 +0100" stop="20261219162500 +0100">
+  <programme channel="ch_619" start="20261219145000 +0100" stop="20261219162000 +0100">
     <title lang="cs">Človečina</title>
   </programme>
-  <programme channel="ch_619" start="20261219162500 +0100" stop="20261219172500 +0100">
+  <programme channel="ch_619" start="20261219162000 +0100" stop="20261219172000 +0100">
+    <title lang="cs">Textári</title>
+  </programme>
+  <programme channel="ch_619" start="20261219172000 +0100" stop="20261219183000 +0100">
     <title lang="cs">Textári</title>
   </programme>
   <programme channel="ch_619" start="20261219172500 +0100" stop="20261219183000 +0100">
@@ -502,7 +505,7 @@
   <programme channel="ch_619" start="20261219183000 +0100" stop="20261219184000 +0100">
     <title lang="cs">Večerníček</title>
   </programme>
-  <programme channel="ch_619" start="20261219184000 +0100" stop="20261219184500 +0100">
+  <programme channel="ch_619" start="20261219184000 +0100" stop="20261219185000 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
   <programme channel="ch_619" start="20261219184500 +0100" stop="20261219185000 +0100">
@@ -511,13 +514,28 @@
   <programme channel="ch_619" start="20261219185000 +0100" stop="20261219190000 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
+  <programme channel="ch_619" start="20261219185000 +0100" stop="20261219185500 +0100">
+    <title lang="cs">Bluey</title>
+  </programme>
+  <programme channel="ch_619" start="20261219185500 +0100" stop="20261219191000 +0100">
+    <title lang="cs">Paddington a jeho dobrodružstvá</title>
+  </programme>
   <programme channel="ch_619" start="20261219190000 +0100" stop="20261219192500 +0100">
+    <title lang="cs">O päť dní budú Vianoce</title>
+  </programme>
+  <programme channel="ch_619" start="20261219191000 +0100" stop="20261219193000 +0100">
     <title lang="cs">O päť dní budú Vianoce</title>
   </programme>
   <programme channel="ch_619" start="20261219192500 +0100" stop="20261219193500 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
+  <programme channel="ch_619" start="20261219193000 +0100" stop="20261219194000 +0100">
+    <title lang="cs">Rodinka líšok a jazvecov</title>
+  </programme>
   <programme channel="ch_619" start="20261219193500 +0100" stop="20261219200000 +0100">
+    <title lang="cs">Môj zvierací miláčik: Huskyovia</title>
+  </programme>
+  <programme channel="ch_619" start="20261219194000 +0100" stop="20261219200000 +0100">
     <title lang="cs">Môj zvierací miláčik: Huskyovia</title>
   </programme>
   <programme channel="ch_619" start="20261219200000 +0100" stop="20261219201000 +0100">
@@ -526,13 +544,19 @@
   <programme channel="ch_619" start="20261219201000 +0100" stop="20261219204000 +0100">
     <title lang="cs">Anjeli strážni</title>
   </programme>
-  <programme channel="ch_619" start="20261219204000 +0100" stop="20261219220000 +0100">
+  <programme channel="ch_619" start="20261219204000 +0100" stop="20261219220500 +0100">
     <title lang="cs">Drak sa vracia</title>
   </programme>
   <programme channel="ch_619" start="20261219220000 +0100" stop="20261219225000 +0100">
     <title lang="cs">Záliv (6)</title>
   </programme>
+  <programme channel="ch_619" start="20261219220500 +0100" stop="20261219225500 +0100">
+    <title lang="cs">Záliv (6)</title>
+  </programme>
   <programme channel="ch_619" start="20261219225000 +0100" stop="20261220001100 +0100">
+    <title lang="cs">Lang Lang - Newyorská rapsódia</title>
+  </programme>
+  <programme channel="ch_619" start="20261219225500 +0100" stop="20261220001500 +0100">
     <title lang="cs">Lang Lang - Newyorská rapsódia</title>
   </programme>
   <programme channel="ch_625" start="20261218000000 +0100" stop="20261218003000 +0100">
