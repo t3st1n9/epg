@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-18 19:03:39">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-18 22:44:10">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -499,20 +499,11 @@
   <programme channel="ch_619" start="20261219172000 +0100" stop="20261219183000 +0100">
     <title lang="cs">Textári</title>
   </programme>
-  <programme channel="ch_619" start="20261219172500 +0100" stop="20261219183000 +0100">
-    <title lang="cs">Textári</title>
-  </programme>
   <programme channel="ch_619" start="20261219183000 +0100" stop="20261219184000 +0100">
     <title lang="cs">Večerníček</title>
   </programme>
   <programme channel="ch_619" start="20261219184000 +0100" stop="20261219185000 +0100">
     <title lang="cs">Medvedík Pompon</title>
-  </programme>
-  <programme channel="ch_619" start="20261219184500 +0100" stop="20261219185000 +0100">
-    <title lang="cs">Bluey</title>
-  </programme>
-  <programme channel="ch_619" start="20261219185000 +0100" stop="20261219190000 +0100">
-    <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
   <programme channel="ch_619" start="20261219185000 +0100" stop="20261219185500 +0100">
     <title lang="cs">Bluey</title>
@@ -520,20 +511,11 @@
   <programme channel="ch_619" start="20261219185500 +0100" stop="20261219191000 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261219190000 +0100" stop="20261219192500 +0100">
-    <title lang="cs">O päť dní budú Vianoce</title>
-  </programme>
   <programme channel="ch_619" start="20261219191000 +0100" stop="20261219193000 +0100">
     <title lang="cs">O päť dní budú Vianoce</title>
   </programme>
-  <programme channel="ch_619" start="20261219192500 +0100" stop="20261219193500 +0100">
-    <title lang="cs">Rodinka líšok a jazvecov</title>
-  </programme>
   <programme channel="ch_619" start="20261219193000 +0100" stop="20261219194000 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
-  </programme>
-  <programme channel="ch_619" start="20261219193500 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Môj zvierací miláčik: Huskyovia</title>
   </programme>
   <programme channel="ch_619" start="20261219194000 +0100" stop="20261219200000 +0100">
     <title lang="cs">Môj zvierací miláčik: Huskyovia</title>
