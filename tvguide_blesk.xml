@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-19 01:44:52">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-19 13:12:16">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -410,25 +410,11 @@
   <programme channel="ch_619" start="20261219204000 +0100" stop="20261219220500 +0100">
     <title lang="cs">Drak sa vracia</title>
   </programme>
-  <programme channel="ch_619" start="20261219220000 +0100" stop="20261219225000 +0100">
-    <title lang="cs">Záliv (6)</title>
-  </programme>
   <programme channel="ch_619" start="20261219220500 +0100" stop="20261219225500 +0100">
     <title lang="cs">Záliv (6)</title>
   </programme>
-  <programme channel="ch_619" start="20261219225000 +0100" stop="20261220001100 +0100">
-    <title lang="cs">Lang Lang - Newyorská rapsódia</title>
-  </programme>
   <programme channel="ch_619" start="20261219225500 +0100" stop="20261220001500 +0100">
     <title lang="cs">Lang Lang - Newyorská rapsódia</title>
-  </programme>
-  <programme channel="ch_619" start="20261220001100 +0100" stop="20261220001200 +0100">
-    <title lang="cs">Hymna SR</title>
-  </programme>
-  <programme channel="ch_619" start="20261220001200 +0100" stop="20261220012000 +0100">
-    <title lang="cs">Správy</title>
-    <desc lang="cs">SR (2026) (50 min)</desc>
-    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_619" start="20261220001500 +0100" stop="20261220001600 +0100">
     <title lang="cs">Hymna SR</title>
@@ -441,10 +427,10 @@
   <programme channel="ch_619" start="20261220061500 +0100" stop="20261220064500 +0100">
     <title lang="cs">Pred zimným slnovratom</title>
   </programme>
-  <programme channel="ch_619" start="20261220064500 +0100" stop="20261220072500 +0100">
+  <programme channel="ch_619" start="20261220064500 +0100" stop="20261220072000 +0100">
     <title lang="cs">A zasa budú Vianoce</title>
   </programme>
-  <programme channel="ch_619" start="20261220072500 +0100" stop="20261220075500 +0100">
+  <programme channel="ch_619" start="20261220072000 +0100" stop="20261220075500 +0100">
     <title lang="cs">Furmani</title>
   </programme>
   <programme channel="ch_619" start="20261220075500 +0100" stop="20261220082500 +0100">
@@ -474,25 +460,25 @@
   <programme channel="ch_619" start="20261220130500 +0100" stop="20261220134500 +0100">
     <title lang="cs">Orientácie</title>
   </programme>
-  <programme channel="ch_619" start="20261220134500 +0100" stop="20261220144000 +0100">
+  <programme channel="ch_619" start="20261220134500 +0100" stop="20261220144500 +0100">
     <title lang="cs">Bedári (1)</title>
   </programme>
-  <programme channel="ch_619" start="20261220144000 +0100" stop="20261220155000 +0100">
+  <programme channel="ch_619" start="20261220144500 +0100" stop="20261220155500 +0100">
     <title lang="cs">Bedári (2)</title>
   </programme>
-  <programme channel="ch_619" start="20261220155000 +0100" stop="20261220161000 +0100">
+  <programme channel="ch_619" start="20261220155500 +0100" stop="20261220162000 +0100">
     <title lang="cs">Hudba Svetozár Stračina</title>
   </programme>
-  <programme channel="ch_619" start="20261220161000 +0100" stop="20261220183000 +0100">
+  <programme channel="ch_619" start="20261220162000 +0100" stop="20261220183000 +0100">
     <title lang="cs">OĽUN 50</title>
   </programme>
   <programme channel="ch_619" start="20261220183000 +0100" stop="20261220184000 +0100">
     <title lang="cs">Večerníček</title>
   </programme>
-  <programme channel="ch_619" start="20261220184000 +0100" stop="20261220184500 +0100">
+  <programme channel="ch_619" start="20261220184000 +0100" stop="20261220185000 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_619" start="20261220184500 +0100" stop="20261220185500 +0100">
+  <programme channel="ch_619" start="20261220185000 +0100" stop="20261220185500 +0100">
     <title lang="cs">Bluey</title>
   </programme>
   <programme channel="ch_619" start="20261220185500 +0100" stop="20261220190000 +0100">
@@ -513,10 +499,10 @@
   <programme channel="ch_619" start="20261220201000 +0100" stop="20261220213000 +0100">
     <title lang="cs">Kôň</title>
   </programme>
-  <programme channel="ch_619" start="20261220213000 +0100" stop="20261220230000 +0100">
+  <programme channel="ch_619" start="20261220213000 +0100" stop="20261220230500 +0100">
     <title lang="cs">Mosty Gesharim 2026</title>
   </programme>
-  <programme channel="ch_619" start="20261220230000 +0100" stop="20261221003200 +0100">
+  <programme channel="ch_619" start="20261220230500 +0100" stop="20261221003800 +0100">
     <title lang="cs">Edita Gruberová na BHS</title>
   </programme>
   <programme channel="ch_625" start="20261219000000 +0100" stop="20261219003000 +0100">
@@ -681,7 +667,7 @@
   <programme channel="ch_625" start="20261220033000 +0100" stop="20261220040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261220040000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_625" start="20261220040000 +0100" stop="20261220050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20261220050000 +0100" stop="20261220053000 +0100">
@@ -886,7 +872,7 @@
   <programme channel="ch_621" start="20261220034500 +0100" stop="20261220043500 +0100">
     <title lang="cs">Inkognito</title>
   </programme>
-  <programme channel="ch_621" start="20261220043500 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_621" start="20261220043500 +0100" stop="20261220053500 +0100">
     <title lang="cs">Divoké kone (21)</title>
   </programme>
   <programme channel="ch_621" start="20261220053500 +0100" stop="20261220060500 +0100">
@@ -1023,7 +1009,7 @@
   <programme channel="ch_620" start="20261220033500 +0100" stop="20261220044000 +0100">
     <title lang="cs">Skutočné paničky z Budapešti (3)</title>
   </programme>
-  <programme channel="ch_620" start="20261220044000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_620" start="20261220044000 +0100" stop="20261220054500 +0100">
     <title lang="cs">Kutyil s.r.o.</title>
   </programme>
   <programme channel="ch_620" start="20261220054500 +0100" stop="20261220063000 +0100">
@@ -1147,7 +1133,7 @@
   <programme channel="ch_624" start="20261220042500 +0100" stop="20261220044500 +0100">
     <title lang="cs">Prvé oddelenie</title>
   </programme>
-  <programme channel="ch_624" start="20261220044500 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_624" start="20261220044500 +0100" stop="20261220060000 +0100">
     <title lang="cs">Extrémne prípady</title>
   </programme>
   <programme channel="ch_624" start="20261220060000 +0100" stop="20261220082000 +0100">
@@ -1270,7 +1256,7 @@
   <programme channel="ch_578" start="20261220040500 +0100" stop="20261220045000 +0100">
     <title lang="cs">Nové bydlení</title>
   </programme>
-  <programme channel="ch_578" start="20261220045000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_578" start="20261220045000 +0100" stop="20261220051500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_578" start="20261220051500 +0100" stop="20261220055000 +0100">
@@ -1379,8 +1365,11 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   </programme>
   <programme channel="ch_622" start="20261220031000 +0100" stop="20261220044000 +0100">
     <title lang="cs">Lassie sa vracia</title>
+    <desc lang="cs">Lassie, najslávnejší pes filmovej histórie, sa vracia. A spolu s ňou sa vracia aj úžasný príbeh o nerozlučnom priateľstve chlapca a jeho dlhosrstej kólie.
+Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stála na úplnom počiatku dnes už kultového fenoménu Lassie. Text s názvom Lassie sa vracia vyšiel v roku 1940 a ihneď si získal obrovskú popularitu. Rovnako ako prvé filmové spracovanie z roku 1943, v ktorom jednu z detských rolí stvárnila neskoršia hviezda filmového neba Elizabeth Taylorová. Nesmrteľná postava Lassie sa vo filmoch, seriáloch či komiksoch v rozličných obmenách pravidelne vracia a v aktuálnom spracovaní pôvodného príbehu predvedie opäť nové kúsky. Lassie tak potvrdzuje, že žánre so psím hrdinom sú medzi divákmi už celé desaťročia nesmierne obľúbené a milujú ich všetky generácie filmových fanúšikov.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20261220044000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_622" start="20261220044000 +0100" stop="20261220061500 +0100">
     <title lang="cs">Zúbková víla</title>
   </programme>
   <programme channel="ch_622" start="20261220061500 +0100" stop="20261220081000 +0100">
@@ -1702,7 +1691,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_589" start="20261220033500 +0100" stop="20261220043500 +0100">
     <title lang="cs">Triády: Čínská mafie dobývá svět (2)</title>
   </programme>
-  <programme channel="ch_589" start="20261220043500 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_589" start="20261220043500 +0100" stop="20261220060000 +0100">
     <title lang="cs">Centrála - Historie antikomunismu</title>
   </programme>
   <programme channel="ch_589" start="20261220060000 +0100" stop="20261220070000 +0100">
@@ -1873,7 +1862,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_567" start="20261220042500 +0100" stop="20261220044500 +0100">
     <title lang="cs">Ve jménu spravedlnosti (1)</title>
   </programme>
-  <programme channel="ch_567" start="20261220044500 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_567" start="20261220044500 +0100" stop="20261220060500 +0100">
     <title lang="cs">Ponorkové eso: Lothar von Arnauld de la Periere</title>
   </programme>
   <programme channel="ch_567" start="20261220060500 +0100" stop="20261220070000 +0100">
@@ -2002,7 +1991,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
     <desc lang="cs">Bývalý člen elitných jednotiek Bryan Mills (Liam Neeson) sa proti svojej vôli ocitá znovu v akcii po tom, čo mu ktosi brutálne zavraždil manželku! Bývalý člen elitných jednotiek Bryan Mills (Liam Neeson) sa proti svojej vôli ocitá znovu v akcii. Bryanov sen, užívať si pokojný život, sa nenávratne rozplýva. Jeho manželka Lenore (Famke Janssen) je nájdená brutálne zavraždená. Z jej smrti je podozrivý práve Bryan. Podarí sa mu uniknúť zatknutiu a stáva sa lovnou zverou všetkých policajných jednotiek v USA. Po jeho stope sa neúnavne vydáva detektív Frank Dotzler (Forest Whitaker). Svojou vytrvalosťou donúti Bryana opäť použiť jeho "zvláštny súbor zručností." V nemilosrdnom súboji musí Bryan dokázať svoju nevinu a vypátrať skutočného vraha. V ohrození sa ocitá to jediné, čo mu v živote zostalo - dcéra Kim (Maggie Grace).</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261220045000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_623" start="20261220045000 +0100" stop="20261220060000 +0100">
     <title lang="cs">Smotánka</title>
   </programme>
   <programme channel="ch_623" start="20261220060000 +0100" stop="20261220065500 +0100">
@@ -2126,7 +2115,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_618" start="20261220031000 +0100" stop="20261220043000 +0100">
     <title lang="cs">Vianočné spomienky</title>
   </programme>
-  <programme channel="ch_618" start="20261220043000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_618" start="20261220043000 +0100" stop="20261220060000 +0100">
     <title lang="cs">Božské Vianoce</title>
   </programme>
   <programme channel="ch_618" start="20261220060000 +0100" stop="20261220070000 +0100">
@@ -2281,7 +2270,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
     <desc lang="cs">Stres sa najlepšie odbúrava smiechom. Hovorí sa, že naozaj najlepší je ten škodoradostný. Preto ani dnes si nenechajte ujsť smiechoty - komické situácie zachytené domácim videom. Aj dnešným večerom vás bude sprevádzať Vilo Rozboril.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_617" start="20261220042000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_617" start="20261220042000 +0100" stop="20261220060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261220060000 +0100" stop="20261220064500 +0100">
@@ -2446,7 +2435,7 @@ Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou
   <programme channel="ch_651" start="20261220040000 +0100" stop="20261220045000 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261220045000 +0100" stop="20261220045900 +0100">
+  <programme channel="ch_651" start="20261220045000 +0100" stop="20261220060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261220060000 +0100" stop="20261220070000 +0100">
