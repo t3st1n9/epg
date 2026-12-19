@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-19 20:36:44">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-19 23:32:14">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -192,6 +192,8 @@
   </programme>
   <programme channel="ch_616" start="20261220012500 +0100" stop="20261220021500 +0100">
     <title lang="cs">Správy</title>
+    <desc lang="cs">SR (2026) (50 min)</desc>
+    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_616" start="20261220021500 +0100" stop="20261220024000 +0100">
     <title lang="cs">Góly - body - sekundy</title>
@@ -929,6 +931,8 @@
   </programme>
   <programme channel="ch_620" start="20261219003500 +0100" stop="20261219013500 +0100">
     <title lang="cs">Profesionáli (7)</title>
+    <desc lang="cs">Príslušníci policajnej jednotky kapitána Maroša Nagya (PETER BATTHYÁNY) majú problém. V ich meste sa rozmáhajú podvodníci, ktorí predávajú podozrivý tovar za vysoké ceny - šmejdi. Ukážkovým podvodníckym šmejdom je najmä Leoš Brblík (MICHAL KUBOVČÍK), ktorý jednu z prezentácií usporiada aj v krčme Josého Dusíka (ROMAN LUKNÁR). V prestrojení sa jej osobne zúčastnia Fero Fero Boborovský (ĽUBOŠ KOSTELNÝ) a Karol Hůka (LUKÁŠ LATINÁK). Lenže namiesto toho, aby odhalili nekalé obchodné praktiky, sami sa stanú obeťami podvodu. Po odchode Skarlet nemá kto médiám poskytovať tlačové správy a touto úlohou je poverený Miki Hric (MICHAL HUDÁK). O miesto hovorkyne sa však uchádza aj Skarletina mama, pani Balážiková (JANA OĽHOVÁ).</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_620" start="20261219013500 +0100" stop="20261219020500 +0100">
     <title lang="cs">Láska na chate (37)</title>
