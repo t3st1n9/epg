@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-19 23:32:14">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-20 02:22:13">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -45,151 +45,6 @@
   <channel id="ch_651">
     <display-name>Markíza KLASIK</display-name>
   </channel>
-  <programme channel="ch_616" start="20261219000000 +0100" stop="20261219000500 +0100">
-    <title lang="cs">Hymna SR</title>
-  </programme>
-  <programme channel="ch_616" start="20261219000500 +0100" stop="20261219015000 +0100">
-    <title lang="cs">Perníkové srdce</title>
-  </programme>
-  <programme channel="ch_616" start="20261219015000 +0100" stop="20261219024500 +0100">
-    <title lang="cs">Správy</title>
-    <desc lang="cs">SR (2026) (50 min)</desc>
-    <category lang="cs">Zprávy</category>
-  </programme>
-  <programme channel="ch_616" start="20261219024500 +0100" stop="20261219030000 +0100">
-    <title lang="cs">Góly - body - sekundy</title>
-    <desc lang="cs">SR (2026) (16 min)</desc>
-    <category lang="cs">Sport</category>
-  </programme>
-  <programme channel="ch_616" start="20261219030000 +0100" stop="20261219035000 +0100">
-    <title lang="cs">Otec Brown</title>
-  </programme>
-  <programme channel="ch_616" start="20261219035000 +0100" stop="20261219044000 +0100">
-    <title lang="cs">To je vražda, napísala</title>
-  </programme>
-  <programme channel="ch_616" start="20261219044000 +0100" stop="20261219053500 +0100">
-    <title lang="cs">Správy</title>
-  </programme>
-  <programme channel="ch_616" start="20261219053500 +0100" stop="20261219054000 +0100">
-    <title lang="cs">Počasie</title>
-  </programme>
-  <programme channel="ch_616" start="20261219054000 +0100" stop="20261219055000 +0100">
-    <title lang="cs">Indiánske rozprávky</title>
-  </programme>
-  <programme channel="ch_616" start="20261219055000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Meduška</title>
-  </programme>
-  <programme channel="ch_616" start="20261219060000 +0100" stop="20261219060500 +0100">
-    <title lang="cs">Bol raz jeden zámoček, bol raz jeden hrad</title>
-  </programme>
-  <programme channel="ch_616" start="20261219060500 +0100" stop="20261219063000 +0100">
-    <title lang="cs">Babka a dedko čarujú</title>
-  </programme>
-  <programme channel="ch_616" start="20261219063000 +0100" stop="20261219064000 +0100">
-    <title lang="cs">Medvedík Pompon</title>
-  </programme>
-  <programme channel="ch_616" start="20261219064000 +0100" stop="20261219065000 +0100">
-    <title lang="cs">Paddington a jeho dobrodružstvá</title>
-  </programme>
-  <programme channel="ch_616" start="20261219065000 +0100" stop="20261219070500 +0100">
-    <title lang="cs">Rodinka líšok a jazvecov</title>
-  </programme>
-  <programme channel="ch_616" start="20261219070500 +0100" stop="20261219071000 +0100">
-    <title lang="cs">Byť tak zvieratkom</title>
-  </programme>
-  <programme channel="ch_616" start="20261219071000 +0100" stop="20261219071500 +0100">
-    <title lang="cs">Byť tak zvieratkom</title>
-  </programme>
-  <programme channel="ch_616" start="20261219071500 +0100" stop="20261219072500 +0100">
-    <title lang="cs">Sam a Júlia z Myšieho domu</title>
-  </programme>
-  <programme channel="ch_616" start="20261219072500 +0100" stop="20261219073000 +0100">
-    <title lang="cs">Bluey</title>
-  </programme>
-  <programme channel="ch_616" start="20261219073000 +0100" stop="20261219074000 +0100">
-    <title lang="cs">Kenguria pláž</title>
-  </programme>
-  <programme channel="ch_616" start="20261219074000 +0100" stop="20261219075000 +0100">
-    <title lang="cs">Moja svetová kuchyňa</title>
-  </programme>
-  <programme channel="ch_616" start="20261219075000 +0100" stop="20261219080500 +0100">
-    <title lang="cs">Lilin ostrov pokladov špeciál</title>
-  </programme>
-  <programme channel="ch_616" start="20261219080500 +0100" stop="20261219083500 +0100">
-    <title lang="cs">Vianočný list</title>
-  </programme>
-  <programme channel="ch_616" start="20261219083500 +0100" stop="20261219085500 +0100">
-    <title lang="cs">Príbeh rieky Váh</title>
-  </programme>
-  <programme channel="ch_616" start="20261219085500 +0100" stop="20261219091000 +0100">
-    <title lang="cs">Čo budeme robiť</title>
-  </programme>
-  <programme channel="ch_616" start="20261219091000 +0100" stop="20261219093500 +0100">
-    <title lang="cs">Duel Junior</title>
-  </programme>
-  <programme channel="ch_616" start="20261219093500 +0100" stop="20261219102000 +0100">
-    <title lang="cs">60 zabijakov divočiny</title>
-  </programme>
-  <programme channel="ch_616" start="20261219102000 +0100" stop="20261219105500 +0100">
-    <title lang="cs">Nebíčko v papuľke</title>
-  </programme>
-  <programme channel="ch_616" start="20261219105500 +0100" stop="20261219114000 +0100">
-    <title lang="cs">Veľkou lyžicou</title>
-  </programme>
-  <programme channel="ch_616" start="20261219114000 +0100" stop="20261219115500 +0100">
-    <title lang="cs">Netradičné recepty</title>
-  </programme>
-  <programme channel="ch_616" start="20261219115500 +0100" stop="20261219122500 +0100">
-    <title lang="cs">Gastromap</title>
-  </programme>
-  <programme channel="ch_616" start="20261219122500 +0100" stop="20261219140500 +0100">
-    <title lang="cs">Agatha Christie: Poirot</title>
-  </programme>
-  <programme channel="ch_616" start="20261219140500 +0100" stop="20261219151000 +0100">
-    <title lang="cs">Záhady tela</title>
-  </programme>
-  <programme channel="ch_616" start="20261219151000 +0100" stop="20261219162000 +0100">
-    <title lang="cs">Na správnej ceste</title>
-  </programme>
-  <programme channel="ch_616" start="20261219162000 +0100" stop="20261219174500 +0100">
-    <title lang="cs">Pečie celé Slovensko</title>
-  </programme>
-  <programme channel="ch_616" start="20261219174500 +0100" stop="20261219181500 +0100">
-    <title lang="cs">Neposlušní</title>
-  </programme>
-  <programme channel="ch_616" start="20261219181500 +0100" stop="20261219190000 +0100">
-    <title lang="cs">Postav dom, zasaď strom</title>
-  </programme>
-  <programme channel="ch_616" start="20261219190000 +0100" stop="20261219195500 +0100">
-    <title lang="cs">Správy</title>
-  </programme>
-  <programme channel="ch_616" start="20261219195500 +0100" stop="20261219201500 +0100">
-    <title lang="cs">Góly - body - sekundy</title>
-  </programme>
-  <programme channel="ch_616" start="20261219201500 +0100" stop="20261219202000 +0100">
-    <title lang="cs">Informácia pre tipujúcich: Keno 10, Keno Joker, Euromilióny, Euromilióny Joker</title>
-  </programme>
-  <programme channel="ch_616" start="20261219202000 +0100" stop="20261219202500 +0100">
-    <title lang="cs">Informácia pre tipujúcich: Eurojackpot, Eurojackpot Joker</title>
-  </programme>
-  <programme channel="ch_616" start="20261219202500 +0100" stop="20261219203000 +0100">
-    <title lang="cs">Počasie</title>
-  </programme>
-  <programme channel="ch_616" start="20261219203000 +0100" stop="20261219214000 +0100">
-    <title lang="cs">Záhady tela</title>
-  </programme>
-  <programme channel="ch_616" start="20261219214000 +0100" stop="20261219224000 +0100">
-    <title lang="cs">Neskoro večer</title>
-  </programme>
-  <programme channel="ch_616" start="20261219224000 +0100" stop="20261219234000 +0100">
-    <title lang="cs">Medzi nami s Katou Martinkovou</title>
-  </programme>
-  <programme channel="ch_616" start="20261219234000 +0100" stop="20261219234200 +0100">
-    <title lang="cs">Hymna SR</title>
-  </programme>
-  <programme channel="ch_616" start="20261219234200 +0100" stop="20261220012500 +0100">
-    <title lang="cs">V Bruggách</title>
-  </programme>
   <programme channel="ch_616" start="20261220012500 +0100" stop="20261220021500 +0100">
     <title lang="cs">Správy</title>
     <desc lang="cs">SR (2026) (50 min)</desc>
@@ -322,99 +177,115 @@
   <programme channel="ch_616" start="20261220232500 +0100" stop="20261221005500 +0100">
     <title lang="cs">Agatha Christie: Poirot</title>
   </programme>
-  <programme channel="ch_619" start="20261219000300 +0100" stop="20261219000500 +0100">
+  <programme channel="ch_616" start="20261221005500 +0100" stop="20261221005700 +0100">
     <title lang="cs">Hymna SR</title>
   </programme>
-  <programme channel="ch_619" start="20261219000500 +0100" stop="20261219005000 +0100">
+  <programme channel="ch_616" start="20261221005700 +0100" stop="20261221015000 +0100">
     <title lang="cs">Správy</title>
     <desc lang="cs">SR (2026) (50 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261219005000 +0100" stop="20261219011000 +0100">
-    <title lang="cs">Hírek</title>
-    <desc lang="cs">SR (2026) (6 min)</desc>
+  <programme channel="ch_616" start="20261221015000 +0100" stop="20261221021000 +0100">
+    <title lang="cs">Góly - body - sekundy</title>
+    <desc lang="cs">SR (2026) (19 min)</desc>
+    <category lang="cs">Sport</category>
+  </programme>
+  <programme channel="ch_616" start="20261221021000 +0100" stop="20261221021500 +0100">
+    <title lang="cs">Počasie</title>
+    <desc lang="cs">SR (2026) (7 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261219055500 +0100" stop="20261219062000 +0100">
-    <title lang="cs">Od východu na východ</title>
+  <programme channel="ch_616" start="20261221021500 +0100" stop="20261221033500 +0100">
+    <title lang="cs">Vianoce Adama Boronču</title>
+    <desc lang="cs">Dramatický filmový príbeh starého horala zo Zázrivej, odohrávajúci sa v slovenskej dedine v minulosti, v predvečer Štedrého večera. V hlavnej úlohe televízneho filmu na motívy rovnomennej poviedky L. Nádaši - Jégého sa predstaví Július Pántik. Je to príbeh o spolupatričnosti a hlboko zakorenenom pocite zodpovednosti obyčajného človeka.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_619" start="20261219062000 +0100" stop="20261219063500 +0100">
-    <title lang="cs">Komu sa nelení, tomu sa zelení</title>
+  <programme channel="ch_616" start="20261221033500 +0100" stop="20261221042500 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_619" start="20261219063500 +0100" stop="20261219065000 +0100">
-    <title lang="cs">Herbárium</title>
+  <programme channel="ch_616" start="20261221042500 +0100" stop="20261221044500 +0100">
+    <title lang="cs">Góly - body - sekundy</title>
   </programme>
-  <programme channel="ch_619" start="20261219065000 +0100" stop="20261219073000 +0100">
-    <title lang="cs">Autosalón</title>
+  <programme channel="ch_616" start="20261221044500 +0100" stop="20261221045500 +0100">
+    <title lang="cs">Počasie</title>
   </programme>
-  <programme channel="ch_619" start="20261219073000 +0100" stop="20261219080000 +0100">
-    <title lang="cs">Živá panoráma</title>
+  <programme channel="ch_616" start="20261221045500 +0100" stop="20261221052500 +0100">
+    <title lang="cs">Slovensko v obrazoch</title>
   </programme>
-  <programme channel="ch_619" start="20261219080000 +0100" stop="20261219082500 +0100">
-    <title lang="cs">Prírodné divy Bielych Karpát</title>
+  <programme channel="ch_616" start="20261221052500 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Dámsky klub</title>
   </programme>
-  <programme channel="ch_619" start="20261219082500 +0100" stop="20261219091500 +0100">
-    <title lang="cs">Po Dunaji s Joannou Lumleyovou (1)</title>
+  <programme channel="ch_616" start="20261221070000 +0100" stop="20261221083500 +0100">
+    <title lang="cs">Ranné správy</title>
   </programme>
-  <programme channel="ch_619" start="20261219091500 +0100" stop="20261219100000 +0100">
-    <title lang="cs">Po Dunaji s Joannou Lumleyovou (2)</title>
+  <programme channel="ch_616" start="20261221083500 +0100" stop="20261221090000 +0100">
+    <title lang="cs">Destinácie</title>
   </programme>
-  <programme channel="ch_619" start="20261219100000 +0100" stop="20261219105000 +0100">
-    <title lang="cs">Kľúče od hradov a zámkov (1)</title>
+  <programme channel="ch_616" start="20261221090000 +0100" stop="20261221095500 +0100">
+    <title lang="cs">Doktor z hôr - Nové osudy</title>
   </programme>
-  <programme channel="ch_619" start="20261219105000 +0100" stop="20261219114500 +0100">
-    <title lang="cs">Kľúče od hradov a zámkov (2)</title>
+  <programme channel="ch_616" start="20261221095500 +0100" stop="20261221104500 +0100">
+    <title lang="cs">To je vražda, napísala</title>
   </programme>
-  <programme channel="ch_619" start="20261219114500 +0100" stop="20261219131500 +0100">
-    <title lang="cs">Zbojník Jurko</title>
+  <programme channel="ch_616" start="20261221104500 +0100" stop="20261221111500 +0100">
+    <title lang="cs">Duel</title>
   </programme>
-  <programme channel="ch_619" start="20261219131500 +0100" stop="20261219145000 +0100">
-    <title lang="cs">Knieža</title>
+  <programme channel="ch_616" start="20261221111500 +0100" stop="20261221120000 +0100">
+    <title lang="cs">5 proti 5</title>
   </programme>
-  <programme channel="ch_619" start="20261219145000 +0100" stop="20261219162000 +0100">
-    <title lang="cs">Človečina</title>
+  <programme channel="ch_616" start="20261221120000 +0100" stop="20261221122500 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_619" start="20261219162000 +0100" stop="20261219172000 +0100">
-    <title lang="cs">Textári</title>
+  <programme channel="ch_616" start="20261221122500 +0100" stop="20261221140500 +0100">
+    <title lang="cs">Dámsky klub</title>
   </programme>
-  <programme channel="ch_619" start="20261219172000 +0100" stop="20261219183000 +0100">
-    <title lang="cs">Textári</title>
+  <programme channel="ch_616" start="20261221140500 +0100" stop="20261221145000 +0100">
+    <title lang="cs">Tajomstvo mojej kuchyne</title>
   </programme>
-  <programme channel="ch_619" start="20261219183000 +0100" stop="20261219184000 +0100">
-    <title lang="cs">Večerníček</title>
+  <programme channel="ch_616" start="20261221145000 +0100" stop="20261221151000 +0100">
+    <title lang="cs">Zdravá maškrta</title>
   </programme>
-  <programme channel="ch_619" start="20261219184000 +0100" stop="20261219185000 +0100">
-    <title lang="cs">Medvedík Pompon</title>
+  <programme channel="ch_616" start="20261221151000 +0100" stop="20261221160000 +0100">
+    <title lang="cs">Otec Brown</title>
   </programme>
-  <programme channel="ch_619" start="20261219185000 +0100" stop="20261219185500 +0100">
-    <title lang="cs">Bluey</title>
+  <programme channel="ch_616" start="20261221160000 +0100" stop="20261221163500 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_619" start="20261219185500 +0100" stop="20261219191000 +0100">
-    <title lang="cs">Paddington a jeho dobrodružstvá</title>
+  <programme channel="ch_616" start="20261221163500 +0100" stop="20261221165000 +0100">
+    <title lang="cs">Destinácie</title>
   </programme>
-  <programme channel="ch_619" start="20261219191000 +0100" stop="20261219193000 +0100">
-    <title lang="cs">O päť dní budú Vianoce</title>
+  <programme channel="ch_616" start="20261221165000 +0100" stop="20261221173500 +0100">
+    <title lang="cs">Doktor z hôr - Nové osudy</title>
   </programme>
-  <programme channel="ch_619" start="20261219193000 +0100" stop="20261219194000 +0100">
-    <title lang="cs">Rodinka líšok a jazvecov</title>
+  <programme channel="ch_616" start="20261221173500 +0100" stop="20261221174500 +0100">
+    <title lang="cs">Krátke správy</title>
   </programme>
-  <programme channel="ch_619" start="20261219194000 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Môj zvierací miláčik: Huskyovia</title>
+  <programme channel="ch_616" start="20261221174500 +0100" stop="20261221181500 +0100">
+    <title lang="cs">Duel</title>
   </programme>
-  <programme channel="ch_619" start="20261219200000 +0100" stop="20261219201000 +0100">
-    <title lang="cs">Správy v slovenskom posunkovom jazyku</title>
+  <programme channel="ch_616" start="20261221181500 +0100" stop="20261221190000 +0100">
+    <title lang="cs">5 proti 5</title>
   </programme>
-  <programme channel="ch_619" start="20261219201000 +0100" stop="20261219204000 +0100">
-    <title lang="cs">Anjeli strážni</title>
+  <programme channel="ch_616" start="20261221190000 +0100" stop="20261221195500 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_619" start="20261219204000 +0100" stop="20261219220500 +0100">
-    <title lang="cs">Drak sa vracia</title>
+  <programme channel="ch_616" start="20261221195500 +0100" stop="20261221201500 +0100">
+    <title lang="cs">Góly - body - sekundy</title>
   </programme>
-  <programme channel="ch_619" start="20261219220500 +0100" stop="20261219225500 +0100">
-    <title lang="cs">Záliv (6)</title>
+  <programme channel="ch_616" start="20261221201500 +0100" stop="20261221203000 +0100">
+    <title lang="cs">Počasie</title>
   </programme>
-  <programme channel="ch_619" start="20261219225500 +0100" stop="20261220001500 +0100">
-    <title lang="cs">Lang Lang - Newyorská rapsódia</title>
+  <programme channel="ch_616" start="20261221203000 +0100" stop="20261221220500 +0100">
+    <title lang="cs">Alica v krajine Vianoc</title>
+  </programme>
+  <programme channel="ch_616" start="20261221220500 +0100" stop="20261221223500 +0100">
+    <title lang="cs">Reportéri</title>
+  </programme>
+  <programme channel="ch_616" start="20261221223500 +0100" stop="20261221232500 +0100">
+    <title lang="cs">Alice Neversová</title>
+  </programme>
+  <programme channel="ch_616" start="20261221232500 +0100" stop="20261222002500 +0100">
+    <title lang="cs">Srdcia</title>
   </programme>
   <programme channel="ch_619" start="20261220001500 +0100" stop="20261220001600 +0100">
     <title lang="cs">Hymna SR</title>
@@ -505,149 +376,121 @@
   <programme channel="ch_619" start="20261220230500 +0100" stop="20261221003800 +0100">
     <title lang="cs">Edita Gruberová na BHS</title>
   </programme>
-  <programme channel="ch_625" start="20261219000000 +0100" stop="20261219003000 +0100">
-    <title lang="cs">Téma/Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221003800 +0100" stop="20261221004000 +0100">
+    <title lang="cs">Hymna SR</title>
   </programme>
-  <programme channel="ch_625" start="20261219003000 +0100" stop="20261219010000 +0100">
-    <title lang="cs">Hl. správy-záznam</title>
-  </programme>
-  <programme channel="ch_625" start="20261219010000 +0100" stop="20261219013000 +0100">
-    <title lang="cs">Štúdio ta3</title>
-  </programme>
-  <programme channel="ch_625" start="20261219013000 +0100" stop="20261219020000 +0100">
-    <title lang="cs">Hl. správy-záznam</title>
-  </programme>
-  <programme channel="ch_625" start="20261219020000 +0100" stop="20261219030000 +0100">
-    <title lang="cs">Pozrime sa na to</title>
-  </programme>
-  <programme channel="ch_625" start="20261219030000 +0100" stop="20261219033000 +0100">
-    <title lang="cs">Štúdio ta3</title>
-  </programme>
-  <programme channel="ch_625" start="20261219033000 +0100" stop="20261219040000 +0100">
-    <title lang="cs">Hl. správy-záznam</title>
-  </programme>
-  <programme channel="ch_625" start="20261219040000 +0100" stop="20261219050000 +0100">
-    <title lang="cs">Záznam TB/Štúdio ta3</title>
-  </programme>
-  <programme channel="ch_625" start="20261219050000 +0100" stop="20261219053000 +0100">
-    <title lang="cs">Hl. správy-záznam</title>
-  </programme>
-  <programme channel="ch_625" start="20261219053000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Záznam TB/Štúdio TA3</title>
-  </programme>
-  <programme channel="ch_625" start="20261219060000 +0100" stop="20261219063000 +0100">
+  <programme channel="ch_619" start="20261221004000 +0100" stop="20261221015000 +0100">
     <title lang="cs">Správy</title>
+    <desc lang="cs">SR (2026) (48 min)</desc>
+    <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_625" start="20261219063000 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221054500 +0100" stop="20261221055000 +0100">
+    <title lang="cs">Zázračný miniateliér</title>
   </programme>
-  <programme channel="ch_625" start="20261219070000 +0100" stop="20261219073000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221055000 +0100" stop="20261221060000 +0100">
+    <title lang="cs">Zázračný miniateliér</title>
   </programme>
-  <programme channel="ch_625" start="20261219073000 +0100" stop="20261219080000 +0100">
-    <title lang="cs">Týždeň vo filme</title>
+  <programme channel="ch_619" start="20261221060000 +0100" stop="20261221061000 +0100">
+    <title lang="cs">Môj zvierací miláčik: Polárne zvieratká</title>
   </programme>
-  <programme channel="ch_625" start="20261219080000 +0100" stop="20261219083000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221061000 +0100" stop="20261221062000 +0100">
+    <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_625" start="20261219083000 +0100" stop="20261219090000 +0100">
-    <title lang="cs">Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221062000 +0100" stop="20261221063000 +0100">
+    <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_625" start="20261219090000 +0100" stop="20261219093000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221063000 +0100" stop="20261221064000 +0100">
+    <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_625" start="20261219093000 +0100" stop="20261219100000 +0100">
-    <title lang="cs">Dobré správy</title>
+  <programme channel="ch_619" start="20261221064000 +0100" stop="20261221064500 +0100">
+    <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_625" start="20261219100000 +0100" stop="20261219103000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221064500 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
-  <programme channel="ch_625" start="20261219103000 +0100" stop="20261219110000 +0100">
-    <title lang="cs">Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221070000 +0100" stop="20261221073000 +0100">
+    <title lang="cs">Gruffalo</title>
   </programme>
-  <programme channel="ch_625" start="20261219110000 +0100" stop="20261219111500 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221073000 +0100" stop="20261221080000 +0100">
+    <title lang="cs">Autosalón</title>
   </programme>
-  <programme channel="ch_625" start="20261219111500 +0100" stop="20261219113000 +0100">
-    <title lang="cs">Šport zblízka</title>
+  <programme channel="ch_619" start="20261221080000 +0100" stop="20261221083000 +0100">
+    <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_625" start="20261219113000 +0100" stop="20261219120000 +0100">
-    <title lang="cs">Tajomstvá Slovenska</title>
+  <programme channel="ch_619" start="20261221083000 +0100" stop="20261221084500 +0100">
+    <title lang="cs">Herbárium</title>
   </programme>
-  <programme channel="ch_625" start="20261219120000 +0100" stop="20261219121000 +0100">
-    <title lang="cs">Žurnál</title>
+  <programme channel="ch_619" start="20261221084500 +0100" stop="20261221090000 +0100">
+    <title lang="cs">Komu sa nelení, tomu sa zelení</title>
   </programme>
-  <programme channel="ch_625" start="20261219121000 +0100" stop="20261219133000 +0100">
-    <title lang="cs">Král na ťahu</title>
+  <programme channel="ch_619" start="20261221090000 +0100" stop="20261221090500 +0100">
+    <title lang="cs">Kto tu býval</title>
   </programme>
-  <programme channel="ch_625" start="20261219133000 +0100" stop="20261219140000 +0100">
-    <title lang="cs">Biznis</title>
+  <programme channel="ch_619" start="20261221090500 +0100" stop="20261221095000 +0100">
+    <title lang="cs">Vstup zakázaný</title>
   </programme>
-  <programme channel="ch_625" start="20261219140000 +0100" stop="20261219141000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221095000 +0100" stop="20261221105500 +0100">
+    <title lang="cs">Dobrí ľudia ešte žijú (1)</title>
   </programme>
-  <programme channel="ch_625" start="20261219141000 +0100" stop="20261219150000 +0100">
-    <title lang="cs">Pozrime sa na to</title>
+  <programme channel="ch_619" start="20261221105500 +0100" stop="20261221115000 +0100">
+    <title lang="cs">Parížski mohykáni (1)</title>
   </programme>
-  <programme channel="ch_625" start="20261219150000 +0100" stop="20261219153000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221115000 +0100" stop="20261221121500 +0100">
+    <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_625" start="20261219153000 +0100" stop="20261219160000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221121500 +0100" stop="20261221133000 +0100">
+    <title lang="cs">Róbert Gálfy - Horský život</title>
   </programme>
-  <programme channel="ch_625" start="20261219160000 +0100" stop="20261219162000 +0100">
-    <title lang="cs">Žurnál</title>
+  <programme channel="ch_619" start="20261221133000 +0100" stop="20261221152500 +0100">
+    <title lang="cs">Janžurka</title>
   </programme>
-  <programme channel="ch_625" start="20261219162000 +0100" stop="20261219163000 +0100">
-    <title lang="cs">Šport</title>
+  <programme channel="ch_619" start="20261221152500 +0100" stop="20261221162500 +0100">
+    <title lang="cs">Zlatá lýra</title>
   </programme>
-  <programme channel="ch_625" start="20261219163000 +0100" stop="20261219170000 +0100">
-    <title lang="cs">Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221162500 +0100" stop="20261221172500 +0100">
+    <title lang="cs">Popstory</title>
   </programme>
-  <programme channel="ch_625" start="20261219170000 +0100" stop="20261219173000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221172500 +0100" stop="20261221183000 +0100">
+    <title lang="cs">Textári</title>
   </programme>
-  <programme channel="ch_625" start="20261219173000 +0100" stop="20261219180000 +0100">
-    <title lang="cs">Motoring</title>
+  <programme channel="ch_619" start="20261221183000 +0100" stop="20261221184000 +0100">
+    <title lang="cs">Večerníček</title>
   </programme>
-  <programme channel="ch_625" start="20261219180000 +0100" stop="20261219181500 +0100">
-    <title lang="cs">Očami cestovateľa</title>
+  <programme channel="ch_619" start="20261221184000 +0100" stop="20261221184500 +0100">
+    <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_625" start="20261219181500 +0100" stop="20261219183000 +0100">
-    <title lang="cs">Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221184500 +0100" stop="20261221185500 +0100">
+    <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_625" start="20261219183000 +0100" stop="20261219185500 +0100">
-    <title lang="cs">Hlavné správy</title>
+  <programme channel="ch_619" start="20261221185500 +0100" stop="20261221190500 +0100">
+    <title lang="cs">Fidlibumove pokusy</title>
   </programme>
-  <programme channel="ch_625" start="20261219185500 +0100" stop="20261219191000 +0100">
-    <title lang="cs">Šport</title>
+  <programme channel="ch_619" start="20261221190500 +0100" stop="20261221193000 +0100">
+    <title lang="cs">Gruffalinka</title>
   </programme>
-  <programme channel="ch_625" start="20261219191000 +0100" stop="20261219193000 +0100">
-    <title lang="cs">Štúdio ta3</title>
+  <programme channel="ch_619" start="20261221193000 +0100" stop="20261221194000 +0100">
+    <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
-  <programme channel="ch_625" start="20261219193000 +0100" stop="20261219195000 +0100">
-    <title lang="cs">Záchranári</title>
+  <programme channel="ch_619" start="20261221194000 +0100" stop="20261221200000 +0100">
+    <title lang="cs">Môj zvierací miláčik: Soby</title>
   </programme>
-  <programme channel="ch_625" start="20261219195000 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221200000 +0100" stop="20261221200700 +0100">
+    <title lang="cs">Správy v slovenskom posunkovom jazyku</title>
   </programme>
-  <programme channel="ch_625" start="20261219200000 +0100" stop="20261219210000 +0100">
-    <title lang="cs">Udalosti týždňa pohľadom externých komentátorov</title>
+  <programme channel="ch_619" start="20261221200700 +0100" stop="20261221201000 +0100">
+    <title lang="cs">Informácie pre tipujúcich - KENO 10, KENO Joker, Extra výplata, Všetko alebo nič</title>
   </programme>
-  <programme channel="ch_625" start="20261219210000 +0100" stop="20261219213000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221201000 +0100" stop="20261221210500 +0100">
+    <title lang="cs">Herec Ivan Palúch</title>
   </programme>
-  <programme channel="ch_625" start="20261219213000 +0100" stop="20261219220000 +0100">
-    <title lang="cs">Showbiz</title>
+  <programme channel="ch_619" start="20261221210500 +0100" stop="20261221220500 +0100">
+    <title lang="cs">Herec - Portrét Ivana Mistríka</title>
   </programme>
-  <programme channel="ch_625" start="20261219220000 +0100" stop="20261219223000 +0100">
-    <title lang="cs">Správy</title>
+  <programme channel="ch_619" start="20261221220500 +0100" stop="20261221232000 +0100">
+    <title lang="cs">Hoří, má panenko</title>
   </programme>
-  <programme channel="ch_625" start="20261219223000 +0100" stop="20261219230000 +0100">
-    <title lang="cs">Rozhovory so Zdenom Gáfrikom</title>
-  </programme>
-  <programme channel="ch_625" start="20261219230000 +0100" stop="20261220003000 +0100">
-    <title lang="cs">Defence news</title>
+  <programme channel="ch_619" start="20261221232000 +0100" stop="20261222010500 +0100">
+    <title lang="cs">David Garrett v Amfiteátri vo Verone</title>
   </programme>
   <programme channel="ch_625" start="20261220003000 +0100" stop="20261220010000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
@@ -793,73 +636,149 @@
   <programme channel="ch_625" start="20261220230000 +0100" stop="20261221000000 +0100">
     <title lang="cs">Udalosti týždňa pohľadom externých komentátorov</title>
   </programme>
-  <programme channel="ch_621" start="20261219011000 +0100" stop="20261219031000 +0100">
-    <title lang="cs">Tajomný let</title>
-    <desc lang="cs">Scenáristi amerického psychologického trileru Peter A. Dowling a Billy Ray rozohrali v spolupráci s nemeckým režisérom Robertom Schwentkeom napínavú zápletku. Snímka sa vyznačuje aj vynikajúcim hereckým obsadením na čele s Jodie Fosterovou. Pre zaujímavosť uvádzame, že malú rolu cestujúcej Claudie vytvorila herečka slovenská herečka Jana Kolesárová.</desc>
-    <category lang="cs">Film</category>
+  <programme channel="ch_625" start="20261221000000 +0100" stop="20261221003000 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219031000 +0100" stop="20261219033500 +0100">
-    <title lang="cs">Krimi</title>
+  <programme channel="ch_625" start="20261221003000 +0100" stop="20261221010000 +0100">
+    <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_621" start="20261219033500 +0100" stop="20261219044000 +0100">
-    <title lang="cs">Divoké kone (20)</title>
+  <programme channel="ch_625" start="20261221010000 +0100" stop="20261221013000 +0100">
+    <title lang="cs">Štúdio ta3</title>
   </programme>
-  <programme channel="ch_621" start="20261219044000 +0100" stop="20261219051000 +0100">
-    <title lang="cs">Krimi</title>
+  <programme channel="ch_625" start="20261221013000 +0100" stop="20261221020000 +0100">
+    <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_621" start="20261219051000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Noviny TV JOJ</title>
+  <programme channel="ch_625" start="20261221020000 +0100" stop="20261221030000 +0100">
+    <title lang="cs">V politike</title>
   </programme>
-  <programme channel="ch_621" start="20261219060000 +0100" stop="20261219063000 +0100">
-    <title lang="cs">Labková patrola (22)</title>
+  <programme channel="ch_625" start="20261221030000 +0100" stop="20261221033000 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219063000 +0100" stop="20261219065000 +0100">
-    <title lang="cs">Labková patrola (17)</title>
+  <programme channel="ch_625" start="20261221033000 +0100" stop="20261221040000 +0100">
+    <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_621" start="20261219065000 +0100" stop="20261219071500 +0100">
-    <title lang="cs">Chip a Dale: Život v parku (16)</title>
+  <programme channel="ch_625" start="20261221040000 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
-  <programme channel="ch_621" start="20261219071500 +0100" stop="20261219074000 +0100">
-    <title lang="cs">Plamienok a štvorkolky (8)</title>
+  <programme channel="ch_625" start="20261221050000 +0100" stop="20261221053000 +0100">
+    <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_621" start="20261219074000 +0100" stop="20261219101500 +0100">
-    <title lang="cs">Vianočná ulička</title>
+  <programme channel="ch_625" start="20261221053000 +0100" stop="20261221060000 +0100">
+    <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
-  <programme channel="ch_621" start="20261219101500 +0100" stop="20261219110000 +0100">
-    <title lang="cs">Iná liga</title>
+  <programme channel="ch_625" start="20261221060000 +0100" stop="20261221063000 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219110000 +0100" stop="20261219140000 +0100">
-    <title lang="cs">Rýchlo a zbesilo: Hobbs a Shaw</title>
+  <programme channel="ch_625" start="20261221063000 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Štúdio ta3</title>
   </programme>
-  <programme channel="ch_621" start="20261219140000 +0100" stop="20261219162000 +0100">
-    <title lang="cs">Len trošku šťastia</title>
+  <programme channel="ch_625" start="20261221070000 +0100" stop="20261221090000 +0100">
+    <title lang="cs">Ranné správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219162000 +0100" stop="20261219190000 +0100">
-    <title lang="cs">Vianočný príbeh</title>
+  <programme channel="ch_625" start="20261221090000 +0100" stop="20261221093000 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219190000 +0100" stop="20261219193000 +0100">
-    <title lang="cs">Krimi</title>
+  <programme channel="ch_625" start="20261221093000 +0100" stop="20261221100000 +0100">
+    <title lang="cs">VAR</title>
   </programme>
-  <programme channel="ch_621" start="20261219193000 +0100" stop="20261219201000 +0100">
-    <title lang="cs">Noviny TV JOJ</title>
+  <programme channel="ch_625" start="20261221100000 +0100" stop="20261221103000 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219201000 +0100" stop="20261219201500 +0100">
-    <title lang="cs">Informácie pre tipujúcich</title>
+  <programme channel="ch_625" start="20261221103000 +0100" stop="20261221110000 +0100">
+    <title lang="cs">Štúdio TA3</title>
   </programme>
-  <programme channel="ch_621" start="20261219201500 +0100" stop="20261219202000 +0100">
-    <title lang="cs">Informácie pre tipujúcich-Eurojackpot</title>
+  <programme channel="ch_625" start="20261221110000 +0100" stop="20261221113000 +0100">
+    <title lang="cs">Správy</title>
   </programme>
-  <programme channel="ch_621" start="20261219202000 +0100" stop="20261219203000 +0100">
+  <programme channel="ch_625" start="20261221113000 +0100" stop="20261221120000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221120000 +0100" stop="20261221122000 +0100">
+    <title lang="cs">Žurnál</title>
+  </programme>
+  <programme channel="ch_625" start="20261221122000 +0100" stop="20261221123000 +0100">
     <title lang="cs">Šport</title>
   </programme>
-  <programme channel="ch_621" start="20261219203000 +0100" stop="20261219204000 +0100">
-    <title lang="cs">Najlepšie počasie</title>
+  <programme channel="ch_625" start="20261221123000 +0100" stop="20261221130000 +0100">
+    <title lang="cs">Téma dňa s Eduardom Chmelárom</title>
   </programme>
-  <programme channel="ch_621" start="20261219204000 +0100" stop="20261219223000 +0100">
-    <title lang="cs">Miliónové dedičstvo</title>
+  <programme channel="ch_625" start="20261221130000 +0100" stop="20261221140000 +0100">
+    <title lang="cs">V politike</title>
   </programme>
-  <programme channel="ch_621" start="20261219223000 +0100" stop="20261220010000 +0100">
-    <title lang="cs">Návrh</title>
+  <programme channel="ch_625" start="20261221140000 +0100" stop="20261221143000 +0100">
+    <title lang="cs">Správy</title>
+  </programme>
+  <programme channel="ch_625" start="20261221143000 +0100" stop="20261221150000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221150000 +0100" stop="20261221153000 +0100">
+    <title lang="cs">Správy</title>
+  </programme>
+  <programme channel="ch_625" start="20261221153000 +0100" stop="20261221160000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221160000 +0100" stop="20261221162000 +0100">
+    <title lang="cs">Žurnál</title>
+  </programme>
+  <programme channel="ch_625" start="20261221162000 +0100" stop="20261221163000 +0100">
+    <title lang="cs">Šport</title>
+  </programme>
+  <programme channel="ch_625" start="20261221163000 +0100" stop="20261221170000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221170000 +0100" stop="20261221173000 +0100">
+    <title lang="cs">Správy</title>
+  </programme>
+  <programme channel="ch_625" start="20261221173000 +0100" stop="20261221174500 +0100">
+    <title lang="cs">Biznis</title>
+  </programme>
+  <programme channel="ch_625" start="20261221174500 +0100" stop="20261221180000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221180000 +0100" stop="20261221182000 +0100">
+    <title lang="cs">Očami cestovateľa</title>
+  </programme>
+  <programme channel="ch_625" start="20261221182000 +0100" stop="20261221183000 +0100">
+    <title lang="cs">Fejk over</title>
+  </programme>
+  <programme channel="ch_625" start="20261221183000 +0100" stop="20261221185500 +0100">
+    <title lang="cs">Hlavné správy</title>
+  </programme>
+  <programme channel="ch_625" start="20261221185500 +0100" stop="20261221191000 +0100">
+    <title lang="cs">Šport</title>
+  </programme>
+  <programme channel="ch_625" start="20261221191000 +0100" stop="20261221193000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221193000 +0100" stop="20261221195000 +0100">
+    <title lang="cs">Štúdio TA3</title>
+  </programme>
+  <programme channel="ch_625" start="20261221195000 +0100" stop="20261221202000 +0100">
+    <title lang="cs">Téma dňa s Eduardom Chmelárom</title>
+  </programme>
+  <programme channel="ch_625" start="20261221202000 +0100" stop="20261221203000 +0100">
+    <title lang="cs">Fejk over</title>
+  </programme>
+  <programme channel="ch_625" start="20261221203000 +0100" stop="20261221210000 +0100">
+    <title lang="cs">Biznis</title>
+  </programme>
+  <programme channel="ch_625" start="20261221210000 +0100" stop="20261221213000 +0100">
+    <title lang="cs">Správy</title>
+  </programme>
+  <programme channel="ch_625" start="20261221213000 +0100" stop="20261221220000 +0100">
+    <title lang="cs">Ekonomika+/Financie+</title>
+  </programme>
+  <programme channel="ch_625" start="20261221220000 +0100" stop="20261221223000 +0100">
+    <title lang="cs">Správy</title>
+  </programme>
+  <programme channel="ch_625" start="20261221223000 +0100" stop="20261221230000 +0100">
+    <title lang="cs">Téma dňa s Eduardom Chmelárom</title>
+  </programme>
+  <programme channel="ch_625" start="20261221230000 +0100" stop="20261221233000 +0100">
+    <title lang="cs">VAR</title>
+  </programme>
+  <programme channel="ch_625" start="20261221233000 +0100" stop="20261222000000 +0100">
+    <title lang="cs">Hl. správy-záznam</title>
   </programme>
   <programme channel="ch_621" start="20261220010000 +0100" stop="20261220032000 +0100">
     <title lang="cs">Kým si so mnou</title>
@@ -929,69 +848,73 @@
   <programme channel="ch_621" start="20261220225000 +0100" stop="20261221005500 +0100">
     <title lang="cs">Policajtov švagor</title>
   </programme>
-  <programme channel="ch_620" start="20261219003500 +0100" stop="20261219013500 +0100">
-    <title lang="cs">Profesionáli (7)</title>
-    <desc lang="cs">Príslušníci policajnej jednotky kapitána Maroša Nagya (PETER BATTHYÁNY) majú problém. V ich meste sa rozmáhajú podvodníci, ktorí predávajú podozrivý tovar za vysoké ceny - šmejdi. Ukážkovým podvodníckym šmejdom je najmä Leoš Brblík (MICHAL KUBOVČÍK), ktorý jednu z prezentácií usporiada aj v krčme Josého Dusíka (ROMAN LUKNÁR). V prestrojení sa jej osobne zúčastnia Fero Fero Boborovský (ĽUBOŠ KOSTELNÝ) a Karol Hůka (LUKÁŠ LATINÁK). Lenže namiesto toho, aby odhalili nekalé obchodné praktiky, sami sa stanú obeťami podvodu. Po odchode Skarlet nemá kto médiám poskytovať tlačové správy a touto úlohou je poverený Miki Hric (MICHAL HUDÁK). O miesto hovorkyne sa však uchádza aj Skarletina mama, pani Balážiková (JANA OĽHOVÁ).</desc>
+  <programme channel="ch_621" start="20261221005500 +0100" stop="20261221015000 +0100">
+    <title lang="cs">Noviny TV JOJ</title>
+    <category lang="cs">Zprávy</category>
+  </programme>
+  <programme channel="ch_621" start="20261221015000 +0100" stop="20261221025500 +0100">
+    <title lang="cs">Divoké kone (22)</title>
+    <desc lang="cs">Dubáň zachráni Alberta pred Karolovou agresiou. Simona sa zblíži s Dubáňom. Miško je ochotný s mamou zakopať vojnovú sekeru. Béla nie je spokojný s výkonmi a schopnosťami Šuša ako svojho asistenta. Somárik neprestajne híka. Malý Džon sa ho snaží zbaviť, no neúspešne. Hana upozorní režiséra, že v scenári má veľmi zložité kaskadérske kúsky. A konečne zistí, kto ich bude mať na starosti... Karol sa príde Simone vyhrážať. Dubáň zachráni Alberta pred Karolovou agresiou. Simona obraňuje Dubáňa pred otcom. Ten mu však nedokáže zabudnúť minulosť s Osvaldom. Simona sa s Dubáňom zblíži, no veľmi rýchlo sa vrátia k profesionálnemu správaniu a prístupu k riešeniu situácie. Miško je ochotný zakopať vojnovú sekeru s mamou. Zavolá ju k sebe a Fargovi. Béla nie je spokojný s výkonmi a schopnosťami Šuša ako svojho asistenta. Napriek tomu si z neho spraví dievča pre všetko. Je potrebné vybaviť riadny kasting na vedľajšie úlohy. Somárik neprestajne híka. Mery už nie je ochotná ho v maštali akceptovať. Malý Džon sa ho snaží zbaviť, no neúspešne. Hana režisérovi rozpráva o svojich skúsenostiach s filmom. Je celá nadšená z nakrúcania. Adama to až tak nevzalo. Hana upozorní režiséra, že v scenári má veľmi zložité kaskadérske kúsky. A konečne zistí, kto ich bude mať na starosti... Karol sa príde vyhrážať Simone. Statok Holzmannka, kde sa uprostred nádhernej prírody chovajú ušľachtilé kone, v sebe ukrýva temné tajomstvo. Keďže minulosť je neúprosná, dobehla svojich aktérov a dávne hriechy sa vynorili na povrch. V pozadí veľkej ságy zbohatlíckej rodiny Závodských a potomkov starého rodu Karpatských Nemcov - Holzmannovcov sa ukrýval utajený zločin z konca druhej svetovej vojny. Odhalil sa až po rokoch, a to vďaka láske dvoch mladých ľudí, Adama a Hany. Aj v druhej sérii odhaľujeme tajomstvá, ale z inej strany, než boli predostreté doteraz. Je možné, že všetko je inak, ako si myslíme. Pribudnú nové postavy, ktoré ovplyvnia životy starých postáv. Kreatívna producentka: D. Haláková. Výkonný producent: P. Polner.</desc>
     <category lang="cs">Seriál</category>
   </programme>
-  <programme channel="ch_620" start="20261219013500 +0100" stop="20261219020500 +0100">
-    <title lang="cs">Láska na chate (37)</title>
-  </programme>
-  <programme channel="ch_620" start="20261219020500 +0100" stop="20261219023500 +0100">
-    <title lang="cs">Láska na chate (38)</title>
-  </programme>
-  <programme channel="ch_620" start="20261219023500 +0100" stop="20261219032500 +0100">
-    <title lang="cs">Nové bývanie</title>
-    <desc lang="cs">Spolu s realitnými maklérmi a moderátorom Vladom Voštinárom ponúkneme účastníkom relácie tri možnosti na nové bývanie. Záujemcovia si postupne prehliadnu vytipované byty či domy, zhodnotia všetky klady a zápory a následne si vyberú tú možnosť, ktorá im najviac vyhovuje. V relácii sa dozvieme aj mnohé užitočné informácie a rady, ktoré by sme si nemali dať ujsť. V každej epizóde nám odborník poradí rôzne zaujímavosti ohľadom bývania, napríklad, čo je dôležité skontrolovať pri kupovaní staršieho rodinného domu alebo bytu, aké sú najčastejšie chyby v elektroinštaláciách, ako sa popasovať s problémovými strechami. Moderuje: Vlado Voštinár.</desc>
+  <programme channel="ch_621" start="20261221025500 +0100" stop="20261221034000 +0100">
+    <title lang="cs">Na chalupe</title>
+    <desc lang="cs">Relácia pre všetkých chalupárov. Praktické rady, tipy a triky, ako si zo svojej chalupy urobiť príjemné a kvalitné miesto na bývanie. Množstvo užitočných rád, ktoré ocení každý chalupár. Relácia, ktorou nás sprevádza chalupárka a moderátorka Katarína Jesenská, nám ukáže, ako si poradiť so všetkým, čo k tejto záľube patrí. Od stavby krbu, boja s plesňami v stenách až po strihanie stromčekov. V každej epizóde navštívime aj jedného známeho chalupára z radu slovenských a českých celebrít, ktorí si svoje miesto na bývanie uprostred prírody nádherne zveľaďujú. S tímom odborníkov divákom poradíme, ako vyriešiť mnohé nástrahy, ktoré k chalupám jednoducho patria. Na konci relácie nechýba typický chalupársky recept zo sezónnych potravín. Chceme vám ukázať, že mať chalupu nie je starosť, ale v prvom rade veľká radosť. Moderuje: Katarína Jesenská.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_620" start="20261219032500 +0100" stop="20261219041500 +0100">
+  <programme channel="ch_621" start="20261221034000 +0100" stop="20261221045500 +0100">
     <title lang="cs">Nové bývanie</title>
   </programme>
-  <programme channel="ch_620" start="20261219041500 +0100" stop="20261219050000 +0100">
-    <title lang="cs">Nová záhrada</title>
+  <programme channel="ch_621" start="20261221045500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Noviny TV JOJ</title>
   </programme>
-  <programme channel="ch_620" start="20261219050000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Profesionáli (2)</title>
+  <programme channel="ch_621" start="20261221054500 +0100" stop="20261221061500 +0100">
+    <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_620" start="20261219060000 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Profesionáli (3)</title>
+  <programme channel="ch_621" start="20261221061500 +0100" stop="20261221083500 +0100">
+    <title lang="cs">Ranné noviny</title>
   </programme>
-  <programme channel="ch_620" start="20261219070000 +0100" stop="20261219081500 +0100">
-    <title lang="cs">Profesionáli (4)</title>
+  <programme channel="ch_621" start="20261221083500 +0100" stop="20261221095000 +0100">
+    <title lang="cs">Bez servítky</title>
   </programme>
-  <programme channel="ch_620" start="20261219081500 +0100" stop="20261219090500 +0100">
-    <title lang="cs">Na chalupe</title>
+  <programme channel="ch_621" start="20261221095000 +0100" stop="20261221105000 +0100">
+    <title lang="cs">Súdna sieň</title>
   </programme>
-  <programme channel="ch_620" start="20261219090500 +0100" stop="20261219103000 +0100">
-    <title lang="cs">Nové bývanie</title>
+  <programme channel="ch_621" start="20261221105000 +0100" stop="20261221120000 +0100">
+    <title lang="cs">Súdna sieň</title>
   </programme>
-  <programme channel="ch_620" start="20261219103000 +0100" stop="20261219122000 +0100">
-    <title lang="cs">Dokonalý vianočný darček</title>
+  <programme channel="ch_621" start="20261221120000 +0100" stop="20261221125000 +0100">
+    <title lang="cs">Noviny o 12:00</title>
   </programme>
-  <programme channel="ch_620" start="20261219122000 +0100" stop="20261219142000 +0100">
-    <title lang="cs">Vianoce na ľade</title>
+  <programme channel="ch_621" start="20261221125000 +0100" stop="20261221142000 +0100">
+    <title lang="cs">Vianočné Inkognito</title>
   </programme>
-  <programme channel="ch_620" start="20261219142000 +0100" stop="20261219163000 +0100">
-    <title lang="cs">Ľadové ostrie 2</title>
+  <programme channel="ch_621" start="20261221142000 +0100" stop="20261221165000 +0100">
+    <title lang="cs">Milý Santa</title>
   </programme>
-  <programme channel="ch_620" start="20261219163000 +0100" stop="20261219180000 +0100">
-    <title lang="cs">Mama, ožeň ma! (8)</title>
+  <programme channel="ch_621" start="20261221165000 +0100" stop="20261221190000 +0100">
+    <title lang="cs">Kniha džungle</title>
   </programme>
-  <programme channel="ch_620" start="20261219180000 +0100" stop="20261219190500 +0100">
-    <title lang="cs">Áno, šéfe! 2026 (4)</title>
+  <programme channel="ch_621" start="20261221190000 +0100" stop="20261221193000 +0100">
+    <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_620" start="20261219190500 +0100" stop="20261219191500 +0100">
-    <title lang="cs">Kinosála</title>
+  <programme channel="ch_621" start="20261221193000 +0100" stop="20261221201500 +0100">
+    <title lang="cs">Noviny TV JOJ</title>
   </programme>
-  <programme channel="ch_620" start="20261219191500 +0100" stop="20261219201000 +0100">
-    <title lang="cs">Profesionáli (29)</title>
+  <programme channel="ch_621" start="20261221201500 +0100" stop="20261221202000 +0100">
+    <title lang="cs">Informácie pre tipujúcich</title>
   </programme>
-  <programme channel="ch_620" start="20261219201000 +0100" stop="20261219220500 +0100">
-    <title lang="cs">Grizly</title>
+  <programme channel="ch_621" start="20261221202000 +0100" stop="20261221203000 +0100">
+    <title lang="cs">Šport</title>
   </programme>
-  <programme channel="ch_620" start="20261219220500 +0100" stop="20261220005000 +0100">
-    <title lang="cs">Kill Bill 2</title>
+  <programme channel="ch_621" start="20261221203000 +0100" stop="20261221204000 +0100">
+    <title lang="cs">Najlepšie počasie</title>
+  </programme>
+  <programme channel="ch_621" start="20261221204000 +0100" stop="20261221225000 +0100">
+    <title lang="cs">Sám doma</title>
+  </programme>
+  <programme channel="ch_621" start="20261221225000 +0100" stop="20261222005500 +0100">
+    <title lang="cs">Vianočná žúrka</title>
   </programme>
   <programme channel="ch_620" start="20261220005000 +0100" stop="20261220015000 +0100">
     <title lang="cs">Profesionáli</title>
@@ -1051,64 +974,60 @@
   <programme channel="ch_620" start="20261220222500 +0100" stop="20261221003000 +0100">
     <title lang="cs">Môj dokonalý ex</title>
   </programme>
-  <programme channel="ch_624" start="20261219001000 +0100" stop="20261219011000 +0100">
-    <title lang="cs">Vraždy cez sviatky (5)</title>
-    <desc lang="cs">Najkrajšie sviatky roka môžu byť pre niektorých ľudí doslova utrpením. Je to čas, kedy psychicky narušených zúfalcov premôže explózia vybičovaných negatívnych emócií, hnevu, nenávisti, túžby po pomste či vôle ubližovať, čo vyústi do agresie. Práve cez sviatky sú preto schopní spáchať aj tie najhoršie zločiny. Pre väčšinu ľudí sú zimné sviatky najvýznamnejšie dni v roku - spájajú rodinu, priateľov a známych, aby sa stretli, jedli, pili, oslavovali a vytvorili si radostné spomienky na celý život. Deň vďakyvzdania, sviatok svätého Mikuláša a Vianoce však neoslavujú všetci. Sviatky radosti a šťastia sú pre niektorých ľudí doslova utrpením. Sú rozbuškou k explozívnej zmesi dlho potlačovaných negatívnych pocitov a agresie. Ak ich premôžu vybičované emócie nenávisti, hnevu a zúfalstva, v posvätnom čase najväčších sviatkov roka sú schopní spáchať tie najhrôzostrašnejšie zločiny.</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_620" start="20261221003000 +0100" stop="20261221023000 +0100">
+    <title lang="cs">Cesta za snom</title>
+    <desc lang="cs">V roku 1984 v Manchestri prichytia jedenásťročného Georgieho Gallaghera (JACK SMITH) pri drobnom priestupku, čo sa pre chlapca ukáže ako životné šťastie. Ukradol totiž peňaženku významnej osobnosti - sirovi Mattovi Busbymu (BRIAN COX), legendárnemu bývalému trénerovi tímu Manchestru United. A keďže Georgie je talentovaný futbalista, nadšeného mladého športovca sa ujme preživší tragickej leteckej havárie z roku 1958, pri ktorej prišlo o život osem hráčov tímu Manchester United. Medzi uhundraným trénerom a jeho mladým chránencom sa rozvinie nezvyčajné priateľstvo po tom, čo sa Matt Busby konečne vráti z dôchodku, aby trénoval Georgieho mládežnícky tím.
+
+Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 1984. Jedenásťročný Georgie je mimoriadne nadaný futbalista, ktorý sa však vďaka menšej trestnej činnosti často ocitá v problémoch. Keď sa pokúsi ukradnúť Sirovi Mattovi Busbymu peňaženku (postava podľa skutočného futbalového manažéra klubu Manchester United), Busby si ho nájde a zistí, že Georgie disponuje ohromným talentom. Rozhodne sa, že bude Georgieho, aj jeho skupinu kamarátov trénovať a pripraví ich na súťaž Manchester Junior Cup. Veľká súťaž sa blíži a Georgie musí skĺbiť svoje povinnosti v škole a lásku k futbalu, naučiť sa byť sám sebou a nesklamať ani rodinu, ani kamarátov.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_624" start="20261219011000 +0100" stop="20261219021000 +0100">
-    <title lang="cs">Policajti v akcii</title>
-    <desc lang="cs">Seriál malých príbehov inšpirovaných skutočnými policajnými zásahmi na základe reálnych výjazdov. Seriál TV JOJ sa inšpiroval policajnými správami o skutočných policajných zásahoch. Policajti riešia od ukradnutých bicyklov či suseda, ktorého pohrýzol pes, až po podozrenia z trestných činov lúpeže peňazí na benzínovej čerpacej stanici či podvody na senioroch, bitky a útoky na manželov alebo rodičov. Veľa prípadov slúži ako výstraha, ako sa nedať podviesť či oklamať zlodejmi a takzvanými profesionálnymi klamármi, ktorí denne pripravujú Slovákov o majetok a úspory. Sú príbehy, ktoré vyvolajú úsmev, lebo sa končia relatívne dobre a zmierlivo, pretože vinník si prizná chybu, ospravedlní sa, prosí kamaráta, suseda, brata o odpustenie a dostane len blokovú pokutu. V seriáli uvidíme veľa známych hereckých tvárí, ktoré sa objavia v úlohách policajtov alebo okradnutých, zbitých či inak poškodených občanov.</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_620" start="20261221023000 +0100" stop="20261221035000 +0100">
+    <title lang="cs">Na Vianoce s priateľkou</title>
+    <desc lang="cs">Daniella (HUMBERLY GONZÁLEZOVÁ) sa nedávno presťahovala do New Yorku, aby si splnila sen o kariére v umení. Namiesto toho, aby sa počas sviatkov vrátila k svojej milujúcej, ale prehnane starostlivej rodine, rozhodne sa zostať v meste a tráviť čas so svojimi priateľmi z umeleckej scény. Amelia (ALI LIEBERTOVÁ) je naopak úspešná právnička v oblasti zábavného práva, ktorá po zrušenom zasnúbení vkladá všetku svoju energiu do práce v advokátskej kancelárii svoho otca. Daniella a Amelia sa zoznámia vďaka svojim rodičom, ktorí sa poznajú z vysokej školy. Amelia požiada Daniellu, aby ju sprevádzala na vianočnom večierku advokátskej kancelárie jej otca, ktorý si želá, aby na firemnú párty prišla s partnerom. Daniela súhlasí, pretože aj ona chce svojim rodičom ukázať, že na Vianoce nebude sama.
+Čím viac sa však mladé ženy vzáojmne spoznávajú, tým silnejšie sa stáva ich spojenie – až sa z hry na priateľstvo náhle vyvinú skutočné city.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_624" start="20261219021000 +0100" stop="20261219025000 +0100">
-    <title lang="cs">Prvé oddelenie</title>
-    <desc lang="cs">Krimiseriál SR (2010). Hrajú: P. Rúfus, V. Paulovičová, J. Dobrík, O. Daniš, E. Píš. Réžia Roman Fábian</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_620" start="20261221035000 +0100" stop="20261221044500 +0100">
+    <title lang="cs">Nové bývanie</title>
   </programme>
-  <programme channel="ch_624" start="20261219025000 +0100" stop="20261219033500 +0100">
-    <title lang="cs">Podviedol ma milionár (3)</title>
-    <desc lang="cs">Pri pátraní po podvodníkoch na Cypre sa okradnutá Britka ocitne v životnom nebezpečenstve a gang ju unesie. Čerstvo rozvedenú ženu počas búrlivého dovolenkového romániku na Cypre okradnú o životné úspory. Sama sa pustí do nebezpečnej hry. Na vlastnú päsť sa pokúša vypátrať podvodníka, jeho komplicov a jeho predchádzajúce obete – ďalšie okradnuté ženy. Ocitne sa však v ohrození života a podvodník Niko ju so zbraňou v ruku odvlečie na jeho vzdialenú farmu, Pomaly sa odhaľujú praktiky medzinárodného gangu. Čerstvo rozvedená Emma sníva o novom začiatku. Na Cypre spozná atraktívneho majiteľa hotela Nika a vrhne sa do vášnivého romániku s milionárom. Čoskoro sa však krásne ľúbostné dobrodružstvo zmení na desivú nočnú moru. Emma Waltersová sníva o novom začiatku. Nedávno sa rozviedla a márne sa snaží zmieriť so svojou dospelou dcérou Susie. Urobí drastické rozhodnutie, utečie z Anglicka a odcestuje si oddýchnuť na Cyprus. Na rajskom ostrove sa Emma zoznámi s bohatým hotelierom Nikom Angelim, a prežíva vášnivý dovolenkový ľúbostný vzťah. Niko má však skryté plány a čoskoro sa skvelé dobrodružstvo lásky zmení na desivú nočnú moru. Keď Emma zistí, že nápadník ju podviedol a pripravil o celoživotné úspory, požiada svojho bývalého manžela Petea, aby jej pomohol peniaze zachrániť.</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_620" start="20261221044500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Riskuj!- Špeciál šampiónov</title>
   </programme>
-  <programme channel="ch_624" start="20261219033500 +0100" stop="20261219041500 +0100">
-    <title lang="cs">Podviedol ma milionár (4)</title>
+  <programme channel="ch_620" start="20261221060000 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Profesionáli</title>
   </programme>
-  <programme channel="ch_624" start="20261219041500 +0100" stop="20261219044000 +0100">
-    <title lang="cs">Krimi</title>
+  <programme channel="ch_620" start="20261221070000 +0100" stop="20261221082000 +0100">
+    <title lang="cs">Panelák (183)</title>
   </programme>
-  <programme channel="ch_624" start="20261219044000 +0100" stop="20261219055500 +0100">
-    <title lang="cs">Extrémne prípady</title>
+  <programme channel="ch_620" start="20261221082000 +0100" stop="20261221093000 +0100">
+    <title lang="cs">Panelák (184)</title>
   </programme>
-  <programme channel="ch_624" start="20261219055500 +0100" stop="20261219082000 +0100">
-    <title lang="cs">Policajti v akcii</title>
+  <programme channel="ch_620" start="20261221093000 +0100" stop="20261221102500 +0100">
+    <title lang="cs">9-1-1 (9)</title>
   </programme>
-  <programme channel="ch_624" start="20261219082000 +0100" stop="20261219110000 +0100">
-    <title lang="cs">Vraždy v Midsomeri (1)</title>
+  <programme channel="ch_620" start="20261221102500 +0100" stop="20261221111500 +0100">
+    <title lang="cs">9-1-1 (10)</title>
   </programme>
-  <programme channel="ch_624" start="20261219110000 +0100" stop="20261219120000 +0100">
-    <title lang="cs">Elsbeth (7)</title>
+  <programme channel="ch_620" start="20261221111500 +0100" stop="20261221131000 +0100">
+    <title lang="cs">Vianočná pieseň</title>
   </programme>
-  <programme channel="ch_624" start="20261219120000 +0100" stop="20261219132000 +0100">
-    <title lang="cs">Elsbeth (8)</title>
+  <programme channel="ch_620" start="20261221131000 +0100" stop="20261221150500 +0100">
+    <title lang="cs">Vianočné želanie</title>
   </programme>
-  <programme channel="ch_624" start="20261219132000 +0100" stop="20261219142500 +0100">
-    <title lang="cs">Divoká dvojka (4)</title>
+  <programme channel="ch_620" start="20261221150500 +0100" stop="20261221170000 +0100">
+    <title lang="cs">Vianočné pečenie</title>
   </programme>
-  <programme channel="ch_624" start="20261219142500 +0100" stop="20261219153000 +0100">
-    <title lang="cs">Divoká dvojka (5)</title>
+  <programme channel="ch_620" start="20261221170000 +0100" stop="20261221191000 +0100">
+    <title lang="cs">Vianočné nadčasy</title>
   </programme>
-  <programme channel="ch_624" start="20261219153000 +0100" stop="20261219175500 +0100">
-    <title lang="cs">Vraždy v Midsomeri (5)</title>
+  <programme channel="ch_620" start="20261221191000 +0100" stop="20261221201000 +0100">
+    <title lang="cs">Profesionáli</title>
   </programme>
-  <programme channel="ch_624" start="20261219175500 +0100" stop="20261219201000 +0100">
-    <title lang="cs">Vraždy v Brokenwoode (1)</title>
+  <programme channel="ch_620" start="20261221201000 +0100" stop="20261221224000 +0100">
+    <title lang="cs">Vianočný príbeh</title>
   </programme>
-  <programme channel="ch_624" start="20261219201000 +0100" stop="20261219221000 +0100">
-    <title lang="cs">Smrtiace teplo</title>
-  </programme>
-  <programme channel="ch_624" start="20261219221000 +0100" stop="20261220001000 +0100">
-    <title lang="cs">Normal</title>
+  <programme channel="ch_620" start="20261221224000 +0100" stop="20261222003000 +0100">
+    <title lang="cs">Grizly</title>
   </programme>
   <programme channel="ch_624" start="20261220001000 +0100" stop="20261220011000 +0100">
     <title lang="cs">Kriminálka Kraj (8)</title>
@@ -1169,74 +1088,69 @@
   <programme channel="ch_624" start="20261220220500 +0100" stop="20261221000000 +0100">
     <title lang="cs">Čas pracuje pre vraha</title>
   </programme>
-  <programme channel="ch_578" start="20261219004000 +0100" stop="20261219013000 +0100">
-    <title lang="cs">Kriminálka Kraj (10)</title>
+  <programme channel="ch_624" start="20261221000000 +0100" stop="20261221025500 +0100">
+    <title lang="cs">Muži, ktorí nenávidia ženy</title>
+    <desc lang="cs">Mikael Blomkvist je nezamestnaný investigatívny novinár, odhodlaný očistiť svoju povesť, pretože ho obvinili z verejného osočovania. Henrik Vanger – jeden z najbohatších priemyselníkov vo Švédsku, ho povolal aby rozlúštil tajomstvo dávneho zmiznutia jeho milovanej 16-ročnej netere Harriet. Vanger je presvedčený, že ju zavraždil niektorý z členov jeho rodiny. Novinár odchádza na odľahlý rodinný ostrov pri zamrznutom švédskom pobreží, kde Harriet pred štyridsiatimi rokmi zmizla z rodinného stretnutia. Mikael netuší, čo tam na neho čaká. V tom istom čase poveria Lisbeth Salanderovú, výstrednú, ale veľmi úspešnú detektívku spoločnosti Milton Security, aby preverila Blomkvista. A táto úloha ju napokon spojí s Mikaelom a spoločne vyšetrujú vraždu Harriet Vangerovej.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_578" start="20261219013000 +0100" stop="20261219021000 +0100">
-    <title lang="cs">Policisté v akci</title>
+  <programme channel="ch_624" start="20261221025500 +0100" stop="20261221034000 +0100">
+    <title lang="cs">Divoká dvojka (7)</title>
+    <desc lang="cs">Max a Ellis vyrážajú v utajení do odľahlého prírodneho centra pre digitálnu detoxikáciu prepracovaných podnikateľov, aby odhalili nebezpečnú sektu a objasnili vraždu jej bývalého člena. Detektívi vymenia smartfóny za kvetinové vence, žijú v jurtách a postupne zisťujú, že za duchovnou očistou sa skrýva premyslený krypto podvod. Po záhadnej smrti podnikateľa sa Max a Ellis v utajení infiltrujú do uzavretej komunity odľahlého centra pre digitálnu detoxikáciu s názvom Apiary. Prostredie pripomínajúce kult vedie charizmatický guru – tajomná Celeste, ktorú jej nasledovníci oslovujú ako kráľovnú. Detektívi odhalia, že spiritualita a odpojenie od technológií slúžia len ako zásterka. Márnivá Celeste sa zameriava na bohatých technologických podnikateľov, ktorých v nestrážených chvíľach okráda o kryptomeny, čo súvisí s vraždou bývalého člena komunity. Dôsledný kanadský policajt Cole Ellis a šarmantná podvodníčka Max Mitchellová spoločne bojujú proti zločinu. On je poctivý policajt, ktorý dodržiava pravidlá. Ona je očarujúca podvodníčka, ktorá ich porušuje. Cole Ellis a Max Mitchellová sú dve extrémne odlišné osobnosti, ktoré však tvoria skvelý tím a spoločne vyšetrujú závažné zločiny vo Vancouveri.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
-  <programme channel="ch_578" start="20261219021000 +0100" stop="20261219023000 +0100">
-    <title lang="cs">První oddělení</title>
+  <programme channel="ch_624" start="20261221034000 +0100" stop="20261221042500 +0100">
+    <title lang="cs">Temnota (5)</title>
   </programme>
-  <programme channel="ch_578" start="20261219023000 +0100" stop="20261219032000 +0100">
-    <title lang="cs">Soudní síň</title>
+  <programme channel="ch_624" start="20261221042500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Temnota (6)</title>
   </programme>
-  <programme channel="ch_578" start="20261219032000 +0100" stop="20261219040500 +0100">
-    <title lang="cs">Soudní síň</title>
+  <programme channel="ch_624" start="20261221051500 +0100" stop="20261221084000 +0100">
+    <title lang="cs">Policajti v akcii</title>
   </programme>
-  <programme channel="ch_578" start="20261219040500 +0100" stop="20261219045500 +0100">
-    <title lang="cs">Soudní síň</title>
+  <programme channel="ch_624" start="20261221084000 +0100" stop="20261221094500 +0100">
+    <title lang="cs">Prvé oddelenie</title>
   </programme>
-  <programme channel="ch_578" start="20261219045500 +0100" stop="20261219051500 +0100">
-    <title lang="cs">Krimi</title>
+  <programme channel="ch_624" start="20261221094500 +0100" stop="20261221104500 +0100">
+    <title lang="cs">Ochrana svedkov (8)</title>
   </programme>
-  <programme channel="ch_578" start="20261219051500 +0100" stop="20261219055000 +0100">
-    <title lang="cs">Noviny</title>
+  <programme channel="ch_624" start="20261221104500 +0100" stop="20261221120000 +0100">
+    <title lang="cs">Ochrana svedkov (9)</title>
   </programme>
-  <programme channel="ch_578" start="20261219055000 +0100" stop="20261219065500 +0100">
-    <title lang="cs">Soudní síň - nové případy</title>
+  <programme channel="ch_624" start="20261221120000 +0100" stop="20261221130000 +0100">
+    <title lang="cs">Zelenáč (7)</title>
   </programme>
-  <programme channel="ch_578" start="20261219065500 +0100" stop="20261219080500 +0100">
-    <title lang="cs">Soudní síň - nové případy</title>
+  <programme channel="ch_624" start="20261221130000 +0100" stop="20261221140000 +0100">
+    <title lang="cs">Zelenáč (8)</title>
   </programme>
-  <programme channel="ch_578" start="20261219080500 +0100" stop="20261219090000 +0100">
-    <title lang="cs">Soudní síň - cz</title>
+  <programme channel="ch_624" start="20261221140000 +0100" stop="20261221150000 +0100">
+    <title lang="cs">Magnum (13)</title>
   </programme>
-  <programme channel="ch_578" start="20261219090000 +0100" stop="20261219095000 +0100">
-    <title lang="cs">Soudní síň - cz</title>
+  <programme channel="ch_624" start="20261221150000 +0100" stop="20261221160000 +0100">
+    <title lang="cs">Magnum (14)</title>
   </programme>
-  <programme channel="ch_578" start="20261219095000 +0100" stop="20261219105500 +0100">
-    <title lang="cs">Žena za pultem (11)</title>
+  <programme channel="ch_624" start="20261221160000 +0100" stop="20261221170000 +0100">
+    <title lang="cs">Ochrana svedkov (10)</title>
   </programme>
-  <programme channel="ch_578" start="20261219105500 +0100" stop="20261219121500 +0100">
-    <title lang="cs">Žena za pultem (12)</title>
+  <programme channel="ch_624" start="20261221170000 +0100" stop="20261221180000 +0100">
+    <title lang="cs">Ochrana svedkov (11)</title>
   </programme>
-  <programme channel="ch_578" start="20261219121500 +0100" stop="20261219141500 +0100">
-    <title lang="cs">Svatba upírů</title>
+  <programme channel="ch_624" start="20261221180000 +0100" stop="20261221190000 +0100">
+    <title lang="cs">Zelenáč (9)</title>
   </programme>
-  <programme channel="ch_578" start="20261219141500 +0100" stop="20261219155500 +0100">
-    <title lang="cs">Prázdniny pro psa</title>
+  <programme channel="ch_624" start="20261221190000 +0100" stop="20261221201000 +0100">
+    <title lang="cs">Zelenáč (10)</title>
   </programme>
-  <programme channel="ch_578" start="20261219155500 +0100" stop="20261219164500 +0100">
-    <title lang="cs">15 min. kuchař</title>
+  <programme channel="ch_624" start="20261221201000 +0100" stop="20261221210500 +0100">
+    <title lang="cs">Divoká dvojka (8)</title>
   </programme>
-  <programme channel="ch_578" start="20261219164500 +0100" stop="20261219180000 +0100">
-    <title lang="cs">Na chalupě</title>
+  <programme channel="ch_624" start="20261221210500 +0100" stop="20261221220500 +0100">
+    <title lang="cs">Vraždy pod imelom (1)</title>
   </programme>
-  <programme channel="ch_578" start="20261219180000 +0100" stop="20261219190000 +0100">
-    <title lang="cs">Nové bydlení</title>
+  <programme channel="ch_624" start="20261221220500 +0100" stop="20261221230500 +0100">
+    <title lang="cs">Vraždy pod imelom (2)</title>
   </programme>
-  <programme channel="ch_578" start="20261219190000 +0100" stop="20261219193000 +0100">
-    <title lang="cs">Krimi</title>
-  </programme>
-  <programme channel="ch_578" start="20261219193000 +0100" stop="20261219202000 +0100">
-    <title lang="cs">Noviny</title>
-  </programme>
-  <programme channel="ch_578" start="20261219202000 +0100" stop="20261219222500 +0100">
-    <title lang="cs">V sedmém nebi</title>
-  </programme>
-  <programme channel="ch_578" start="20261219222500 +0100" stop="20261220001500 +0100">
-    <title lang="cs">Svátky jako z obrázku</title>
+  <programme channel="ch_624" start="20261221230500 +0100" stop="20261222000500 +0100">
+    <title lang="cs">Šťastné a krvavé: Vraždy cez Vianoce (1)</title>
   </programme>
   <programme channel="ch_578" start="20261220001500 +0100" stop="20261220010500 +0100">
     <title lang="cs">Soudní síň - nové případy</title>
@@ -1304,54 +1218,82 @@
   <programme channel="ch_578" start="20261220222000 +0100" stop="20261221001000 +0100">
     <title lang="cs">Vzorec na lásku</title>
   </programme>
-  <programme channel="ch_622" start="20261219000500 +0100" stop="20261219015500 +0100">
-    <title lang="cs">Uspávanka</title>
-    <desc lang="cs">Jonathan (GARRETT HEDLUND), ktorý sa svojej rodine už dávno odcudzil, jedného dňa zistí, že sa jeho smrteľne chorý otec Robert (RICHARD JENKINS) rozhodol dať v priebehu nasledujúcich štyridsaťosem hodín odpojiť od prístrojov. Počas tohto krátkeho času sa odohrá životná dráma.
-Robert rozohrá hru kto z koho, aby získal späť všetko, o čo ho pripravili rodina aj choroba. Rozvíri sa debata o právach pacientov a ľudskej slobode. Jonathan sa zmieri so svojím otcom, znovu nadviaže kontakt s matkou, sestrou aj bývalou láskou. Opäť dokáže nájsť slová, a to vďaka dvom nečakaným spojencom a pomocníkom – mladej pacientky, ktorá je na svoj vek veľmi múdra, a racionálne zmýšľajúcej zdravotnej sestry.</desc>
-    <category lang="cs">Film</category>
+  <programme channel="ch_578" start="20261221001000 +0100" stop="20261221005000 +0100">
+    <title lang="cs">Soudní síň - cz</title>
   </programme>
-  <programme channel="ch_622" start="20261219015500 +0100" stop="20261219032000 +0100">
-    <title lang="cs">Preteky s časom</title>
-    <desc lang="cs">Karina (OLGA KURYLENKOVÁ) sa odcudzila svojej dcére, pretože v minulosti holdovala drogám. Neskôr zmenila svoj život od základov, aby všetko odčinila a znovu našla cestu k svojmu dieťaťu.
-V súčasnosti Karina pracuje na dve zmeny až do hlbokej noci. Už niekoľko týždňov sa pripravuje na návštevu svojej dcéry Lucy (ALICE ASTONSOVÁ) a robí všetko pre to, aby ich stretnutie odohralo bez problémov, výčitiek a hádok.
-Ale práve keď Karina jednej noci odchádza z práce, počuje výstrel z pištole s tlmičom a telo, ktoré rozbije okno. Keď zdvihne zrak, stretne sa s pohľadom muža, ktorý stlačil spúšť a stojí nad svojou obeťou a kufríkom. Karina sa pokúsi utiecť, ale zabijak ju chytí.
-Keďže videla jeho tvár, muž so zbraňou ju berie so sebou a prinúti robiť všetko, čo jej prikáže. Počas dlhej noci Karina bližšie spoznáva svojho únoscu Coveka (OLIVER TREVENA), neľútostného nájomného vraha, ktorý skrýva tajomstvo - neúnavne prenasleduje muža, ktorý mu niečo ukradol.
-Za všetkým stojí zločinecký boss Silvio (HARVEY KEITEL). Ten využíva svojich prisluhovačov a svoj dôvtip, aby prinútil Coveka a Karinu vydať sa na riskantnú misiu. Majú na výber: môžu mu dať to, čo chce, výmenou za životy tých, ktorých milujú, alebo môžu ukončiť noc krvavým pokusom o vzburu a pomstu.
-Skôr než Karina opäť uvidí svoju dcéru, musí bojovať s časom, políciou, drogovým dílerom Marcom (ANDREA GAROLAFO) a jeho poskokom Wiry Teenom (GIULIANO LOGOS), svojím starým drogovým životom a podsvetím.</desc>
-    <category lang="cs">Film</category>
+  <programme channel="ch_578" start="20261221005000 +0100" stop="20261221013000 +0100">
+    <title lang="cs">Soudní síň - cz</title>
   </programme>
-  <programme channel="ch_622" start="20261219032000 +0100" stop="20261219061000 +0100">
-    <title lang="cs">Posledná hranica</title>
+  <programme channel="ch_578" start="20261221013000 +0100" stop="20261221022500 +0100">
+    <title lang="cs">Rodinné záležitosti</title>
+    <desc lang="cs">Tchyně anebo milenka, Tak kdo je tu svině? Všechny rodinné záležitosti by měly zůstat v rodině. Ne vždy se to však podaří. Seriál TV JOJ přináší reálné příběhy obyčejných lidí ze slovenských měst a vesnic. Jsou to příběhy lidí, kteří se ocitli v krizové situaci. Zatímco se konflikt mezi lidmi dostane až před soud, to nejpikantnější se odehrává přímo u nich doma nebo u sousedů. Nepříjemné životní zážitky a příběhy, jakými jsou například nedořešený rozvod, boj proti nepřizpůsobivým sousedům či problémy s agresivními sousedy, již mnozí diváci jistě dobře znají, protože je sami prožili na vlastní kůži.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
-  <programme channel="ch_622" start="20261219061000 +0100" stop="20261219075000 +0100">
-    <title lang="cs">Kto rozsvieti Vianoce?</title>
+  <programme channel="ch_578" start="20261221022500 +0100" stop="20261221032000 +0100">
+    <title lang="cs">Na chalupě</title>
   </programme>
-  <programme channel="ch_622" start="20261219075000 +0100" stop="20261219093000 +0100">
-    <title lang="cs">Sladké Vianoce</title>
+  <programme channel="ch_578" start="20261221032000 +0100" stop="20261221041000 +0100">
+    <title lang="cs">Nové bydlení</title>
   </programme>
-  <programme channel="ch_622" start="20261219093000 +0100" stop="20261219110500 +0100">
-    <title lang="cs">Viamoce, aké majú byť</title>
+  <programme channel="ch_578" start="20261221041000 +0100" stop="20261221043000 +0100">
+    <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_622" start="20261219110500 +0100" stop="20261219124500 +0100">
-    <title lang="cs">Rodinu si nevyberieš</title>
+  <programme channel="ch_578" start="20261221043000 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Noviny</title>
   </programme>
-  <programme channel="ch_622" start="20261219124500 +0100" stop="20261219150500 +0100">
-    <title lang="cs">Kincsem</title>
+  <programme channel="ch_578" start="20261221050500 +0100" stop="20261221054000 +0100">
+    <title lang="cs">Záchranáři v akci</title>
   </programme>
-  <programme channel="ch_622" start="20261219150500 +0100" stop="20261219165500 +0100">
-    <title lang="cs">Daj si pohov, mladý! 2</title>
+  <programme channel="ch_578" start="20261221054000 +0100" stop="20261221065000 +0100">
+    <title lang="cs">Divocí koně (74)</title>
   </programme>
-  <programme channel="ch_622" start="20261219165500 +0100" stop="20261219183500 +0100">
-    <title lang="cs">Lassie: Nové dobrodružstvo</title>
+  <programme channel="ch_578" start="20261221065000 +0100" stop="20261221075000 +0100">
+    <title lang="cs">Policisté v akci</title>
   </programme>
-  <programme channel="ch_622" start="20261219183500 +0100" stop="20261219201500 +0100">
-    <title lang="cs">Princezná a profesor</title>
+  <programme channel="ch_578" start="20261221075000 +0100" stop="20261221085500 +0100">
+    <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_622" start="20261219201500 +0100" stop="20261219221000 +0100">
-    <title lang="cs">Vojna o dedičstvo</title>
+  <programme channel="ch_578" start="20261221085500 +0100" stop="20261221095500 +0100">
+    <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_622" start="20261219221000 +0100" stop="20261220000000 +0100">
-    <title lang="cs">Fakjú pán profesor 2</title>
+  <programme channel="ch_578" start="20261221095500 +0100" stop="20261221105500 +0100">
+    <title lang="cs">Policisté v akci</title>
+  </programme>
+  <programme channel="ch_578" start="20261221105500 +0100" stop="20261221115500 +0100">
+    <title lang="cs">Nové bydlení</title>
+  </programme>
+  <programme channel="ch_578" start="20261221115500 +0100" stop="20261221131000 +0100">
+    <title lang="cs">Divocí koně (75)</title>
+  </programme>
+  <programme channel="ch_578" start="20261221131000 +0100" stop="20261221142500 +0100">
+    <title lang="cs">Divocí koně (76)</title>
+  </programme>
+  <programme channel="ch_578" start="20261221142500 +0100" stop="20261221151000 +0100">
+    <title lang="cs">Soudní síň - cz</title>
+  </programme>
+  <programme channel="ch_578" start="20261221151000 +0100" stop="20261221160000 +0100">
+    <title lang="cs">První oddělení</title>
+  </programme>
+  <programme channel="ch_578" start="20261221160000 +0100" stop="20261221170000 +0100">
+    <title lang="cs">Policisté v akci</title>
+  </programme>
+  <programme channel="ch_578" start="20261221170000 +0100" stop="20261221180000 +0100">
+    <title lang="cs">Soudní síň</title>
+  </programme>
+  <programme channel="ch_578" start="20261221180000 +0100" stop="20261221190000 +0100">
+    <title lang="cs">Soudní síň</title>
+  </programme>
+  <programme channel="ch_578" start="20261221190000 +0100" stop="20261221193000 +0100">
+    <title lang="cs">Krimi</title>
+  </programme>
+  <programme channel="ch_578" start="20261221193000 +0100" stop="20261221202000 +0100">
+    <title lang="cs">Noviny</title>
+  </programme>
+  <programme channel="ch_578" start="20261221202000 +0100" stop="20261221221500 +0100">
+    <title lang="cs">Doktor z hor</title>
+  </programme>
+  <programme channel="ch_578" start="20261221221500 +0100" stop="20261222000500 +0100">
+    <title lang="cs">Velké rodinné Vánoce</title>
   </programme>
   <programme channel="ch_622" start="20261220000000 +0100" stop="20261220014500 +0100">
     <title lang="cs">Miliardové výkupné</title>
@@ -1402,98 +1344,51 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_622" start="20261220215500 +0100" stop="20261221000000 +0100">
     <title lang="cs">Fakjú princezné</title>
   </programme>
-  <programme channel="ch_556" start="20261219060000 +0100" stop="20261219061500 +0100">
-    <title lang="cs">MalinyJamológia 2</title>
+  <programme channel="ch_622" start="20261221000000 +0100" stop="20261221013000 +0100">
+    <title lang="cs">Stopa vraha</title>
+    <desc lang="cs">Chicagský detektív Dan Lawson cestuje do Škótska, aby spolupracoval so škótskym detektívom Glenom Boydom. Objavil sa totiž sadistický sériový vrah, ktorého zločiny sa zhodujú s nevyriešeným prípadom, ktorý Lawson vyšetroval pred piatimi rokmi. Desivý vzorec vrahovho konania je rovnaký. Teraz už len nájsť spôsob ako ho zastaviť skôr, než si vyžiada svoju ďalšiu obeť.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_556" start="20261219061500 +0100" stop="20261219062500 +0100">
-    <title lang="cs">Kikirikí</title>
+  <programme channel="ch_622" start="20261221013000 +0100" stop="20261221031500 +0100">
+    <title lang="cs">Borg/McEnroe</title>
+    <desc lang="cs">Príbeh o cene úspechu. Slávny tenisový zápas medzi pokojným, trpezlivým Björnom Borgom a neskrotným uzlíkom nervov Johnom McEnroeom. V roku 1980 sa na najprestížnejšom tenisovom turnaji sveta vo Wimbledone stretli vo finále mužov dvaja najlepší svetoví tenisti. Švéd Björn Borg je svetovou jednotkou a nesporný kráľ Wimbledonu. Štyrikrát za sebou vyhral turnaj a chystá sa obhájiť svoju pozíciu po piaty raz. Jeho súper Američan McEnroe ale predstavuje vážnu hrozbu na ceste k ďalšiemu titulu. Jeho výbušné sebavedomie a divoký temperament predsa len naruší Borgov ľadový pokoj a prísnu disciplínu. Ako sa blíži osudný zápas, ponárajú sa obaja do svojich myšlienok a spomienok. Samotné finále je dych vyrážajúcim zážitkom a je považované za jeden z najlepších tenisových súbojov v histórii. Je to tiež dokonalý záver stretu dvoch odlišných pováh - ohňa a vody. D. Goritsas, C. Ljungmark.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_556" start="20261219062500 +0100" stop="20261219063500 +0100">
-    <title lang="cs">Kouzlování</title>
+  <programme channel="ch_622" start="20261221031500 +0100" stop="20261221044000 +0100">
+    <title lang="cs">Princezná a profesor</title>
   </programme>
-  <programme channel="ch_556" start="20261219063500 +0100" stop="20261219064500 +0100">
-    <title lang="cs">Zabij nudu!</title>
+  <programme channel="ch_622" start="20261221044000 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Sylvanian Families: Freyin darček</title>
   </programme>
-  <programme channel="ch_556" start="20261219064500 +0100" stop="20261219065500 +0100">
-    <title lang="cs">O modrém autíčku (6)</title>
+  <programme channel="ch_622" start="20261221060500 +0100" stop="20261221082000 +0100">
+    <title lang="cs">Kincsem – stávka na pomstu</title>
   </programme>
-  <programme channel="ch_556" start="20261219065500 +0100" stop="20261219070500 +0100">
-    <title lang="cs">Staré pověsti české (23)</title>
+  <programme channel="ch_622" start="20261221082000 +0100" stop="20261221095000 +0100">
+    <title lang="cs">Viamoce, aké majú byť</title>
   </programme>
-  <programme channel="ch_556" start="20261219070500 +0100" stop="20261219072000 +0100">
-    <title lang="cs">Broučci (11)</title>
+  <programme channel="ch_622" start="20261221095000 +0100" stop="20261221113500 +0100">
+    <title lang="cs">Druhý dych</title>
   </programme>
-  <programme channel="ch_556" start="20261219072000 +0100" stop="20261219072500 +0100">
-    <title lang="cs">O Dorotce (4)</title>
+  <programme channel="ch_622" start="20261221113500 +0100" stop="20261221132500 +0100">
+    <title lang="cs">Pes, ktorý cestoval vlakom</title>
   </programme>
-  <programme channel="ch_556" start="20261219072500 +0100" stop="20261219074000 +0100">
-    <title lang="cs">Brundibáři (6)</title>
+  <programme channel="ch_622" start="20261221132500 +0100" stop="20261221151000 +0100">
+    <title lang="cs">200% Vlk</title>
   </programme>
-  <programme channel="ch_556" start="20261219074000 +0100" stop="20261219075500 +0100">
-    <title lang="cs">Krakonošovy pohádky (6)</title>
+  <programme channel="ch_622" start="20261221151000 +0100" stop="20261221165000 +0100">
+    <title lang="cs">Jednorožec k Vianociam</title>
   </programme>
-  <programme channel="ch_556" start="20261219075500 +0100" stop="20261219080000 +0100">
-    <title lang="cs">Já Baryk (7)</title>
+  <programme channel="ch_622" start="20261221165000 +0100" stop="20261221183500 +0100">
+    <title lang="cs">Kráľovská noc</title>
   </programme>
-  <programme channel="ch_556" start="20261219080000 +0100" stop="20261219082000 +0100">
-    <title lang="cs">Žofka a její dobrodružství (6)</title>
+  <programme channel="ch_622" start="20261221183500 +0100" stop="20261221201500 +0100">
+    <title lang="cs">Láska na Maledivách</title>
   </programme>
-  <programme channel="ch_556" start="20261219082000 +0100" stop="20261219082500 +0100">
-    <title lang="cs">O Mikešovi (12)</title>
+  <programme channel="ch_622" start="20261221201500 +0100" stop="20261221221500 +0100">
+    <title lang="cs">Ricky Stanicky</title>
   </programme>
-  <programme channel="ch_556" start="20261219082500 +0100" stop="20261219090000 +0100">
-    <title lang="cs">Tisíc a jedna noc (2)</title>
-  </programme>
-  <programme channel="ch_556" start="20261219090000 +0100" stop="20261219101500 +0100">
-    <title lang="cs">Teleshopping</title>
-  </programme>
-  <programme channel="ch_556" start="20261219101500 +0100" stop="20261219113500 +0100">
-    <title lang="cs">Parohy</title>
-  </programme>
-  <programme channel="ch_556" start="20261219113500 +0100" stop="20261219120000 +0100">
-    <title lang="cs">Sochařka z Poličky</title>
-  </programme>
-  <programme channel="ch_556" start="20261219120000 +0100" stop="20261219134000 +0100">
-    <title lang="cs">Chobotnice z II patra</title>
-  </programme>
-  <programme channel="ch_556" start="20261219134000 +0100" stop="20261219140000 +0100">
-    <title lang="cs">Kinosál</title>
-  </programme>
-  <programme channel="ch_556" start="20261219140000 +0100" stop="20261219153500 +0100">
-    <title lang="cs">Májové hvězdy</title>
-  </programme>
-  <programme channel="ch_556" start="20261219153500 +0100" stop="20261219160000 +0100">
-    <title lang="cs">O lidech před pultem a za ním II epocha</title>
-  </programme>
-  <programme channel="ch_556" start="20261219160000 +0100" stop="20261219180000 +0100">
-    <title lang="cs">Musíme si pomáhat</title>
-  </programme>
-  <programme channel="ch_556" start="20261219180000 +0100" stop="20261219192500 +0100">
-    <title lang="cs">Zlatá slepice</title>
-  </programme>
-  <programme channel="ch_556" start="20261219192500 +0100" stop="20261219193500 +0100">
-    <title lang="cs">Kinosál</title>
-  </programme>
-  <programme channel="ch_556" start="20261219193500 +0100" stop="20261219194000 +0100">
-    <title lang="cs">Mach a Šebestová (1)</title>
-  </programme>
-  <programme channel="ch_556" start="20261219194000 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Mach a Šebestová (2)</title>
-  </programme>
-  <programme channel="ch_556" start="20261219200000 +0100" stop="20261219213000 +0100">
-    <title lang="cs">Film na přání: Plavecký mariáš, Stíhán a podezřelý, Iba deň</title>
-  </programme>
-  <programme channel="ch_556" start="20261219213000 +0100" stop="20261219214000 +0100">
-    <title lang="cs">O lidech a tramvajích</title>
-  </programme>
-  <programme channel="ch_556" start="20261219214000 +0100" stop="20261219220000 +0100">
-    <title lang="cs">Kinosál</title>
-  </programme>
-  <programme channel="ch_556" start="20261219220000 +0100" stop="20261219233500 +0100">
-    <title lang="cs">Případ mrtvých spolužáků</title>
-  </programme>
-  <programme channel="ch_556" start="20261219233500 +0100" stop="20261220000000 +0100">
-    <title lang="cs">Teleshopping</title>
+  <programme channel="ch_622" start="20261221221500 +0100" stop="20261222002000 +0100">
+    <title lang="cs">Saltburn</title>
   </programme>
   <programme channel="ch_556" start="20261220060000 +0100" stop="20261220061500 +0100">
     <title lang="cs">MalinyJamológia 2</title>
@@ -1585,88 +1480,104 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_556" start="20261220220000 +0100" stop="20261221000000 +0100">
     <title lang="cs">Bílá vrána</title>
   </programme>
-  <programme channel="ch_589" start="20261219000000 +0100" stop="20261219005000 +0100">
-    <title lang="cs">Války za polárním kruhem (3)</title>
-    <desc lang="cs">Ve vůbec prvním dokumentárním seriálu, který odhaluje roli arktických národů během druhé světové války, se dozvíte, jaký význam měla tato oblast v dosud nejglobálnějším konfliktu. Na pozadí ohromujícího, ale neúprosného polárního kruhu sledujte potápěče pátrající po vracích německých letadel, archeology zkoumající skryté masové hroby a historiky, kteří vyhledávají tajné pobřežní pevnosti. Prostřednictvím dosud nezveřejněných kolorovaných archivních záběrů, pokročilého CGI a animovaných map odhalíte převratné události, které se odehrály na ledových severských bojištích.</desc>
-    <category lang="cs">Dokument</category>
+  <programme channel="ch_556" start="20261221060000 +0100" stop="20261221061000 +0100">
+    <title lang="cs">Cesta za pokladem</title>
   </programme>
-  <programme channel="ch_589" start="20261219005000 +0100" stop="20261219014500 +0100">
-    <title lang="cs">Stierlitz - Skrytá tvář studené války</title>
-    <desc lang="cs">Neohrožený agent Stierlitz! Starší generace si dozajista vzpomene na hrdinu sovětského seriálu 17 zastavení jara ze 70. let. V tomto dokumentu se ovšem prostřednictvím této fiktivní postavy podíváme na skutečnou událost posledních měsíců 2. světové války, takzvané Operace Sunrise. Tehdy hrozilo nebezpečí, že se zbytky německé armády stáhnou do Alp, tam se opevní a budou okupovat i část neutrálního Švýcarska. Proto šéf švýcarských tajných služeb domluvil schůzku generála SS Wolfa s Američany, která měla problému zamezit. Jenže Sověti v tomto kroku viděli znamení, že Amerika dojednává s Němci mír za jejich zády. Tento okamžik tak lze považovat za začátek studené války…</desc>
-    <category lang="cs">Dokument</category>
+  <programme channel="ch_556" start="20261221061000 +0100" stop="20261221062000 +0100">
+    <title lang="cs">Kikirikí</title>
   </programme>
-  <programme channel="ch_589" start="20261219014500 +0100" stop="20261219023000 +0100">
-    <title lang="cs">Nacisté na útěku (3)</title>
-    <desc lang="cs">Třetí říše se hroutí, diktatura končí, nacisté prchají z Evropy. Léta plnění rozkazů a podílení se na hrůzách nacismu z nich učinila oblíbence vůdce, ale také zločince s krví na rukou. Konečné řešení bylo vykonáno, a ti, kdo jej umožnili, jsou nyní hledáni – mrtví nebo živí. Čtyřdílná série sleduje boj za spravedlnost, úsilí přinést klid přeživším holokaustu a připomenout světu, že na tyto zločiny nelze zapomenout. Hon začíná a nikdo neunikne bez trestu.</desc>
-    <category lang="cs">Dokument</category>
+  <programme channel="ch_556" start="20261221062000 +0100" stop="20261221063000 +0100">
+    <title lang="cs">Kouzlování</title>
   </programme>
-  <programme channel="ch_589" start="20261219023000 +0100" stop="20261219025000 +0100">
-    <title lang="cs">Po stopách války (7)</title>
-    <desc lang="cs">Železniční tunely nebo bývalé lomy. Tam všude bychom za druhé světové války našli přísně utajované podzemní továrny. V dalším dílu seriálu Po stopách války vám ukážeme podzemní továrny, ve kterých nakonec nebyla vyrobena ani jedna jediná součástka i místo, kde měl vzniknout největší podzemní komplex na našem území.</desc>
-    <category lang="cs">Dokument</category>
+  <programme channel="ch_556" start="20261221063000 +0100" stop="20261221063500 +0100">
+    <title lang="cs">Zabij nudu!</title>
   </programme>
-  <programme channel="ch_589" start="20261219025000 +0100" stop="20261219034000 +0100">
-    <title lang="cs">Život s Hitlerem (2)</title>
+  <programme channel="ch_556" start="20261221063500 +0100" stop="20261221065000 +0100">
+    <title lang="cs">O modrém autíčku (8)</title>
   </programme>
-  <programme channel="ch_589" start="20261219034000 +0100" stop="20261219044000 +0100">
-    <title lang="cs">Triády: Čínská mafie dobývá svět (1)</title>
+  <programme channel="ch_556" start="20261221065000 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Staré pověsti české (25)</title>
   </programme>
-  <programme channel="ch_589" start="20261219044000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Napoleon v exilu</title>
+  <programme channel="ch_556" start="20261221070000 +0100" stop="20261221072000 +0100">
+    <title lang="cs">Příběhy kocoura Modroočka (1)</title>
   </programme>
-  <programme channel="ch_589" start="20261219060000 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Nacisté na útěku (3)</title>
+  <programme channel="ch_556" start="20261221072000 +0100" stop="20261221072500 +0100">
+    <title lang="cs">O Dorotce (6)</title>
   </programme>
-  <programme channel="ch_589" start="20261219070000 +0100" stop="20261219081500 +0100">
-    <title lang="cs">Poslední tajemství hieroglyfů</title>
+  <programme channel="ch_556" start="20261221072500 +0100" stop="20261221073500 +0100">
+    <title lang="cs">Mach a Šebestová (2)</title>
   </programme>
-  <programme channel="ch_589" start="20261219081500 +0100" stop="20261219092500 +0100">
-    <title lang="cs">Války za polárním kruhem (3)</title>
+  <programme channel="ch_556" start="20261221073500 +0100" stop="20261221075500 +0100">
+    <title lang="cs">Krakonošovy pohádky (8)</title>
   </programme>
-  <programme channel="ch_589" start="20261219092500 +0100" stop="20261219102500 +0100">
-    <title lang="cs">Poslední dny nacistů</title>
+  <programme channel="ch_556" start="20261221075500 +0100" stop="20261221080500 +0100">
+    <title lang="cs">Já Baryk (9)</title>
   </programme>
-  <programme channel="ch_589" start="20261219102500 +0100" stop="20261219112500 +0100">
-    <title lang="cs">Milionové vraždy (6)</title>
+  <programme channel="ch_556" start="20261221080500 +0100" stop="20261221082000 +0100">
+    <title lang="cs">Žofka a její dobrodružství (8)</title>
   </programme>
-  <programme channel="ch_589" start="20261219112500 +0100" stop="20261219115500 +0100">
-    <title lang="cs">Hranice (6)</title>
+  <programme channel="ch_556" start="20261221082000 +0100" stop="20261221082500 +0100">
+    <title lang="cs">O Mikešovi (14)</title>
   </programme>
-  <programme channel="ch_589" start="20261219115500 +0100" stop="20261219130500 +0100">
-    <title lang="cs">Francova Zamora: Kněžské vězení</title>
+  <programme channel="ch_556" start="20261221082500 +0100" stop="20261221090000 +0100">
+    <title lang="cs">Tisíc a jedna noc (4)</title>
   </programme>
-  <programme channel="ch_589" start="20261219130500 +0100" stop="20261219141500 +0100">
-    <title lang="cs">Hitlerův utajený sexuální život (1)</title>
-  </programme>
-  <programme channel="ch_589" start="20261219141500 +0100" stop="20261219152500 +0100">
+  <programme channel="ch_556" start="20261221090000 +0100" stop="20261221101500 +0100">
     <title lang="cs">Teleshopping</title>
   </programme>
-  <programme channel="ch_589" start="20261219152500 +0100" stop="20261219164500 +0100">
-    <title lang="cs">Tutanchamon: Odhalená pravda</title>
+  <programme channel="ch_556" start="20261221101500 +0100" stop="20261221112500 +0100">
+    <title lang="cs">Žalář nejtemnější</title>
   </programme>
-  <programme channel="ch_589" start="20261219164500 +0100" stop="20261219175000 +0100">
-    <title lang="cs">Život s Hitlerem (2)</title>
+  <programme channel="ch_556" start="20261221112500 +0100" stop="20261221120000 +0100">
+    <title lang="cs">Pohádka o Honzovi</title>
   </programme>
-  <programme channel="ch_589" start="20261219175000 +0100" stop="20261219185500 +0100">
-    <title lang="cs">Záhada mumie Rascar Capac</title>
+  <programme channel="ch_556" start="20261221120000 +0100" stop="20261221132500 +0100">
+    <title lang="cs">Kam čert nemůže</title>
   </programme>
-  <programme channel="ch_589" start="20261219185500 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Případ železničních vrahů (1)</title>
+  <programme channel="ch_556" start="20261221132500 +0100" stop="20261221134000 +0100">
+    <title lang="cs">Kubula a Kuba Kubikula</title>
   </programme>
-  <programme channel="ch_589" start="20261219200000 +0100" stop="20261219210500 +0100">
-    <title lang="cs">Franco a Hollywood</title>
+  <programme channel="ch_556" start="20261221134000 +0100" stop="20261221140000 +0100">
+    <title lang="cs">Kinosál</title>
   </programme>
-  <programme channel="ch_589" start="20261219210500 +0100" stop="20261219214000 +0100">
-    <title lang="cs">Skrytá historie Československa (6)</title>
+  <programme channel="ch_556" start="20261221140000 +0100" stop="20261221153000 +0100">
+    <title lang="cs">Dnes o půl jedenácté</title>
   </programme>
-  <programme channel="ch_589" start="20261219214000 +0100" stop="20261219224500 +0100">
-    <title lang="cs">Peklo na zemi: 2. světová válka (7)</title>
+  <programme channel="ch_556" start="20261221153000 +0100" stop="20261221160000 +0100">
+    <title lang="cs">Krvavé Česko 2 (1)</title>
   </programme>
-  <programme channel="ch_589" start="20261219224500 +0100" stop="20261219235000 +0100">
-    <title lang="cs">Studená válka na šachovnici</title>
+  <programme channel="ch_556" start="20261221160000 +0100" stop="20261221173500 +0100">
+    <title lang="cs">Vysoká modrá zeď</title>
   </programme>
-  <programme channel="ch_589" start="20261219235000 +0100" stop="20261220004500 +0100">
-    <title lang="cs">Války za polárním kruhem (4)</title>
+  <programme channel="ch_556" start="20261221173500 +0100" stop="20261221174500 +0100">
+    <title lang="cs">Kinosál</title>
+  </programme>
+  <programme channel="ch_556" start="20261221174500 +0100" stop="20261221180000 +0100">
+    <title lang="cs">Filmové minuty</title>
+  </programme>
+  <programme channel="ch_556" start="20261221180000 +0100" stop="20261221194000 +0100">
+    <title lang="cs">Dnes naposled</title>
+  </programme>
+  <programme channel="ch_556" start="20261221194000 +0100" stop="20261221200000 +0100">
+    <title lang="cs">Mach a Šebestová (4)</title>
+  </programme>
+  <programme channel="ch_556" start="20261221200000 +0100" stop="20261221213500 +0100">
+    <title lang="cs">Parta hic</title>
+  </programme>
+  <programme channel="ch_556" start="20261221213500 +0100" stop="20261221214500 +0100">
+    <title lang="cs">Kinosál</title>
+  </programme>
+  <programme channel="ch_556" start="20261221214500 +0100" stop="20261221220000 +0100">
+    <title lang="cs">Filmové minuty</title>
+  </programme>
+  <programme channel="ch_556" start="20261221220000 +0100" stop="20261221232500 +0100">
+    <title lang="cs">Ľalie poľné</title>
+  </programme>
+  <programme channel="ch_556" start="20261221232500 +0100" stop="20261221234000 +0100">
+    <title lang="cs">Poklad v pyramidě</title>
+  </programme>
+  <programme channel="ch_556" start="20261221234000 +0100" stop="20261222000000 +0100">
+    <title lang="cs">Teleshopping</title>
   </programme>
   <programme channel="ch_589" start="20261220004500 +0100" stop="20261220014000 +0100">
     <title lang="cs">Hitlerovo nejstřeženější tajemství: Filmy Evy Braunové</title>
@@ -1745,91 +1656,88 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_589" start="20261220225000 +0100" stop="20261221000000 +0100">
     <title lang="cs">Bunkr: Poslední dny Adolfa Hitlera</title>
   </programme>
-  <programme channel="ch_567" start="20261219000500 +0100" stop="20261219005000 +0100">
-    <title lang="cs">Uvěřit! (3)</title>
-    <desc lang="cs">Příběhy o paranormálních jevech bývají často považovány za fikci až do chvíle, kdy se odehraje něco nepředstavitelného, a i zarytí skeptici se stávají věřícími. V seriálu Uvěřit! se mrazivé výpovědi těch, kteří zažili tyto děsivé příběhy na vlastní kůži, prolínají s rozhovory, archivními záběry a působivými filmovými rekonstrukcemi, aby oživily setkání s jiným světem. Fotograf je napaden neviditelným útočníkem ve strašidelném domě, pár v důchodu je pronásledován zlověstnou bytostí, která proměňuje jejich vysněný domov v noční můru, a přízrak na dálnici vede policistu k neuvěřitelné záchranné akci. Každý příběh se odvíjí jako velkorozpočtový psychologický thriller a postupně se odhalují detaily, které vyvolávají hrůzu a vedou k k nejvíce šokujícím a nevysvětlitelným paranormálním událostem, jaké kdy byly zdokumentovány.</desc>
-    <category lang="cs">Dokument</category>
-  </programme>
-  <programme channel="ch_567" start="20261219005000 +0100" stop="20261219011500 +0100">
-    <title lang="cs">Zločiny v rodině (17)</title>
-    <desc lang="cs">Seriál Zločiny v rodině odhaluje nejotřesnější a nejpřekvapivější zločiny, které se odehrály tam, kde bychom je čekali nejméně – uvnitř rodiny. Každá epizoda přináší skutečné případy, v nichž se příbuzní stávají jak spolupachateli, tak oběťmi: manželé, sourozenci, rodiče i děti. Pořad mapuje šokující vraždy motivované penězi, žárlivostí či touhou po moci, trestnou činnost rodinných klanů, toxické vztahy končící tragédií i proslulé případy, které zaplnily titulní stránky novin.</desc>
-    <category lang="cs">Dokument</category>
-  </programme>
-  <programme channel="ch_567" start="20261219011500 +0100" stop="20261219020500 +0100">
-    <title lang="cs">Války za polárním kruhem (6)</title>
+  <programme channel="ch_589" start="20261221000000 +0100" stop="20261221005000 +0100">
+    <title lang="cs">Války za polárním kruhem (5)</title>
     <desc lang="cs">Ve vůbec prvním dokumentárním seriálu, který odhaluje roli arktických národů během druhé světové války, se dozvíte, jaký význam měla tato oblast v dosud nejglobálnějším konfliktu. Na pozadí ohromujícího, ale neúprosného polárního kruhu sledujte potápěče pátrající po vracích německých letadel, archeology zkoumající skryté masové hroby a historiky, kteří vyhledávají tajné pobřežní pevnosti. Prostřednictvím dosud nezveřejněných kolorovaných archivních záběrů, pokročilého CGI a animovaných map odhalíte převratné události, které se odehrály na ledových severských bojištích.</desc>
     <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_567" start="20261219020500 +0100" stop="20261219025000 +0100">
-    <title lang="cs">Lovci paranormální minulosti (18)</title>
-    <desc lang="cs">Derek Acorah, světově známý jako médium, a jeho tým Lovců minulosti zkoumají nejstrašidelnější budovy na světě. Pomocí Derekových psychických schopností spolu s moderním vybavením pro vyšetřování paranormálních jevů navazují přímý kontakt s duchovním světem a setkávají se s paranormálními aktivitami z jiné dimenze. Lovci se noří hluboko do případů paranormálních jevů ve Spojeném království.</desc>
+  <programme channel="ch_589" start="20261221005000 +0100" stop="20261221014500 +0100">
+    <title lang="cs">Louis Le Prince: Odložený případ</title>
+    <desc lang="cs">Tři roky před Thomasem Edisonem a sedm let před bratry Lumierovými vyvinul Louis Aimé Augustin Le Prince nový přístroj – kameru. Dne 16. září 1890 však za záhadných okolností zmizel poté, co ho jeho bratr doprovodil na nádraží v Dijonu. Kdo je tedy skutečným zakladatelem kinematografie? A co se vlastně stalo s Le Princem?</desc>
     <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_567" start="20261219025000 +0100" stop="20261219033500 +0100">
-    <title lang="cs">Okultní zločiny (8)</title>
+  <programme channel="ch_589" start="20261221014500 +0100" stop="20261221023000 +0100">
+    <title lang="cs">Za oponou médií (1)</title>
+    <desc lang="cs">Dokumentární seriál pojednává o rychlém vývoji způsobů, jakými získáváme zpravodajství. Od novinových článků až po televizní zpravodajství a digitální revoluci, která umožňuje okamžitý přístup k informacím pomocí zařízení v našich dlaních. Ačkoli se způsoby získávání zpráv rychle mění, naše fascinace a touha po informacích zůstává nezměněna. Seriál popisuje a zkoumá některé z nejslavnějších, nejzajímavějších a nejvíce šokujících zpravodajských příběhů minulého století, které se staly mediálním spektáklem, a snaží se odhalit rozdíl mezi událostmi a naším vnímáním, který je podněcován neúnavnými médii. Tento fascinující seriál nabízí nevšední pohled na to, jak se naše vnímání zpráv vyvíjelo v průběhu let. Od prvních novinových článků až po digitální revoluci, která nám umožňuje být v kontaktu s aktuálními událostmi prakticky okamžitě a přináší nám náhled na to, jak jsme se dostali tam, kde jsme dnes. Seriál se zaměřuje na některé z největších zpravodajských příběhů minulého století, které se staly mediálním spektáklem. Od vraždy JFK až po pád Berlínské zdi a nabízí neuvěřitelný pohled na to, jak jsou tyto události prezentovány v médiích a jak jsou vnímány veřejností.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_567" start="20261219033500 +0100" stop="20261219041500 +0100">
-    <title lang="cs">Tajné nacistické základny (1)</title>
+  <programme channel="ch_589" start="20261221023000 +0100" stop="20261221025000 +0100">
+    <title lang="cs">Po stopách války (9)</title>
+    <desc lang="cs">Protižidovské bouře si spojujeme s hitlerovským Německem a druhou světovou válkou. Protižidovské pogromy se ale odehrávaly i v Československu a to dávno před druhou světovou válkou. Jedna z těch největších antisemitských bouří se odehrála jen pár týdnů po vzniku samostatného Československa v malém moravském městě Holešov a dodnes je děsivou ukázkou toho, jak málo stačí k ničení majetku a zabíjení lidí.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_567" start="20261219041500 +0100" stop="20261219051000 +0100">
-    <title lang="cs">Churchill, Roosevelt a Stalin: Nedosažitelný mír</title>
+  <programme channel="ch_589" start="20261221025000 +0100" stop="20261221033500 +0100">
+    <title lang="cs">Kriminální "pomníčky" státu Ontario (1)</title>
   </programme>
-  <programme channel="ch_567" start="20261219051000 +0100" stop="20261219054000 +0100">
-    <title lang="cs">Síla přírodních katastrof (8)</title>
+  <programme channel="ch_589" start="20261221033500 +0100" stop="20261221043500 +0100">
+    <title lang="cs">Triády: Čínská mafie dobývá svět (3)</title>
   </programme>
-  <programme channel="ch_567" start="20261219054000 +0100" stop="20261219060500 +0100">
-    <title lang="cs">Příšery z pražského podzemí</title>
+  <programme channel="ch_589" start="20261221043500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Historie Pompejí</title>
   </programme>
-  <programme channel="ch_567" start="20261219060500 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Pouště a lidé (2)</title>
+  <programme channel="ch_589" start="20261221060000 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Za oponou médií (1)</title>
   </programme>
-  <programme channel="ch_567" start="20261219070000 +0100" stop="20261219100000 +0100">
+  <programme channel="ch_589" start="20261221070000 +0100" stop="20261221080500 +0100">
+    <title lang="cs">Andy Warhol: Život v umění</title>
+  </programme>
+  <programme channel="ch_589" start="20261221080500 +0100" stop="20261221091000 +0100">
+    <title lang="cs">Války za polárním kruhem (5)</title>
+  </programme>
+  <programme channel="ch_589" start="20261221091000 +0100" stop="20261221104500 +0100">
+    <title lang="cs">11/9: Minutu po minutě</title>
+  </programme>
+  <programme channel="ch_589" start="20261221104500 +0100" stop="20261221115000 +0100">
+    <title lang="cs">Milionové vraždy (2)</title>
+  </programme>
+  <programme channel="ch_589" start="20261221115000 +0100" stop="20261221122000 +0100">
+    <title lang="cs">Hranice (8)</title>
+  </programme>
+  <programme channel="ch_589" start="20261221122000 +0100" stop="20261221130000 +0100">
+    <title lang="cs">Kamionem přes zamrzlou Sibiř</title>
+  </programme>
+  <programme channel="ch_589" start="20261221130000 +0100" stop="20261221141000 +0100">
+    <title lang="cs">Hitlerův utajený sexuální život (3)</title>
+  </programme>
+  <programme channel="ch_589" start="20261221141000 +0100" stop="20261221152000 +0100">
     <title lang="cs">Teleshopping</title>
   </programme>
-  <programme channel="ch_567" start="20261219100000 +0100" stop="20261219110500 +0100">
-    <title lang="cs">Duchové Hollywoodu (5)</title>
+  <programme channel="ch_589" start="20261221152000 +0100" stop="20261221162500 +0100">
+    <title lang="cs">Banánová republika</title>
   </programme>
-  <programme channel="ch_567" start="20261219110500 +0100" stop="20261219121000 +0100">
-    <title lang="cs">Rozluštěné písmo dávné říše Elamu</title>
+  <programme channel="ch_589" start="20261221162500 +0100" stop="20261221173500 +0100">
+    <title lang="cs">Řeky a lidé (1)</title>
   </programme>
-  <programme channel="ch_567" start="20261219121000 +0100" stop="20261219124000 +0100">
-    <title lang="cs">Jan Žižka z Trocnova (9)</title>
+  <programme channel="ch_589" start="20261221173500 +0100" stop="20261221185500 +0100">
+    <title lang="cs">Věž v Pise: Nakloněná nehybnost</title>
   </programme>
-  <programme channel="ch_567" start="20261219124000 +0100" stop="20261219141000 +0100">
-    <title lang="cs">Dobývání vesmíru: Závod miliardářů</title>
+  <programme channel="ch_589" start="20261221185500 +0100" stop="20261221200000 +0100">
+    <title lang="cs">Případ železničních vrahů (3)</title>
   </programme>
-  <programme channel="ch_567" start="20261219141000 +0100" stop="20261219151000 +0100">
-    <title lang="cs">Uvěřit! (3)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219151000 +0100" stop="20261219162500 +0100">
+  <programme channel="ch_589" start="20261221200000 +0100" stop="20261221210500 +0100">
     <title lang="cs">Artemis - Ztracený chrám</title>
   </programme>
-  <programme channel="ch_567" start="20261219162500 +0100" stop="20261219173500 +0100">
+  <programme channel="ch_589" start="20261221210500 +0100" stop="20261221213500 +0100">
+    <title lang="cs">Skrytá historie Československa (7)</title>
+  </programme>
+  <programme channel="ch_589" start="20261221213500 +0100" stop="20261221230500 +0100">
+    <title lang="cs">Norimberk: Nacisté před soudem</title>
+  </programme>
+  <programme channel="ch_589" start="20261221230500 +0100" stop="20261221234000 +0100">
+    <title lang="cs">Staré katedrály hovoří</title>
+  </programme>
+  <programme channel="ch_589" start="20261221234000 +0100" stop="20261222004000 +0100">
     <title lang="cs">Války za polárním kruhem (6)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219173500 +0100" stop="20261219183500 +0100">
-    <title lang="cs">Hitlerovo Vlčí doupě</title>
-  </programme>
-  <programme channel="ch_567" start="20261219183500 +0100" stop="20261219193000 +0100">
-    <title lang="cs">Dešifrované záhady (5)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219193000 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Zápisky z Yellowstonu (4)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219200000 +0100" stop="20261219202500 +0100">
-    <title lang="cs">Československá NEJ (7)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219202500 +0100" stop="20261219213500 +0100">
-    <title lang="cs">Ničivá příroda (7)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219213500 +0100" stop="20261219220000 +0100">
-    <title lang="cs">Akta UFO (20)</title>
-  </programme>
-  <programme channel="ch_567" start="20261219220000 +0100" stop="20261219231000 +0100">
-    <title lang="cs">Enigma Sfingy</title>
-  </programme>
-  <programme channel="ch_567" start="20261219231000 +0100" stop="20261220001500 +0100">
-    <title lang="cs">Uvěřit! (4)</title>
   </programme>
   <programme channel="ch_567" start="20261220001500 +0100" stop="20261220004000 +0100">
     <title lang="cs">Zločiny v rodině (18)</title>
@@ -1916,72 +1824,90 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_567" start="20261220231000 +0100" stop="20261221001500 +0100">
     <title lang="cs">Uvěřit! (5)</title>
   </programme>
-  <programme channel="ch_623" start="20261219010500 +0100" stop="20261219024500 +0100">
-    <title lang="cs">Kobra 11 (3)</title>
-    <desc lang="cs">Semir a Vicky prichytia muža, ktorý sa snaží zbaviť tela veľmi mladého dievčaťa. To zomrelo po aplikácii injekcie s falošným botoxom. Tento otrasný nález ich privedie k vyšetrovaniu nebezpečného prípadu, počas ktorého odhalia bolestivé pravdy a znepokojujúce skutočnosti…</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_567" start="20261221001500 +0100" stop="20261221003500 +0100">
+    <title lang="cs">Zločiny v rodině (19)</title>
+    <desc lang="cs">Seriál Zločiny v rodině odhaluje nejotřesnější a nejpřekvapivější zločiny, které se odehrály tam, kde bychom je čekali nejméně – uvnitř rodiny. Každá epizoda přináší skutečné případy, v nichž se příbuzní stávají jak spolupachateli, tak oběťmi: manželé, sourozenci, rodiče i děti. Pořad mapuje šokující vraždy motivované penězi, žárlivostí či touhou po moci, trestnou činnost rodinných klanů, toxické vztahy končící tragédií i proslulé případy, které zaplnily titulní stránky novin.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_623" start="20261219024500 +0100" stop="20261219043000 +0100">
-    <title lang="cs">Kompletná rodina pod stromček</title>
-    <desc lang="cs">Antoine, starý mládenec a milovník rozlúčok so slobodou, získa nových spolubývajúcich – Jeanne a jej dve deti. Antoine (Arnaud Ducret) je štyridsaťročný slobodný muž, ktorý si naplno užíva bezstarostný život bez záväzkov. Na druhej strane mu však začínajú chýbať peniaze, a tak sa rozhodne prenajať voľnú izbu vo svojom byte. Spočiatku sa zdá, že všetko pôjde hladko – o spolubývanie prejaví záujem jeho kamarát. Ten však napokon musí na dlhší čas odísť za prácou do zahraničia. Sľúbi však, že za seba nájde náhradu. Krátko nato príde Antoinovi správa, že namiesto kamaráta sa k nemu nasťahuje Jeanne (Louise Bourgoin). Žena? V Antoinovom byte nikdy žiadna žena nezostala dlhšie než jednu noc. Každá odišla najneskôr ráno a presne tak mu to vyhovovalo. Hoci má z novej spolubývajúcej zmiešané pocity, finančné problémy ho prinútia súhlasiť. Čoskoro však zistí, že situácia má ešte jeden háčik. Jeanne je síce sympatická a príťažlivá žena, no zároveň slobodná matka dvoch malých detí. Antoine sa tak zo dňa na deň ocitá v domácnosti plnej chaosu, detského smiechu, nečakaných komplikácií a nových výziev. To, čo malo byť len obyčajným prenájmom izby, sa postupne mení na dobrodružstvo, ktoré mu obráti život naruby a prinúti ho prehodnotiť svoje predstavy o láske, rodine a zodpovednosti.</desc>
-    <category lang="cs">Film</category>
+  <programme channel="ch_567" start="20261221003500 +0100" stop="20261221012000 +0100">
+    <title lang="cs">Extrémní cesty do neznáma (2)</title>
+    <desc lang="cs">Seriál Extrémní cesty do neznáma odhaluje zapomenuté stopy legend a sleduje dobrodruha Cliffa Simona na jeho cestách. Cliff se vydává do extrémních divočin, aby prozkoumal některé z nejděsivějších mýtů v dějinách, a je odhodlán objevit zdroj těchto tajemných příběhů. Seriál je kombinací vyšetřování, cestopisu a přežití – Cliff při svém pátrání šplhá, plave a plazí se do míst, kam by se většina lidí neodvážila vstoupit. Na své cestě čerpá z rad vědců, šamanů, historiků a svědků, kteří mu poskytují klíčové indicie k rozluštění těchto temných tajemství. Ačkoliv místní průvodci napomáhají s plánováním tras, Cliff vždy vyráží sám, aby objevil nechvalně známé legendy, jako je Ďábel z New Jersey, Mohavský písečný muž z Kalifornie, smrtící Noční chodci z Havaje a mnoho dalších.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_623" start="20261219043000 +0100" stop="20261219051000 +0100">
-    <title lang="cs">Susedské prípady</title>
+  <programme channel="ch_567" start="20261221012000 +0100" stop="20261221020000 +0100">
+    <title lang="cs">Pomsta ze záhrobí (1)</title>
+    <desc lang="cs">Miluju tě až za hrob - Případ Lori Kindradeové Skutečné příběhy lidí, kteří se stali terčem temných a nevysvětlitelných sil. Každá epizoda sleduje vyprávění hlavní postavy – oběti, jež čelí děsivým útokům paranormálních entit. Pátrání po pravdě diváky zavádí do tajemných míst, přes falešné stopy a šokující odhalení. Pomalu budované napětí, hluboký ponor do psychiky postav a mrazivá atmosféra dělají z této série jedinečný pohled za hranici našeho světa – do sféry, kde pomsta přichází z neznáma.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_623" start="20261219051000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Rodinné prípady</title>
+  <programme channel="ch_567" start="20261221020000 +0100" stop="20261221024500 +0100">
+    <title lang="cs">Okultní zločiny (10)</title>
+    <desc lang="cs">Dokumentární série Okultní zločiny není pro slabé povahy. V deseti hodinových epizodách diváci uvidí ty nejhrůznější případy vražd motivovaných smrtící kombinací duševních chorob, nebezpečných rituálů a fanatických náboženských přesvědčení. V dramatických rekonstrukcích jednotlivých případů nahlédnou do myšlenkových pochodů lidí, kteří touží získat nesmrtelnost prostřednictvím sadistických činů, jež konají ve jménu ďábla nebo falešných proroků. Názvy epizod jako Satanovy bestie, Kněžka chaosu či Upíří gang jasně naznačují, že tady jde o opravdu drsnou realitu.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_623" start="20261219060000 +0100" stop="20261219065500 +0100">
-    <title lang="cs">Televízne noviny</title>
+  <programme channel="ch_567" start="20261221024500 +0100" stop="20261221033000 +0100">
+    <title lang="cs">Tajné nacistické základny (3)</title>
+    <desc lang="cs">Od tunelů po věže, pevnosti a komunikační centra - pozůstatky nacistických plánů se stále skrývají po celém světě. Tento fascinující seriál odhaluje nové fakty o Hitlerově taktice a o tom, že druhá světová válka mohla mít zcela jiný průběh. Zánik Třetí říše zanechal mnoho záhad, tajemství a relikvií v podobě podivných staveb roztroušených po celém světě. Ještě dnes jsou pozůstatky nacistických plánů skryty v betonových nacistických základnách, které vznikly mimo Říši. Kostry projektů odhalují záhady a množí se konspirace o scénářích z oblasti science fiction. Od tunelů po věže, pevnosti, obranná stanoviště a komunikační centra, zbytky těchto plánů čekají na odhalení pravdy o Führerových taktikách a snech. Jak se odhalují fakta o těchto pevnostech, je zřejmé, že druhá světová válka mohla skončit zcela jinak. Co plánoval Hitler na ostrově Guernsey v Lamanšském průlivu a proč tam poměrně silně zbrojil? Vila německého inženýra Gustava Wintera na ostrově Fuerteventura byla oficiálně určena pro zemědělské účely. Existuje však řada indicií, že ve skutečnosti sloužila ke zcela jiným cílům. Byla zastávkou na únikové cestě, kterou vysoce postavení nacisté prchali do Jižní Ameriky? A k čemu sloužil projekt v lese u Éperlecques ve Francii? Skrytá pevnost v Normandii vzbuzuje zájem badatelů, jejichž výzkum odhaluje překvapivé a dosud neznámé podrobnosti o Dni D.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_623" start="20261219065500 +0100" stop="20261219074000 +0100">
-    <title lang="cs">Scooby Doo, kde si?!</title>
+  <programme channel="ch_567" start="20261221033000 +0100" stop="20261221042000 +0100">
+    <title lang="cs">Bunkr: Poslední dny Adolfa Hitlera</title>
   </programme>
-  <programme channel="ch_623" start="20261219074000 +0100" stop="20261219075000 +0100">
-    <title lang="cs">Tom a Jerry</title>
+  <programme channel="ch_567" start="20261221042000 +0100" stop="20261221044500 +0100">
+    <title lang="cs">Ve jménu spravedlnosti (2)</title>
   </programme>
-  <programme channel="ch_623" start="20261219075000 +0100" stop="20261219095000 +0100">
-    <title lang="cs">Zlatý kompas</title>
+  <programme channel="ch_567" start="20261221044500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Göringův katalog: Příběh arcizloděje umění</title>
   </programme>
-  <programme channel="ch_623" start="20261219095000 +0100" stop="20261219105500 +0100">
-    <title lang="cs">Pán profesor (12)</title>
+  <programme channel="ch_567" start="20261221060500 +0100" stop="20261221070000 +0100">
+    <title lang="cs">Pouště a lidé (4)</title>
   </programme>
-  <programme channel="ch_623" start="20261219105500 +0100" stop="20261219120500 +0100">
-    <title lang="cs">Pán profesor (13)</title>
+  <programme channel="ch_567" start="20261221070000 +0100" stop="20261221100000 +0100">
+    <title lang="cs">Teleshopping</title>
   </programme>
-  <programme channel="ch_623" start="20261219120500 +0100" stop="20261219135500 +0100">
-    <title lang="cs">Sám doma: Stratení na letisku</title>
+  <programme channel="ch_567" start="20261221100000 +0100" stop="20261221110500 +0100">
+    <title lang="cs">Duchové Hollywoodu (7)</title>
   </programme>
-  <programme channel="ch_623" start="20261219135500 +0100" stop="20261219160500 +0100">
-    <title lang="cs">Popoluška (1)</title>
+  <programme channel="ch_567" start="20261221110500 +0100" stop="20261221120000 +0100">
+    <title lang="cs">Kriminální "pomníčky" státu Ontario (1)</title>
   </programme>
-  <programme channel="ch_623" start="20261219160500 +0100" stop="20261219182000 +0100">
-    <title lang="cs">Popoluška 2/2 (2)</title>
+  <programme channel="ch_567" start="20261221120000 +0100" stop="20261221123000 +0100">
+    <title lang="cs">Jan Žižka z Trocnova (11)</title>
   </programme>
-  <programme channel="ch_623" start="20261219182000 +0100" stop="20261219190000 +0100">
-    <title lang="cs">Smotánka</title>
+  <programme channel="ch_567" start="20261221123000 +0100" stop="20261221133500 +0100">
+    <title lang="cs">Otázky nad obřími blesky</title>
   </programme>
-  <programme channel="ch_623" start="20261219190000 +0100" stop="20261219200000 +0100">
-    <title lang="cs">Televízne noviny</title>
+  <programme channel="ch_567" start="20261221133500 +0100" stop="20261221144000 +0100">
+    <title lang="cs">Uvěřit! (5)</title>
   </programme>
-  <programme channel="ch_623" start="20261219200000 +0100" stop="20261219200500 +0100">
-    <title lang="cs">Počasie</title>
+  <programme channel="ch_567" start="20261221144000 +0100" stop="20261221163500 +0100">
+    <title lang="cs">Spící vrah</title>
   </programme>
-  <programme channel="ch_623" start="20261219200500 +0100" stop="20261219201000 +0100">
-    <title lang="cs">Informácie pre tipujúcich</title>
+  <programme channel="ch_567" start="20261221163500 +0100" stop="20261221173500 +0100">
+    <title lang="cs">Extrémní cesty do neznáma (2)</title>
   </programme>
-  <programme channel="ch_623" start="20261219201000 +0100" stop="20261219201500 +0100">
-    <title lang="cs">Gól mesiaca</title>
+  <programme channel="ch_567" start="20261221173500 +0100" stop="20261221183500 +0100">
+    <title lang="cs">Nacisté nám říkali hrdinové</title>
   </programme>
-  <programme channel="ch_623" start="20261219201500 +0100" stop="20261219203000 +0100">
-    <title lang="cs">Športové noviny</title>
+  <programme channel="ch_567" start="20261221183500 +0100" stop="20261221193000 +0100">
+    <title lang="cs">Dešifrované záhady (7)</title>
   </programme>
-  <programme channel="ch_623" start="20261219203000 +0100" stop="20261219224500 +0100">
-    <title lang="cs">Nezastaviteľná</title>
+  <programme channel="ch_567" start="20261221193000 +0100" stop="20261221200000 +0100">
+    <title lang="cs">Zápisky z Yellowstonu (6)</title>
   </programme>
-  <programme channel="ch_623" start="20261219224500 +0100" stop="20261220010000 +0100">
-    <title lang="cs">96 hodín: Zúčtovanie</title>
+  <programme channel="ch_567" start="20261221200000 +0100" stop="20261221202500 +0100">
+    <title lang="cs">Československá NEJ (9)</title>
+  </programme>
+  <programme channel="ch_567" start="20261221202500 +0100" stop="20261221213000 +0100">
+    <title lang="cs">Anatomie zla</title>
+  </programme>
+  <programme channel="ch_567" start="20261221213000 +0100" stop="20261221220000 +0100">
+    <title lang="cs">Akta UFO (1)</title>
+  </programme>
+  <programme channel="ch_567" start="20261221220000 +0100" stop="20261221231500 +0100">
+    <title lang="cs">Údolí sopek</title>
+  </programme>
+  <programme channel="ch_567" start="20261221231500 +0100" stop="20261222001500 +0100">
+    <title lang="cs">Uvěřit! (6)</title>
   </programme>
   <programme channel="ch_623" start="20261220010000 +0100" stop="20261220024500 +0100">
     <title lang="cs">Nezastaviteľná</title>
@@ -2033,74 +1959,73 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_623" start="20261220231000 +0100" stop="20261221013000 +0100">
     <title lang="cs">Pád Bieleho domu</title>
   </programme>
-  <programme channel="ch_618" start="20261219004500 +0100" stop="20261219013000 +0100">
-    <title lang="cs">Láska na prvý omyl (148)</title>
-    <desc lang="cs">Posmrtne zverejnené video bohatého rodinného patriarchu spojí celú rodinu. Navonok všetci smútia, no v skutočnosti medzi nimi začína tichý boj o dedičstvo v hodnote 600 miliónov tureckých lír. Jeho posledná vôľa je jasná – podiel vo firme získa ten z vnukov, Erol (Cihan Ercan) alebo Onur (Furkan Palalı), ktorý sa ako prvý ožení a bude mať dieťa. Ich ctižiadostivé matky preto okamžite začnú organizovať rande naslepo. Onur sa na jedno z nich vyberie len preto, že ho k tomu prinúti jeho matka. Tam stretne Lale (Demet Özdemir), ktorá čaká na svoje vlastné rande s mladým lekárom - zhodou okolností sa aj on volá Onur. Keďže si navzájom myslia, že sú so svojimi dohodnutými partnermi, strávia spolu divokú noc a ráno sa zobudia v hotelovej izbe číslo 309 bez akejkoľvek spomienky na to, čo sa stalo. O tri mesiace neskôr však Lale zistí, že je tehotná. Keď sa túto správu dozvie Onurova stará mama, rozhodne, že sa musia vziať. To, čo sa začalo ako veľké nedorozumenie, sa tak mení na začiatok chaotického, no zároveň romantického príbehu plného nečakaných zvratov.</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_623" start="20261221013000 +0100" stop="20261221034500 +0100">
+    <title lang="cs">Ostreľovač</title>
+    <desc lang="cs">Ešte včera bývalému vojakovi Bobovi záležalo najmä na jeho cti. Dnes mu však ide o život! A nielen jemu... Bývalý špičkový armádny prieskumník a ostreľovač Bob Lee Swagger (Mark Wahlberg) zavesil kariéru na klinec potom, čo sa stal obeťou jedného obzvlášť nepekného podrazu organizovaného vyššími miestami. Napriek tomu ho na jeho samote vysoko v horách prekvapí penzionovaný plukovník Johnson (Danny Glover), ktorý ho požiada o pomoc. V hre je život amerického prezidenta a údajne len Bobove mimoriadne schopnosti a jeho presná muška môžu túto hrozbu eliminovať. S veľkou nechuťou sa do akcie zapojí a príliš neskoro zistí, že sa stal obeťou podrazu číslo dva. Z hrdinu, na ktorom závisel osud celého národa, sa tak razom stáva "hlavná postava" novinových titulkov, na ktorých je označovaný za osamelého zabijaka, ktorý sa pokúsil zastreliť hlavu štátu. V zúfalom boji s časom má Bob jedinú nádej – zistiť, kto a prečo ho do tohto komplotu zatiahol. Veľa šancí nemá, pretože proti nemu stojí celá krajina a na svojej strane má len neskúseného agenta FBI (Michael Pena) a dievča svojho zabitého parťáka (Kate Mara). Čím ďalej Bob uniká z perfektne pripravenej pasce, tým je mu jasnejšie, že v ohrození nie je len jeho život, ale tiež osud celej Ameriky.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_618" start="20261219013000 +0100" stop="20261219022000 +0100">
-    <title lang="cs">Dcéry pani Fazilet (173)</title>
-    <desc lang="cs">Fazilet sa vracia na rodné miesto a Kudret jej je v pätách. Odhalí sa, čo spája Fazilet a Kudreta. Hazan sa dozvie tajomstvo svojho počatia a skutočnú pravdu o svojom otcovi. Yagiz navštívi Kerime vo väzení. Krátko na to urobí Kerime osudové rozhodnutie.</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_623" start="20261221034500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Rodinné prípady</title>
   </programme>
-  <programme channel="ch_618" start="20261219022000 +0100" stop="20261219030000 +0100">
-    <title lang="cs">Dcéry pani Fazilet (174)</title>
-    <desc lang="cs">Fazilet navštívi Yagiza. Sinan príde za Nil a chce, aby boli opäť spolu. Aká bude jej reakcia? Gökhan odhalí Yasemininu pravú identitu. Selin plánuje svoju pomstu. Ako ovplyvní rodinu Egemenovcov? A aký osud čaká Hazan a Yagiza?</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_623" start="20261221050000 +0100" stop="20261221060000 +0100">
+    <title lang="cs">Televízne noviny</title>
   </programme>
-  <programme channel="ch_618" start="20261219030000 +0100" stop="20261219034000 +0100">
-    <title lang="cs">Chicago Fire (7)</title>
+  <programme channel="ch_623" start="20261221060000 +0100" stop="20261221081500 +0100">
+    <title lang="cs">Teleráno</title>
   </programme>
-  <programme channel="ch_618" start="20261219034000 +0100" stop="20261219041000 +0100">
-    <title lang="cs">Smotánka</title>
+  <programme channel="ch_623" start="20261221081500 +0100" stop="20261221084000 +0100">
+    <title lang="cs">Nou Hau</title>
   </programme>
-  <programme channel="ch_618" start="20261219041000 +0100" stop="20261219051000 +0100">
-    <title lang="cs">Adela show</title>
+  <programme channel="ch_623" start="20261221084000 +0100" stop="20261221100500 +0100">
+    <title lang="cs">Utajený šéf</title>
   </programme>
-  <programme channel="ch_618" start="20261219051000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Oteckovia (11)</title>
+  <programme channel="ch_623" start="20261221100500 +0100" stop="20261221110000 +0100">
+    <title lang="cs">Rodinné prípady</title>
   </programme>
-  <programme channel="ch_618" start="20261219060000 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Zámena manželiek</title>
+  <programme channel="ch_623" start="20261221110000 +0100" stop="20261221115500 +0100">
+    <title lang="cs">Rodinné prípady</title>
   </programme>
-  <programme channel="ch_618" start="20261219070000 +0100" stop="20261219091500 +0100">
-    <title lang="cs">Zámena manželiek</title>
+  <programme channel="ch_623" start="20261221115500 +0100" stop="20261221125500 +0100">
+    <title lang="cs">Kobra 11 (1)</title>
   </programme>
-  <programme channel="ch_618" start="20261219091500 +0100" stop="20261219110500 +0100">
-    <title lang="cs">Vianoce pre celú rodinu</title>
+  <programme channel="ch_623" start="20261221125500 +0100" stop="20261221140000 +0100">
+    <title lang="cs">Kobra 11 (2)</title>
   </programme>
-  <programme channel="ch_618" start="20261219110500 +0100" stop="20261219115500 +0100">
-    <title lang="cs">Chicago Fire (4)</title>
+  <programme channel="ch_623" start="20261221140000 +0100" stop="20261221160000 +0100">
+    <title lang="cs">Kučeravá Sue</title>
   </programme>
-  <programme channel="ch_618" start="20261219115500 +0100" stop="20261219125500 +0100">
-    <title lang="cs">Chicago Fire (5)</title>
+  <programme channel="ch_623" start="20261221160000 +0100" stop="20261221170000 +0100">
+    <title lang="cs">Rodinné prípady</title>
   </programme>
-  <programme channel="ch_618" start="20261219125500 +0100" stop="20261219142000 +0100">
-    <title lang="cs">Smotánka</title>
+  <programme channel="ch_623" start="20261221170000 +0100" stop="20261221172500 +0100">
+    <title lang="cs">Prvé Televízne noviny</title>
   </programme>
-  <programme channel="ch_618" start="20261219142000 +0100" stop="20261219151500 +0100">
-    <title lang="cs">Dobrý doktor (6)</title>
+  <programme channel="ch_623" start="20261221172500 +0100" stop="20261221173000 +0100">
+    <title lang="cs">Prvé Športové noviny</title>
   </programme>
-  <programme channel="ch_618" start="20261219151500 +0100" stop="20261219161000 +0100">
-    <title lang="cs">Dobrý doktor (7)</title>
+  <programme channel="ch_623" start="20261221173000 +0100" stop="20261221175500 +0100">
+    <title lang="cs">Reflex</title>
   </programme>
-  <programme channel="ch_618" start="20261219161000 +0100" stop="20261219171000 +0100">
-    <title lang="cs">Dobrý doktor (8)</title>
+  <programme channel="ch_623" start="20261221175500 +0100" stop="20261221190000 +0100">
+    <title lang="cs">Rodinné prípady</title>
   </programme>
-  <programme channel="ch_618" start="20261219171000 +0100" stop="20261219180500 +0100">
-    <title lang="cs">Dobrý doktor (9)</title>
+  <programme channel="ch_623" start="20261221190000 +0100" stop="20261221200000 +0100">
+    <title lang="cs">Televízne noviny</title>
   </programme>
-  <programme channel="ch_618" start="20261219180500 +0100" stop="20261219191000 +0100">
-    <title lang="cs">Dobrý doktor (10)</title>
+  <programme channel="ch_623" start="20261221200000 +0100" stop="20261221201000 +0100">
+    <title lang="cs">Počasie</title>
   </programme>
-  <programme channel="ch_618" start="20261219191000 +0100" stop="20261219203000 +0100">
-    <title lang="cs">Zámena manželiek</title>
+  <programme channel="ch_623" start="20261221201000 +0100" stop="20261221201500 +0100">
+    <title lang="cs">Informácie pre tipujúcich</title>
   </programme>
-  <programme channel="ch_618" start="20261219203000 +0100" stop="20261219222500 +0100">
-    <title lang="cs">Vianočné spomienky</title>
+  <programme channel="ch_623" start="20261221201500 +0100" stop="20261221203000 +0100">
+    <title lang="cs">Športové noviny</title>
   </programme>
-  <programme channel="ch_618" start="20261219222500 +0100" stop="20261220001500 +0100">
-    <title lang="cs">Božské Vianoce</title>
+  <programme channel="ch_623" start="20261221203000 +0100" stop="20261221224500 +0100">
+    <title lang="cs">Slunce, seno a pár facek</title>
+  </programme>
+  <programme channel="ch_623" start="20261221224500 +0100" stop="20261222003000 +0100">
+    <title lang="cs">Vianočný Kameňák</title>
   </programme>
   <programme channel="ch_618" start="20261220001500 +0100" stop="20261220014500 +0100">
     <title lang="cs">Môj naj Santa</title>
@@ -2151,105 +2076,66 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_618" start="20261220223000 +0100" stop="20261221002500 +0100">
     <title lang="cs">Čarovný večer</title>
   </programme>
-  <programme channel="ch_617" start="20261219010000 +0100" stop="20261219011000 +0100">
-    <title lang="cs">Športové noviny</title>
-    <category lang="cs">Zprávy</category>
+  <programme channel="ch_618" start="20261221002500 +0100" stop="20261221015000 +0100">
+    <title lang="cs">Tajomstvo Vianoc</title>
+    <desc lang="cs">Natalie (Kristina Cole) je majiteľkou úspešnej spoločnosti, ktorá si získala pozornosť významného časopisu. Redakcia pošle reportéra Josha (Andrew Biernat), aby napísal o Nataliinej firme v domnení, že ide o rodinný podnik. Natalie (Kristina Cole) je majiteľkou firmy na výrobu ručne vyrábaných mydiel, ktorá si získa pozornosť významného časopisu. Redakcia pošle reportéra Josha (Andrew Biernat), aby napísal o Nataliinej spoločnosti v domnení, že ide o rodinný podnik. Netuší, že Natalie vedie svoju firmu s pomocou dlhoročných rodinných priateľov Mary (René Ashton), Carlosa (Demi Castro) a Lisy (Amie Dasher). Keďže vie, ako veľmi pomôže článok Mary udržať pri živote jej problémovú farmu s vianočnými stromčekmi, Natalie musí Josha presvedčiť, že jej „rodina“ a vianočné tradície sú skutočné. Keď Josh trávi čas v spoločnosti Natalie a jej „rodiny“, aby napísal svoj článok, všetci sa snažia udržať si fasádu rodinného podniku. Situácia sa ešte viac skomplikuje, keď Josh odhalí pravdu - práve v čase, keď sa s Natalie do seba zamilujú! Josh, nahnevaný, že mu klamali, plánuje farmu opustiť, ale keď vidí, že Nataliin podnik je naozaj prevádzkovaný „rodinným“ úsilím, rozhodne sa zostať, aby bol s Natalie a jej takzvanou rodinou.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_617" start="20261219011000 +0100" stop="20261219014500 +0100">
-    <title lang="cs">Susedia</title>
-    <desc lang="cs">V najbližšej časti Susedov opäť zahviezdi syn Petra Marcina. Po účinkovaní v Hurikáne (milionár s ružou), či v jednej z epizód Susedia (poslíček s pizzou), uvidíme najnovšie Petra Marcina ml. v úlohe Mikuláša. Ako sused Skotnický chodí po paneláku prezlečený za Mikuláša a navštevuje susedov. Nuž a aký by to boli Susedia bez zápletky a prekvapení. Ildikó si Petra Marcina ml. alias Mikuláša pomýli s Lászloóm, ktorý sa v podobnom prestrojení vybral na mikulášsku detskú akciu do Františkovej horárne.</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_618" start="20261221015000 +0100" stop="20261221031000 +0100">
+    <title lang="cs">Šťastné sviatky</title>
+    <desc lang="cs">Keď žena požiada o pomoc spolupracovníka svojej kamarátky, aby pred sviatkami získala veľkú zákazku, uvedomí si, že toho možno majú spoločného viac, než si pôvodne myslela. Keď sa odhodlaná manažérka spoločnosti vyrábajúcej hračky Christy (Kelley Jakle) potrebuje narýchlo naučiť všetko o Chanuke, aby získala pre svoju spoločnosť veľký zákazku, požiada o pomoc kamaráta svojej spolupracovníčky Jonathana (Jake Epstein), ktorý zúfalo potrebuje premeniť svoj staromládenecký byt na krajinu vianočných zázrakov, aby zapôsobil na otca svojej priateľky. Spočiatku si nerozumejú, ale uvedomia si, že na dosiahnutie svojich cieľov potrebujú navzájom svoje sviatočné skúsenosti. Christy sa dozvie o židovských tradíciách, zatiaľ čo Jonathan sa stane majstrom vo výrobe perníkových domčekov. Ako spolu trávia viac času, zisťujú toho o sebe rovnako veľa ako o sviatkoch a uvedomujú si, že ich nový vzťah je možno vážnejší, ako sa na prvý pohľad zdá.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_617" start="20261219014500 +0100" stop="20261219024000 +0100">
-    <title lang="cs">Horná Dolná (9)</title>
-    <desc lang="cs">Bystro príde o prácu a opustí ho manželka. Bystrova tragédia fatálne zasiahne do života Ďurovi a Erike...</desc>
-    <category lang="cs">Seriál</category>
+  <programme channel="ch_618" start="20261221031000 +0100" stop="20261221044500 +0100">
+    <title lang="cs">Vanilkové Vianoce</title>
   </programme>
-  <programme channel="ch_617" start="20261219024000 +0100" stop="20261219045000 +0100">
-    <title lang="cs">Smiechoty</title>
-    <desc lang="cs">Stres sa najlepšie odbúrava smiechom. Hovorí sa, že naozaj najlepší je ten škodoradostný. Preto ani dnes si nenechajte ujsť smiechoty - komické situácie zachytené domácim videom. Aj dnešným večerom vás bude sprevádzať Vilo Rozboril.</desc>
-    <category lang="cs">Zábava</category>
+  <programme channel="ch_618" start="20261221044500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Dobrý doktor (6)</title>
   </programme>
-  <programme channel="ch_617" start="20261219045000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Zig a Sharko</title>
+  <programme channel="ch_618" start="20261221053000 +0100" stop="20261221062000 +0100">
+    <title lang="cs">Búrlivé víno (39)</title>
   </programme>
-  <programme channel="ch_617" start="20261219060000 +0100" stop="20261219064500 +0100">
-    <title lang="cs">Je to možné?!</title>
+  <programme channel="ch_618" start="20261221062000 +0100" stop="20261221075000 +0100">
+    <title lang="cs">Láska pod hviezdami</title>
   </programme>
-  <programme channel="ch_617" start="20261219064500 +0100" stop="20261219071500 +0100">
-    <title lang="cs">Susedia</title>
+  <programme channel="ch_618" start="20261221075000 +0100" stop="20261221092000 +0100">
+    <title lang="cs">Majster pekár</title>
   </programme>
-  <programme channel="ch_617" start="20261219071500 +0100" stop="20261219075000 +0100">
-    <title lang="cs">Susedia</title>
+  <programme channel="ch_618" start="20261221092000 +0100" stop="20261221102500 +0100">
+    <title lang="cs">Chicago Fire (7)</title>
   </programme>
-  <programme channel="ch_617" start="20261219075000 +0100" stop="20261219083000 +0100">
-    <title lang="cs">Kredenc</title>
+  <programme channel="ch_618" start="20261221102500 +0100" stop="20261221121500 +0100">
+    <title lang="cs">Božské Vianoce</title>
   </programme>
-  <programme channel="ch_617" start="20261219083000 +0100" stop="20261219090500 +0100">
-    <title lang="cs">Partička</title>
+  <programme channel="ch_618" start="20261221121500 +0100" stop="20261221141500 +0100">
+    <title lang="cs">Vianočné spomienky</title>
   </programme>
-  <programme channel="ch_617" start="20261219090500 +0100" stop="20261219101500 +0100">
-    <title lang="cs">Horná Dolná (10)</title>
+  <programme channel="ch_618" start="20261221141500 +0100" stop="20261221160500 +0100">
+    <title lang="cs">Vanilkové Vianoce</title>
   </programme>
-  <programme channel="ch_617" start="20261219101500 +0100" stop="20261219105000 +0100">
-    <title lang="cs">Dva a pol chlapa (8)</title>
+  <programme channel="ch_618" start="20261221160500 +0100" stop="20261221171500 +0100">
+    <title lang="cs">Láska na prvý omyl (149)</title>
   </programme>
-  <programme channel="ch_617" start="20261219105000 +0100" stop="20261219113000 +0100">
-    <title lang="cs">Dva a pol chlapa (9)</title>
+  <programme channel="ch_618" start="20261221171500 +0100" stop="20261221180500 +0100">
+    <title lang="cs">Láska na prvý omyl (150)</title>
   </programme>
-  <programme channel="ch_617" start="20261219113000 +0100" stop="20261219115000 +0100">
-    <title lang="cs">Dva a pol chlapa (12)</title>
+  <programme channel="ch_618" start="20261221180500 +0100" stop="20261221190000 +0100">
+    <title lang="cs">Chicago Fire (8)</title>
   </programme>
-  <programme channel="ch_617" start="20261219115000 +0100" stop="20261219123500 +0100">
-    <title lang="cs">Dva a pol chlapa (13)</title>
+  <programme channel="ch_618" start="20261221190000 +0100" stop="20261221195500 +0100">
+    <title lang="cs">Zakázané ovocie (72)</title>
   </programme>
-  <programme channel="ch_617" start="20261219123500 +0100" stop="20261219125500 +0100">
-    <title lang="cs">Teória veľkého tresku (15)</title>
+  <programme channel="ch_618" start="20261221195500 +0100" stop="20261221205500 +0100">
+    <title lang="cs">Zakázané ovocie (73)</title>
   </programme>
-  <programme channel="ch_617" start="20261219125500 +0100" stop="20261219133500 +0100">
-    <title lang="cs">Teória veľkého tresku (16)</title>
+  <programme channel="ch_618" start="20261221205500 +0100" stop="20261221210500 +0100">
+    <title lang="cs">Varte s nami</title>
   </programme>
-  <programme channel="ch_617" start="20261219133500 +0100" stop="20261219140500 +0100">
-    <title lang="cs">Teória veľkého tresku (17)</title>
+  <programme channel="ch_618" start="20261221210500 +0100" stop="20261221232500 +0100">
+    <title lang="cs">Posledné Vianoce</title>
   </programme>
-  <programme channel="ch_617" start="20261219140500 +0100" stop="20261219143000 +0100">
-    <title lang="cs">Teória veľkého tresku (18)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219143000 +0100" stop="20261219150000 +0100">
-    <title lang="cs">Teória veľkého tresku (19)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219150000 +0100" stop="20261219153000 +0100">
-    <title lang="cs">Teória veľkého tresku (20)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219153000 +0100" stop="20261219155500 +0100">
-    <title lang="cs">Priatelia (13)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219155500 +0100" stop="20261219162500 +0100">
-    <title lang="cs">Priatelia (15)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219162500 +0100" stop="20261219165500 +0100">
-    <title lang="cs">Dva a pol chlapa (14)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219165500 +0100" stop="20261219172500 +0100">
-    <title lang="cs">Dva a pol chlapa (15)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219172500 +0100" stop="20261219175000 +0100">
-    <title lang="cs">2 baby na mizine (1)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219175000 +0100" stop="20261219182000 +0100">
-    <title lang="cs">2 baby na mizine (2)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219182000 +0100" stop="20261219193500 +0100">
-    <title lang="cs">Horná Dolná (11)</title>
-  </programme>
-  <programme channel="ch_617" start="20261219193500 +0100" stop="20261219203000 +0100">
-    <title lang="cs">Susedia</title>
-  </programme>
-  <programme channel="ch_617" start="20261219203000 +0100" stop="20261219224500 +0100">
-    <title lang="cs">Frajeri vo Vegas</title>
-  </programme>
-  <programme channel="ch_617" start="20261219224500 +0100" stop="20261220010000 +0100">
-    <title lang="cs">Polnočný expres</title>
+  <programme channel="ch_618" start="20261221232500 +0100" stop="20261222010500 +0100">
+    <title lang="cs">Najsladšie Vianoce</title>
   </programme>
   <programme channel="ch_617" start="20261220010000 +0100" stop="20261220011000 +0100">
     <title lang="cs">Športové noviny</title>
@@ -2348,83 +2234,106 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_617" start="20261220203000 +0100" stop="20261221001500 +0100">
     <title lang="cs">Pán prsteňov: Dve veže</title>
   </programme>
-  <programme channel="ch_651" start="20261219000000 +0100" stop="20261219002500 +0100">
-    <title lang="cs">Rodina Addamsovcov (16)</title>
+  <programme channel="ch_617" start="20261221001500 +0100" stop="20261221015500 +0100">
+    <title lang="cs">Terminator Salvation</title>
+    <desc lang="cs">Vodca odboja John Connor urobí všetko, aby zachránil mladého Kylea a spolu s ním i budúcnosť - celého ľudstva, i svoju vlastnú...! Píše sa rok 2003: S osudom zmierený trojnásobný vrah Marcus Wright (Sam Worthington) čaká v cele smrti na vykonanie rozsudku, keď ho nečakane vyhľadá na smrť chorá vedkyňa Dr. Serena Koganová (Helena Bonham Carter) zo spoločnosti Skynet a ponúkne mu čosi ako druhú šancu - má podpísať zmluvu, ktorou po poprave daruje svoje telo vede. Keďže Marcus už na tomto svete nemá čo stratiť a hádam tým i niekomu pomôže zachrániť alebo aspoň uľahčiť život, súhlasí... O pätnásť rokov neskôr: Stroje vládnu temer vyľudnenému svetu, keďže v ľútom boji o moc väčšinu ľudstva cielene vyvraždili. Len hŕstka vystrašených preživších v čoraz menších, roztrúsených skupinkách bojovníkov odboja ešte verí, že spoločnými silami azda dokáže nie veľmi ružovo vyzerajúci osud ľudstva zvrátiť. Jedným z nich je i ostrieľaný veterán John Connor (Christian Bale)... Odboj narýchlo pripravuje veľký útok na centrálu Skynetu, pretože už v podstate nemajú na výber, pretože ich protivníci v horizonte pár dní chystajú preventívny úder proti ich veliteľstvu, a to by odboj ako taký mohlo úplne pochovať. Keď vyjde najavo, že na zozname osôb, ktorých sa chce Skynet čo najskôr zbaviť, figuruje na prvej priečke mladík menom Kyle Reese (Anton Yelchin), John sa rozhodne neuposlúchnuť rozkazy a konať na vlastnú päsť, len aby ho zachránil – a spolu s ním i budúcnosť, na čo sa ho už pred rokmi snažila pripraviť jeho dnes už nebohá mama. Kyle je totiž (teda jedného dňa bude) Johnov otec! A ak ho dnes zabijú, nebude ho John o deväť rokov neskôr môcť poslať do minulosti, do roku 1984, aby sa ním skutočne stal. Už i tak dosť zamotanú situáciu ešte viac skomplikuje, keď sám osud pošle Johnovi do cesty... Marcusa Wrighta! Toto stretnutie bude mať totiž pre oboch nepredstaviteľné následky.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_651" start="20261219002500 +0100" stop="20261219010500 +0100">
-    <title lang="cs">Walker, texaský ranger (21)</title>
+  <programme channel="ch_617" start="20261221015500 +0100" stop="20261221025000 +0100">
+    <title lang="cs">Stalo sa v NHL</title>
+    <desc lang="cs">Góly a aktuality zo zámorskej hokejovej ligy.</desc>
+    <category lang="cs">Sport</category>
   </programme>
-  <programme channel="ch_651" start="20261219010500 +0100" stop="20261219015000 +0100">
-    <title lang="cs">Walker, texaský ranger (22)</title>
+  <programme channel="ch_617" start="20261221025000 +0100" stop="20261221030500 +0100">
+    <title lang="cs">Športové noviny</title>
+    <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_651" start="20261219015000 +0100" stop="20261219035000 +0100">
-    <title lang="cs">SEDEM s r.o.</title>
+  <programme channel="ch_617" start="20261221030500 +0100" stop="20261221033500 +0100">
+    <title lang="cs">Susedia</title>
   </programme>
-  <programme channel="ch_651" start="20261219035000 +0100" stop="20261219045000 +0100">
-    <title lang="cs">Dereš</title>
+  <programme channel="ch_617" start="20261221033500 +0100" stop="20261221043500 +0100">
+    <title lang="cs">Horná Dolná (11)</title>
   </programme>
-  <programme channel="ch_651" start="20261219045000 +0100" stop="20261219060000 +0100">
-    <title lang="cs">Aj múdry schybí</title>
+  <programme channel="ch_617" start="20261221043500 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_651" start="20261219060000 +0100" stop="20261219070000 +0100">
-    <title lang="cs">Aj múdry schybí</title>
+  <programme channel="ch_617" start="20261221060000 +0100" stop="20261221064500 +0100">
+    <title lang="cs">Je to možné?!</title>
   </programme>
-  <programme channel="ch_651" start="20261219070000 +0100" stop="20261219072500 +0100">
-    <title lang="cs">Alf (6)</title>
+  <programme channel="ch_617" start="20261221064500 +0100" stop="20261221072000 +0100">
+    <title lang="cs">Susedia</title>
   </programme>
-  <programme channel="ch_651" start="20261219072500 +0100" stop="20261219090500 +0100">
-    <title lang="cs">Kobra 11 (3)</title>
+  <programme channel="ch_617" start="20261221072000 +0100" stop="20261221075000 +0100">
+    <title lang="cs">Susedia</title>
   </programme>
-  <programme channel="ch_651" start="20261219090500 +0100" stop="20261219105000 +0100">
-    <title lang="cs">Kobra 11 (1)</title>
+  <programme channel="ch_617" start="20261221075000 +0100" stop="20261221084500 +0100">
+    <title lang="cs">Kredenc</title>
   </programme>
-  <programme channel="ch_651" start="20261219105000 +0100" stop="20261219114500 +0100">
-    <title lang="cs">Stratený svet (19)</title>
+  <programme channel="ch_617" start="20261221084500 +0100" stop="20261221093500 +0100">
+    <title lang="cs">Partička</title>
   </programme>
-  <programme channel="ch_651" start="20261219114500 +0100" stop="20261219124500 +0100">
-    <title lang="cs">Stratený svet (20)</title>
+  <programme channel="ch_617" start="20261221093500 +0100" stop="20261221103500 +0100">
+    <title lang="cs">Horná Dolná (12)</title>
   </programme>
-  <programme channel="ch_651" start="20261219124500 +0100" stop="20261219134500 +0100">
-    <title lang="cs">Zmija (2)</title>
+  <programme channel="ch_617" start="20261221103500 +0100" stop="20261221111000 +0100">
+    <title lang="cs">Dva a pol chlapa (14)</title>
   </programme>
-  <programme channel="ch_651" start="20261219134500 +0100" stop="20261219144500 +0100">
-    <title lang="cs">Zmija (3)</title>
+  <programme channel="ch_617" start="20261221111000 +0100" stop="20261221113000 +0100">
+    <title lang="cs">Dva a pol chlapa (15)</title>
   </programme>
-  <programme channel="ch_651" start="20261219144500 +0100" stop="20261219154500 +0100">
-    <title lang="cs">A-Tím (13)</title>
+  <programme channel="ch_617" start="20261221113000 +0100" stop="20261221115000 +0100">
+    <title lang="cs">Dva a pol chlapa (16)</title>
   </programme>
-  <programme channel="ch_651" start="20261219154500 +0100" stop="20261219164000 +0100">
-    <title lang="cs">A-Tím (14)</title>
+  <programme channel="ch_617" start="20261221115000 +0100" stop="20261221123000 +0100">
+    <title lang="cs">Dva a pol chlapa (18)</title>
   </programme>
-  <programme channel="ch_651" start="20261219164000 +0100" stop="20261219173500 +0100">
-    <title lang="cs">Čarodejnice (9)</title>
+  <programme channel="ch_617" start="20261221123000 +0100" stop="20261221125000 +0100">
+    <title lang="cs">Teória veľkého tresku (19)</title>
   </programme>
-  <programme channel="ch_651" start="20261219173500 +0100" stop="20261219182500 +0100">
-    <title lang="cs">Čarodejnice (10)</title>
+  <programme channel="ch_617" start="20261221125000 +0100" stop="20261221133000 +0100">
+    <title lang="cs">Teória veľkého tresku (20)</title>
   </programme>
-  <programme channel="ch_651" start="20261219182500 +0100" stop="20261219193000 +0100">
-    <title lang="cs">Beverly Hills 90210 (2)</title>
+  <programme channel="ch_617" start="20261221133000 +0100" stop="20261221140000 +0100">
+    <title lang="cs">Teória veľkého tresku (21)</title>
   </programme>
-  <programme channel="ch_651" start="20261219193000 +0100" stop="20261219202500 +0100">
-    <title lang="cs">Beverly Hills 90210 (3)</title>
+  <programme channel="ch_617" start="20261221140000 +0100" stop="20261221142500 +0100">
+    <title lang="cs">Teória veľkého tresku (22)</title>
   </programme>
-  <programme channel="ch_651" start="20261219202500 +0100" stop="20261219210000 +0100">
-    <title lang="cs">Rodina Addamsovcov (15)</title>
+  <programme channel="ch_617" start="20261221142500 +0100" stop="20261221145000 +0100">
+    <title lang="cs">Teória veľkého tresku (23)</title>
   </programme>
-  <programme channel="ch_651" start="20261219210000 +0100" stop="20261219213000 +0100">
-    <title lang="cs">Alf (7)</title>
+  <programme channel="ch_617" start="20261221145000 +0100" stop="20261221152000 +0100">
+    <title lang="cs">Teória veľkého tresku (24)</title>
   </programme>
-  <programme channel="ch_651" start="20261219213000 +0100" stop="20261219220000 +0100">
-    <title lang="cs">Alf (8)</title>
+  <programme channel="ch_617" start="20261221152000 +0100" stop="20261221155000 +0100">
+    <title lang="cs">Priatelia (21)</title>
   </programme>
-  <programme channel="ch_651" start="20261219220000 +0100" stop="20261219223000 +0100">
-    <title lang="cs">Alf (9)</title>
+  <programme channel="ch_617" start="20261221155000 +0100" stop="20261221162000 +0100">
+    <title lang="cs">Priatelia (22)</title>
   </programme>
-  <programme channel="ch_651" start="20261219223000 +0100" stop="20261219230000 +0100">
-    <title lang="cs">Alf (10)</title>
+  <programme channel="ch_617" start="20261221162000 +0100" stop="20261221165000 +0100">
+    <title lang="cs">Dva a pol chlapa (19)</title>
   </programme>
-  <programme channel="ch_651" start="20261219230000 +0100" stop="20261220005500 +0100">
-    <title lang="cs">Blb a blbec</title>
+  <programme channel="ch_617" start="20261221165000 +0100" stop="20261221171500 +0100">
+    <title lang="cs">Dva a pol chlapa (20)</title>
+  </programme>
+  <programme channel="ch_617" start="20261221171500 +0100" stop="20261221174500 +0100">
+    <title lang="cs">2 baby na mizine (10)</title>
+  </programme>
+  <programme channel="ch_617" start="20261221174500 +0100" stop="20261221181000 +0100">
+    <title lang="cs">2 baby na mizine (11)</title>
+  </programme>
+  <programme channel="ch_617" start="20261221181000 +0100" stop="20261221192500 +0100">
+    <title lang="cs">Horná Dolná (13)</title>
+  </programme>
+  <programme channel="ch_617" start="20261221192500 +0100" stop="20261221193500 +0100">
+    <title lang="cs">Gól mesiaca</title>
+  </programme>
+  <programme channel="ch_617" start="20261221193500 +0100" stop="20261221225500 +0100">
+    <title lang="cs">NHL: Toronto Maple Leafs - Washington Capitals</title>
+  </programme>
+  <programme channel="ch_617" start="20261221225500 +0100" stop="20261222004500 +0100">
+    <title lang="cs">96 hodín: Zúčtovanie</title>
   </programme>
   <programme channel="ch_651" start="20261220005500 +0100" stop="20261220014000 +0100">
     <title lang="cs">A-Tím (13)</title>
@@ -2491,5 +2400,62 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   </programme>
   <programme channel="ch_651" start="20261220233500 +0100" stop="20261221023000 +0100">
     <title lang="cs">Veľký útek</title>
+  </programme>
+  <programme channel="ch_651" start="20261221023000 +0100" stop="20261221040000 +0100">
+    <title lang="cs">Všetci sú za dverami</title>
+  </programme>
+  <programme channel="ch_651" start="20261221040000 +0100" stop="20261221045000 +0100">
+    <title lang="cs">Dereš</title>
+  </programme>
+  <programme channel="ch_651" start="20261221045000 +0100" stop="20261221045900 +0100">
+    <title lang="cs">Aj múdry schybí</title>
+  </programme>
+  <programme channel="ch_651" start="20261221060000 +0100" stop="20261221071000 +0100">
+    <title lang="cs">Aj múdry schybí</title>
+  </programme>
+  <programme channel="ch_651" start="20261221071000 +0100" stop="20261221073500 +0100">
+    <title lang="cs">Rodina Addamsovcov (17)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221073500 +0100" stop="20261221083000 +0100">
+    <title lang="cs">Pobrežná hliadka (22)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221083000 +0100" stop="20261221092500 +0100">
+    <title lang="cs">Pobrežná hliadka (1)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221092500 +0100" stop="20261221102500 +0100">
+    <title lang="cs">Walker, texaský ranger (21)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221102500 +0100" stop="20261221123000 +0100">
+    <title lang="cs">Ružový panter</title>
+  </programme>
+  <programme channel="ch_651" start="20261221123000 +0100" stop="20261221141000 +0100">
+    <title lang="cs">Princezná Fantaghiró (1)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221141000 +0100" stop="20261221152000 +0100">
+    <title lang="cs">Malý pitaval z veľkého mesta (9)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221152000 +0100" stop="20261221164000 +0100">
+    <title lang="cs">Malý pitaval z veľkého mesta (10)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221164000 +0100" stop="20261221173500 +0100">
+    <title lang="cs">Pobrežná hliadka (2)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221173500 +0100" stop="20261221183000 +0100">
+    <title lang="cs">Pobrežná hliadka (3)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221183000 +0100" stop="20261221193000 +0100">
+    <title lang="cs">Walker, texaský ranger (23)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221193000 +0100" stop="20261221202500 +0100">
+    <title lang="cs">Walker, texaský ranger (24)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221202500 +0100" stop="20261221210000 +0100">
+    <title lang="cs">Rodina Addamsovcov (18)</title>
+  </programme>
+  <programme channel="ch_651" start="20261221210000 +0100" stop="20261221230500 +0100">
+    <title lang="cs">Takí istí špióni ako my</title>
+  </programme>
+  <programme channel="ch_651" start="20261221230500 +0100" stop="20261222001000 +0100">
+    <title lang="cs">Piliere Zeme (1)</title>
   </programme>
 </tv>
