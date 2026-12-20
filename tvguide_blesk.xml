@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-20 02:22:13">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-20 08:39:00">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -2407,7 +2407,7 @@ Najnovšie spracovanie vychádza z pôvodnej poviedky Erica Knighta, ktorá stá
   <programme channel="ch_651" start="20261221040000 +0100" stop="20261221045000 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261221045000 +0100" stop="20261221045900 +0100">
+  <programme channel="ch_651" start="20261221045000 +0100" stop="20261221060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261221060000 +0100" stop="20261221071000 +0100">
