@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-21 11:29:00">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-21 20:45:08">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -394,26 +394,26 @@
   <programme channel="ch_619" start="20261222060000 +0100" stop="20261222061500 +0100">
     <title lang="cs">Môj zvierací miláčik: Soby</title>
   </programme>
-  <programme channel="ch_619" start="20261222061500 +0100" stop="20261222062000 +0100">
+  <programme channel="ch_619" start="20261222061500 +0100" stop="20261222062500 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261222062000 +0100" stop="20261222063000 +0100">
+  <programme channel="ch_619" start="20261222062500 +0100" stop="20261222063000 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
   <programme channel="ch_619" start="20261222063000 +0100" stop="20261222064000 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261222064000 +0100" stop="20261222064500 +0100">
+  <programme channel="ch_619" start="20261222064000 +0100" stop="20261222065000 +0100">
     <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_619" start="20261222064500 +0100" stop="20261222070000 +0100">
+  <programme channel="ch_619" start="20261222065000 +0100" stop="20261222070000 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
-  <programme channel="ch_619" start="20261222070000 +0100" stop="20261222072500 +0100">
+  <programme channel="ch_619" start="20261222070000 +0100" stop="20261222073000 +0100">
     <title lang="cs">Gruffalinka</title>
   </programme>
-  <programme channel="ch_619" start="20261222072500 +0100" stop="20261222080000 +0100">
-    <title lang="cs">Zimný slnovrat na kopaniciach</title>
+  <programme channel="ch_619" start="20261222073000 +0100" stop="20261222080000 +0100">
+    <title lang="cs">Vianočné spevy a pastorely</title>
   </programme>
   <programme channel="ch_619" start="20261222080000 +0100" stop="20261222083000 +0100">
     <title lang="cs">Živá panoráma</title>
@@ -427,10 +427,10 @@
   <programme channel="ch_619" start="20261222090000 +0100" stop="20261222091000 +0100">
     <title lang="cs">Kto tu býval</title>
   </programme>
-  <programme channel="ch_619" start="20261222091000 +0100" stop="20261222094500 +0100">
+  <programme channel="ch_619" start="20261222091000 +0100" stop="20261222095000 +0100">
     <title lang="cs">Vstup zakázaný</title>
   </programme>
-  <programme channel="ch_619" start="20261222094500 +0100" stop="20261222105500 +0100">
+  <programme channel="ch_619" start="20261222095000 +0100" stop="20261222105500 +0100">
     <title lang="cs">Dobrí ľudia ešte žijú (2)</title>
   </programme>
   <programme channel="ch_619" start="20261222105500 +0100" stop="20261222115000 +0100">
@@ -442,13 +442,13 @@
   <programme channel="ch_619" start="20261222122000 +0100" stop="20261222134000 +0100">
     <title lang="cs">Vábenie výšok - Ivan Gálfy</title>
   </programme>
-  <programme channel="ch_619" start="20261222134000 +0100" stop="20261222152500 +0100">
+  <programme channel="ch_619" start="20261222134000 +0100" stop="20261222152000 +0100">
     <title lang="cs">Emília</title>
   </programme>
-  <programme channel="ch_619" start="20261222152500 +0100" stop="20261222162500 +0100">
+  <programme channel="ch_619" start="20261222152000 +0100" stop="20261222162000 +0100">
     <title lang="cs">Zlatá lýra</title>
   </programme>
-  <programme channel="ch_619" start="20261222162500 +0100" stop="20261222172500 +0100">
+  <programme channel="ch_619" start="20261222162000 +0100" stop="20261222172500 +0100">
     <title lang="cs">Popstory</title>
   </programme>
   <programme channel="ch_619" start="20261222172500 +0100" stop="20261222183000 +0100">
@@ -463,10 +463,10 @@
   <programme channel="ch_619" start="20261222184500 +0100" stop="20261222185500 +0100">
     <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_619" start="20261222185500 +0100" stop="20261222190000 +0100">
+  <programme channel="ch_619" start="20261222185500 +0100" stop="20261222190500 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261222190000 +0100" stop="20261222193000 +0100">
+  <programme channel="ch_619" start="20261222190500 +0100" stop="20261222193000 +0100">
     <title lang="cs">Pán Konár</title>
   </programme>
   <programme channel="ch_619" start="20261222193000 +0100" stop="20261222194500 +0100">
@@ -477,6 +477,9 @@
   </programme>
   <programme channel="ch_619" start="20261222200000 +0100" stop="20261222200700 +0100">
     <title lang="cs">Správy v slovenskom posunkovom jazyku</title>
+  </programme>
+  <programme channel="ch_619" start="20261222200700 +0100" stop="20261222201000 +0100">
+    <title lang="cs">Informácia pre tipujúcich: KENO 10, Keno Joker, Euromilióny, Euromilióny Joker, Všetko alebo nič</title>
   </programme>
   <programme channel="ch_619" start="20261222200700 +0100" stop="20261222201000 +0100">
     <title lang="cs">Informácia pre tipujúcich:KENO 10, Keno Joker, Euromilióny, Euromilióny Joker, Všetko alebo nič</title>
