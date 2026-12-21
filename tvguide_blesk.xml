@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-21 03:48:21">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-21 11:29:00">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -661,7 +661,7 @@
   <programme channel="ch_625" start="20261222033000 +0100" stop="20261222040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261222040000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_625" start="20261222040000 +0100" stop="20261222050000 +0100">
     <title lang="cs">Záznam TB/Štúdio TA3</title>
   </programme>
   <programme channel="ch_625" start="20261222050000 +0100" stop="20261222053000 +0100">
@@ -870,7 +870,7 @@ Príbeh Courtney Bennettovej, bývalej olympijskej nádeje v krasokorčuľovaní
   <programme channel="ch_621" start="20261222034000 +0100" stop="20261222045500 +0100">
     <title lang="cs">Divoké kone (23)</title>
   </programme>
-  <programme channel="ch_621" start="20261222045500 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_621" start="20261222045500 +0100" stop="20261222054000 +0100">
     <title lang="cs">Noviny TV JOJ</title>
   </programme>
   <programme channel="ch_621" start="20261222054000 +0100" stop="20261222061500 +0100">
@@ -998,7 +998,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_620" start="20261222035000 +0100" stop="20261222042000 +0100">
     <title lang="cs">Top Chef: Najlepší kuchár (2)</title>
   </programme>
-  <programme channel="ch_620" start="20261222042000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_620" start="20261222042000 +0100" stop="20261222052500 +0100">
     <title lang="cs">Riskuj!- Špeciál šampiónov</title>
   </programme>
   <programme channel="ch_620" start="20261222052500 +0100" stop="20261222062500 +0100">
@@ -1118,7 +1118,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
     <desc lang="cs">Mikael Blomkvist je nezamestnaný investigatívny novinár, odhodlaný očistiť svoju povesť, pretože ho obvinili z verejného osočovania. Henrik Vanger – jeden z najbohatších priemyselníkov vo Švédsku, ho povolal aby rozlúštil tajomstvo dávneho zmiznutia jeho milovanej 16-ročnej netere Harriet. Vanger je presvedčený, že ju zavraždil niektorý z členov jeho rodiny. Novinár odchádza na odľahlý rodinný ostrov pri zamrznutom švédskom pobreží, kde Harriet pred štyridsiatimi rokmi zmizla z rodinného stretnutia. Mikael netuší, čo tam na neho čaká. V tom istom čase poveria Lisbeth Salanderovú, výstrednú, ale veľmi úspešnú detektívku spoločnosti Milton Security, aby preverila Blomkvista. A táto úloha ju napokon spojí s Mikaelom a spoločne vyšetrujú vraždu Harriet Vangerovej.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_624" start="20261222044000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_624" start="20261222044000 +0100" stop="20261222050000 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_624" start="20261222050000 +0100" stop="20261222081000 +0100">
@@ -1267,7 +1267,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_578" start="20261222041500 +0100" stop="20261222044000 +0100">
     <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_578" start="20261222044000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_578" start="20261222044000 +0100" stop="20261222051000 +0100">
     <title lang="cs">Noviny</title>
   </programme>
   <programme channel="ch_578" start="20261222051000 +0100" stop="20261222054500 +0100">
@@ -1380,7 +1380,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_622" start="20261222031000 +0100" stop="20261222043500 +0100">
     <title lang="cs">Tréner na zamilovanie</title>
   </programme>
-  <programme channel="ch_622" start="20261222043500 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_622" start="20261222043500 +0100" stop="20261222061000 +0100">
     <title lang="cs">Upír junior</title>
   </programme>
   <programme channel="ch_622" start="20261222061000 +0100" stop="20261222080500 +0100">
@@ -1701,7 +1701,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_589" start="20261222040000 +0100" stop="20261222044500 +0100">
     <title lang="cs">Lodě duchů (1)</title>
   </programme>
-  <programme channel="ch_589" start="20261222044500 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_589" start="20261222044500 +0100" stop="20261222060000 +0100">
     <title lang="cs">Everest: Vrchol lidstva</title>
   </programme>
   <programme channel="ch_589" start="20261222060000 +0100" stop="20261222070000 +0100">
@@ -1869,7 +1869,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_567" start="20261222043500 +0100" stop="20261222045500 +0100">
     <title lang="cs">Ve jménu spravedlnosti (3)</title>
   </programme>
-  <programme channel="ch_567" start="20261222045500 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_567" start="20261222045500 +0100" stop="20261222060500 +0100">
     <title lang="cs">Japonsko ve válce: Příběh rodiny Millotových</title>
   </programme>
   <programme channel="ch_567" start="20261222060500 +0100" stop="20261222070000 +0100">
@@ -2004,7 +2004,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_623" start="20261222033500 +0100" stop="20261222042000 +0100">
     <title lang="cs">Susedské prípady</title>
   </programme>
-  <programme channel="ch_623" start="20261222042000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_623" start="20261222042000 +0100" stop="20261222050000 +0100">
     <title lang="cs">Rodinné prípady</title>
   </programme>
   <programme channel="ch_623" start="20261222050000 +0100" stop="20261222060000 +0100">
@@ -2146,7 +2146,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_618" start="20261222034000 +0100" stop="20261222044000 +0100">
     <title lang="cs">Adela show</title>
   </programme>
-  <programme channel="ch_618" start="20261222044000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_618" start="20261222044000 +0100" stop="20261222053000 +0100">
     <title lang="cs">Majster pekár</title>
   </programme>
   <programme channel="ch_618" start="20261222053000 +0100" stop="20261222062000 +0100">
@@ -2310,7 +2310,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
     <desc lang="cs">Stres sa najlepšie odbúrava smiechom. Hovorí sa, že naozaj najlepší je ten škodoradostný. Preto ani dnes si nenechajte ujsť smiechoty - komické situácie zachytené domácim videom. Aj dnešným večerom vás bude sprevádzať Vilo Rozboril.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_617" start="20261222040500 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_617" start="20261222040500 +0100" stop="20261222060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261222060000 +0100" stop="20261222064500 +0100">
@@ -2463,7 +2463,7 @@ Príbeh inšpirovaný skutočnými udalosťami sa odohráva v Manchestri roku 19
   <programme channel="ch_651" start="20261222035000 +0100" stop="20261222045000 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261222045000 +0100" stop="20261222045900 +0100">
+  <programme channel="ch_651" start="20261222045000 +0100" stop="20261222060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261222060000 +0100" stop="20261222070000 +0100">
