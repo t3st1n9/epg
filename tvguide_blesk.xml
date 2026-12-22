@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-22 02:32:02">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-22 09:48:42">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -331,9 +331,6 @@
   <programme channel="ch_619" start="20261222200700 +0100" stop="20261222201000 +0100">
     <title lang="cs">Informácia pre tipujúcich: KENO 10, Keno Joker, Euromilióny, Euromilióny Joker, Všetko alebo nič</title>
   </programme>
-  <programme channel="ch_619" start="20261222200700 +0100" stop="20261222201000 +0100">
-    <title lang="cs">Informácia pre tipujúcich:KENO 10, Keno Joker, Euromilióny, Euromilióny Joker, Všetko alebo nič</title>
-  </programme>
   <programme channel="ch_619" start="20261222201000 +0100" stop="20261222211000 +0100">
     <title lang="cs">Pokušenia, hriechy a cnosti Františka Kovára</title>
   </programme>
@@ -612,7 +609,7 @@
   <programme channel="ch_625" start="20261223033000 +0100" stop="20261223040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261223040000 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_625" start="20261223040000 +0100" stop="20261223050000 +0100">
     <title lang="cs">Záznam TB/Štúdio TA3</title>
   </programme>
   <programme channel="ch_625" start="20261223050000 +0100" stop="20261223053000 +0100">
@@ -811,7 +808,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_621" start="20261223025500 +0100" stop="20261223033000 +0100">
     <title lang="cs">Noviny TV JOJ</title>
   </programme>
-  <programme channel="ch_621" start="20261223033000 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_621" start="20261223033000 +0100" stop="20261223053000 +0100">
     <title lang="cs">Chobotnice z II poschodia</title>
   </programme>
   <programme channel="ch_621" start="20261223053000 +0100" stop="20261223060000 +0100">
@@ -1092,7 +1089,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_624" start="20261223043500 +0100" stop="20261223045500 +0100">
     <title lang="cs">Prvé oddelenie</title>
   </programme>
-  <programme channel="ch_624" start="20261223045500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_624" start="20261223045500 +0100" stop="20261223054500 +0100">
     <title lang="cs">Prvé oddelenie</title>
   </programme>
   <programme channel="ch_624" start="20261223054500 +0100" stop="20261223084500 +0100">
@@ -1232,7 +1229,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_578" start="20261223033500 +0100" stop="20261223042500 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_578" start="20261223042500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_578" start="20261223042500 +0100" stop="20261223051000 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
   <programme channel="ch_578" start="20261223051000 +0100" stop="20261223053500 +0100">
@@ -1337,7 +1334,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
 Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová – cieľom je luxusný podmorský rezort na Maledivách. Samotné letovisko je príliš dokonalé a nudné na to, aby ponúklo príbeh, ktorý by oslovil nových náročnejších čitateľov. Ak však Rea zlyhá, bude to koniec jej stĺpčeka. V hotelovom rezorte sa Rae zoznámi s mladým atraktívnym Jaredom Josephom, ktorý má na starosti zážitkovú službu pre hotelových hostí. Zatiaľ čo sa ju Jared snaží zaujať kurzami jogy a meditácie, Reu zaujme legenda o nákladnej lodi, ktorá sa tu pred sto rokmi potopila aj s pokladmi, ktoré prevážala do Anglicka a ktoré sa nikdy nenašli. A to bude ten správny námet pre jej novú reportáž, ktorá potvrdí alebo zničí jej kariéru. Preto si chce dať na práci záležať a Jareda požiada o bližšiu spoluprácu. Aký bude jej výsledok?</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20261223040500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_622" start="20261223040500 +0100" stop="20261223064500 +0100">
     <title lang="cs">Posledná hranica</title>
   </programme>
   <programme channel="ch_622" start="20261223064500 +0100" stop="20261223083500 +0100">
@@ -1821,7 +1818,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_567" start="20261223042500 +0100" stop="20261223044500 +0100">
     <title lang="cs">Ve jménu spravedlnosti (4)</title>
   </programme>
-  <programme channel="ch_567" start="20261223044500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_567" start="20261223044500 +0100" stop="20261223060500 +0100">
     <title lang="cs">Nálet na Kolín nad Rýnem</title>
   </programme>
   <programme channel="ch_567" start="20261223060500 +0100" stop="20261223070000 +0100">
@@ -1956,7 +1953,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_623" start="20261223032000 +0100" stop="20261223040500 +0100">
     <title lang="cs">Susedské prípady</title>
   </programme>
-  <programme channel="ch_623" start="20261223040500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_623" start="20261223040500 +0100" stop="20261223050000 +0100">
     <title lang="cs">Rodinné prípady</title>
   </programme>
   <programme channel="ch_623" start="20261223050000 +0100" stop="20261223060000 +0100">
@@ -2093,7 +2090,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_618" start="20261223031500 +0100" stop="20261223044000 +0100">
     <title lang="cs">Adela show</title>
   </programme>
-  <programme channel="ch_618" start="20261223044000 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_618" start="20261223044000 +0100" stop="20261223053000 +0100">
     <title lang="cs">Majster pekár</title>
   </programme>
   <programme channel="ch_618" start="20261223053000 +0100" stop="20261223062000 +0100">
@@ -2254,7 +2251,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_617" start="20261223025500 +0100" stop="20261223040500 +0100">
     <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_617" start="20261223040500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_617" start="20261223040500 +0100" stop="20261223060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261223060000 +0100" stop="20261223064500 +0100">
@@ -2419,7 +2416,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_651" start="20261223035500 +0100" stop="20261223045500 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261223045500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_651" start="20261223045500 +0100" stop="20261223060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261223060000 +0100" stop="20261223070500 +0100">
