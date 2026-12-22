@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-22 09:48:42">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-22 17:22:34">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -947,7 +947,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_620" start="20261223034500 +0100" stop="20261223044000 +0100">
     <title lang="cs">Top Chef: Najlepší kuchár (3)</title>
   </programme>
-  <programme channel="ch_620" start="20261223044000 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_620" start="20261223044000 +0100" stop="20261223050000 +0100">
     <title lang="cs">Top Chef: Najlepší kuchár (4)</title>
   </programme>
   <programme channel="ch_620" start="20261223050000 +0100" stop="20261223055500 +0100">
@@ -1647,7 +1647,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_589" start="20261223035000 +0100" stop="20261223043500 +0100">
     <title lang="cs">Lodě duchů (2)</title>
   </programme>
-  <programme channel="ch_589" start="20261223043500 +0100" stop="20261223045900 +0100">
+  <programme channel="ch_589" start="20261223043500 +0100" stop="20261223060000 +0100">
     <title lang="cs">Bombardování Berlína</title>
   </programme>
   <programme channel="ch_589" start="20261223060000 +0100" stop="20261223070000 +0100">
