@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-22 17:22:34">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-22 22:42:57">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -351,32 +351,32 @@
     <desc lang="cs">SR (2026) (50 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261223055500 +0100" stop="20261223060000 +0100">
+  <programme channel="ch_619" start="20261223055000 +0100" stop="20261223060000 +0100">
     <title lang="cs">Zázračný miniateliér</title>
   </programme>
   <programme channel="ch_619" start="20261223060000 +0100" stop="20261223061500 +0100">
     <title lang="cs">Môj zvierací miláčik</title>
   </programme>
-  <programme channel="ch_619" start="20261223061500 +0100" stop="20261223062500 +0100">
+  <programme channel="ch_619" start="20261223061500 +0100" stop="20261223062000 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261223062500 +0100" stop="20261223063000 +0100">
+  <programme channel="ch_619" start="20261223062000 +0100" stop="20261223063000 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
   <programme channel="ch_619" start="20261223063000 +0100" stop="20261223064000 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261223064000 +0100" stop="20261223065000 +0100">
+  <programme channel="ch_619" start="20261223064000 +0100" stop="20261223064500 +0100">
     <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_619" start="20261223065000 +0100" stop="20261223070000 +0100">
+  <programme channel="ch_619" start="20261223064500 +0100" stop="20261223070000 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
   <programme channel="ch_619" start="20261223070000 +0100" stop="20261223073000 +0100">
     <title lang="cs">Pán Konár</title>
   </programme>
   <programme channel="ch_619" start="20261223073000 +0100" stop="20261223080000 +0100">
-    <title lang="cs">Vianočné spevy a pastorely</title>
+    <title lang="cs">Autosalón</title>
   </programme>
   <programme channel="ch_619" start="20261223080000 +0100" stop="20261223083000 +0100">
     <title lang="cs">Živá panoráma</title>
@@ -390,19 +390,19 @@
   <programme channel="ch_619" start="20261223085500 +0100" stop="20261223090500 +0100">
     <title lang="cs">Kto tu býval</title>
   </programme>
-  <programme channel="ch_619" start="20261223090500 +0100" stop="20261223094500 +0100">
+  <programme channel="ch_619" start="20261223090500 +0100" stop="20261223095000 +0100">
     <title lang="cs">Vstup zakázaný</title>
   </programme>
-  <programme channel="ch_619" start="20261223094500 +0100" stop="20261223105000 +0100">
+  <programme channel="ch_619" start="20261223095000 +0100" stop="20261223105500 +0100">
     <title lang="cs">Dobrí ľudia ešte žijú (3)</title>
   </programme>
-  <programme channel="ch_619" start="20261223105000 +0100" stop="20261223115000 +0100">
+  <programme channel="ch_619" start="20261223105500 +0100" stop="20261223115000 +0100">
     <title lang="cs">Parížski mohykáni (3)</title>
   </programme>
-  <programme channel="ch_619" start="20261223115000 +0100" stop="20261223122000 +0100">
+  <programme channel="ch_619" start="20261223115000 +0100" stop="20261223121500 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261223122000 +0100" stop="20261223133000 +0100">
+  <programme channel="ch_619" start="20261223121500 +0100" stop="20261223133000 +0100">
     <title lang="cs">Vábenie výšok - Krutý Everest</title>
   </programme>
   <programme channel="ch_619" start="20261223133000 +0100" stop="20261223142500 +0100">
