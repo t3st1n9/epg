@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-23 03:03:26">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-23 11:08:14">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -723,7 +723,7 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   <programme channel="ch_621" start="20261224030500 +0100" stop="20261224034000 +0100">
     <title lang="cs">Noviny TV JOJ</title>
   </programme>
-  <programme channel="ch_621" start="20261224034000 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_621" start="20261224034000 +0100" stop="20261224050000 +0100">
     <title lang="cs">Nikto nie je dokonalý</title>
   </programme>
   <programme channel="ch_621" start="20261224050000 +0100" stop="20261224060000 +0100">
@@ -854,7 +854,7 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   <programme channel="ch_620" start="20261224030000 +0100" stop="20261224034500 +0100">
     <title lang="cs">Mafstory</title>
   </programme>
-  <programme channel="ch_620" start="20261224034500 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_620" start="20261224034500 +0100" stop="20261224050000 +0100">
     <title lang="cs">Strelení</title>
   </programme>
   <programme channel="ch_620" start="20261224050000 +0100" stop="20261224064000 +0100">
@@ -1122,7 +1122,7 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   <programme channel="ch_578" start="20261224035000 +0100" stop="20261224044000 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_578" start="20261224044000 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_578" start="20261224044000 +0100" stop="20261224050500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_578" start="20261224050500 +0100" stop="20261224053500 +0100">
@@ -1216,7 +1216,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_622" start="20261224033000 +0100" stop="20261224045500 +0100">
     <title lang="cs">Päť minút s otcom</title>
   </programme>
-  <programme channel="ch_622" start="20261224045500 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_622" start="20261224045500 +0100" stop="20261224071000 +0100">
     <title lang="cs">Farby času</title>
   </programme>
   <programme channel="ch_622" start="20261224071000 +0100" stop="20261224085500 +0100">
@@ -1528,7 +1528,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_589" start="20261224034500 +0100" stop="20261224043000 +0100">
     <title lang="cs">Lodě duchů (3)</title>
   </programme>
-  <programme channel="ch_589" start="20261224043000 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_589" start="20261224043000 +0100" stop="20261224060000 +0100">
     <title lang="cs">Královna Alžběta okem objektivu</title>
   </programme>
   <programme channel="ch_589" start="20261224060000 +0100" stop="20261224070000 +0100">
@@ -1698,7 +1698,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_567" start="20261224031500 +0100" stop="20261224044000 +0100">
     <title lang="cs">Obchodníci s antraxem</title>
   </programme>
-  <programme channel="ch_567" start="20261224044000 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_567" start="20261224044000 +0100" stop="20261224050500 +0100">
     <title lang="cs">Ve jménu spravedlnosti (5)</title>
   </programme>
   <programme channel="ch_567" start="20261224050500 +0100" stop="20261224061000 +0100">
@@ -1976,7 +1976,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_618" start="20261224025000 +0100" stop="20261224032000 +0100">
     <title lang="cs">Smotánka</title>
   </programme>
-  <programme channel="ch_618" start="20261224032000 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_618" start="20261224032000 +0100" stop="20261224050500 +0100">
     <title lang="cs">Adela show</title>
   </programme>
   <programme channel="ch_618" start="20261224050500 +0100" stop="20261224060000 +0100">
@@ -2137,7 +2137,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_617" start="20261224031500 +0100" stop="20261224043500 +0100">
     <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_617" start="20261224043500 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_617" start="20261224043500 +0100" stop="20261224060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261224060000 +0100" stop="20261224063500 +0100">
@@ -2326,7 +2326,7 @@ Rea sa ohradí voči prvej úlohe, ktorú jej dá redaktorka Shelley Stevensová
   <programme channel="ch_651" start="20261224040000 +0100" stop="20261224044500 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261224044500 +0100" stop="20261224045900 +0100">
+  <programme channel="ch_651" start="20261224044500 +0100" stop="20261224060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261224060000 +0100" stop="20261224071000 +0100">
