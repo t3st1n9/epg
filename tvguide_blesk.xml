@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-24 04:44:02">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-24 12:05:38">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -250,14 +250,8 @@
   <programme channel="ch_619" start="20261224214000 +0100" stop="20261224231500 +0100">
     <title lang="cs">Noc na Karlštejně</title>
   </programme>
-  <programme channel="ch_619" start="20261224231000 +0100" stop="20261225010400 +0100">
-    <title lang="cs">Šťastné a veselé</title>
-  </programme>
   <programme channel="ch_619" start="20261224231500 +0100" stop="20261225010500 +0100">
     <title lang="cs">Šťastné a veselé</title>
-  </programme>
-  <programme channel="ch_619" start="20261225010400 +0100" stop="20261225012000 +0100">
-    <title lang="cs">Hymna SR</title>
   </programme>
   <programme channel="ch_619" start="20261225010500 +0100" stop="20261225031900 +0100">
     <title lang="cs">Kdyby tisíc klarinetů</title>
@@ -267,25 +261,25 @@
   <programme channel="ch_619" start="20261225031900 +0100" stop="20261225033000 +0100">
     <title lang="cs">Hymna SR</title>
   </programme>
-  <programme channel="ch_619" start="20261225055500 +0100" stop="20261225060500 +0100">
+  <programme channel="ch_619" start="20261225054500 +0100" stop="20261225060000 +0100">
     <title lang="cs">Komu sa nelení, tomu sa zelení</title>
   </programme>
-  <programme channel="ch_619" start="20261225060500 +0100" stop="20261225061500 +0100">
+  <programme channel="ch_619" start="20261225060000 +0100" stop="20261225061000 +0100">
     <title lang="cs">Herbárium</title>
   </programme>
-  <programme channel="ch_619" start="20261225061500 +0100" stop="20261225065000 +0100">
+  <programme channel="ch_619" start="20261225061000 +0100" stop="20261225064500 +0100">
     <title lang="cs">Harmonia pastoralis</title>
   </programme>
-  <programme channel="ch_619" start="20261225065000 +0100" stop="20261225071500 +0100">
+  <programme channel="ch_619" start="20261225064500 +0100" stop="20261225071000 +0100">
     <title lang="cs">Sláva Bohu na výsosti...</title>
   </programme>
-  <programme channel="ch_619" start="20261225071500 +0100" stop="20261225074500 +0100">
+  <programme channel="ch_619" start="20261225071000 +0100" stop="20261225074500 +0100">
     <title lang="cs">...a na Zemi pokoj ľudu</title>
   </programme>
-  <programme channel="ch_619" start="20261225074500 +0100" stop="20261225082000 +0100">
+  <programme channel="ch_619" start="20261225074500 +0100" stop="20261225081500 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261225082000 +0100" stop="20261225083000 +0100">
+  <programme channel="ch_619" start="20261225081500 +0100" stop="20261225083000 +0100">
     <title lang="cs">Slovensko vo filme</title>
   </programme>
   <programme channel="ch_619" start="20261225083000 +0100" stop="20261225090000 +0100">
@@ -321,10 +315,10 @@
   <programme channel="ch_619" start="20261225183000 +0100" stop="20261225184000 +0100">
     <title lang="cs">Večerníček</title>
   </programme>
-  <programme channel="ch_619" start="20261225184000 +0100" stop="20261225200500 +0100">
+  <programme channel="ch_619" start="20261225184000 +0100" stop="20261225200000 +0100">
     <title lang="cs">Tonko, Slávka a kúzelné svetlo</title>
   </programme>
-  <programme channel="ch_619" start="20261225200500 +0100" stop="20261225201000 +0100">
+  <programme channel="ch_619" start="20261225200000 +0100" stop="20261225201000 +0100">
     <title lang="cs">Sviatočné slovo</title>
   </programme>
   <programme channel="ch_619" start="20261225201000 +0100" stop="20261225203500 +0100">
@@ -336,7 +330,7 @@
   <programme channel="ch_619" start="20261225212500 +0100" stop="20261225234000 +0100">
     <title lang="cs">George Michael - koncert v Londýne</title>
   </programme>
-  <programme channel="ch_619" start="20261225234000 +0100" stop="20261226004400 +0100">
+  <programme channel="ch_619" start="20261225234000 +0100" stop="20261226004300 +0100">
     <title lang="cs">Slovensko Vianoce</title>
   </programme>
   <programme channel="ch_625" start="20261224003000 +0100" stop="20261224010000 +0100">
@@ -495,7 +489,7 @@
   <programme channel="ch_625" start="20261225033000 +0100" stop="20261225040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261225040000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_625" start="20261225040000 +0100" stop="20261225050000 +0100">
     <title lang="cs">Záznam TB/Štúdio TA3</title>
   </programme>
   <programme channel="ch_625" start="20261225050000 +0100" stop="20261225053000 +0100">
@@ -699,7 +693,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_621" start="20261225040000 +0100" stop="20261225045000 +0100">
     <title lang="cs">Vianočné Inkognito</title>
   </programme>
-  <programme channel="ch_621" start="20261225045000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_621" start="20261225045000 +0100" stop="20261225052000 +0100">
     <title lang="cs">Kutyil s.r.o.</title>
   </programme>
   <programme channel="ch_621" start="20261225052000 +0100" stop="20261225055500 +0100">
@@ -821,7 +815,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
     <desc lang="cs">Aj v mafiánskej rodine Molnárovcov môžu byť Vianoce sviatkami pokoja a radosti. Ali rozhodne, že tohtoročné sviatky prežije rodina v skromnosti, bez zbytočného vyhadzovania peňazí. Pipina s Márgit tušia, že za tým bude nejaké veľké prekvapenie. Milan a Béla si najkrajší sviatok v roku nedajú ničím pokaziť a nenechajú nič na náhodu. Zneužijú chudáka Prca na charitatívny podvod... Vianočný príbeh Aliho, Pipiny, Banána, Milanka, Bélu, Prca a tety Márgit.</desc>
     <category lang="cs">Seriál</category>
   </programme>
-  <programme channel="ch_620" start="20261225034000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_620" start="20261225034000 +0100" stop="20261225052000 +0100">
     <title lang="cs">Vianoce v cudzej koži</title>
   </programme>
   <programme channel="ch_620" start="20261225052000 +0100" stop="20261225065500 +0100">
@@ -951,7 +945,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_624" start="20261225034500 +0100" stop="20261225043000 +0100">
     <title lang="cs">Šťastné a krvavé: Vraždy cez Vianoce (6)</title>
   </programme>
-  <programme channel="ch_624" start="20261225043000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_624" start="20261225043000 +0100" stop="20261225050000 +0100">
     <title lang="cs">Zákon a neporiadok</title>
   </programme>
   <programme channel="ch_624" start="20261225050000 +0100" stop="20261225053000 +0100">
@@ -1074,7 +1068,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_578" start="20261225035000 +0100" stop="20261225043000 +0100">
     <title lang="cs">Profesionálové</title>
   </programme>
-  <programme channel="ch_578" start="20261225043000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_578" start="20261225043000 +0100" stop="20261225050000 +0100">
     <title lang="cs">Hoď svištěm</title>
   </programme>
   <programme channel="ch_578" start="20261225050000 +0100" stop="20261225064500 +0100">
@@ -1164,7 +1158,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
     <desc lang="cs">Sestry Macey a Savannah sa snažia votrieť do priazne svojej nevyliečiteľne chorej a náročnej tety Hildy v nádeji, že zdedia jej nemalý majetok. Nie sú ale samy. Situácia je taka, že ostatní chamtiví členovia rodiny majú rovnaký plán. Sesternica s manželom ich už predbehli a keď Macey so Savannah prídu do tetinho domu, už sú tam. A bratranec Richard tiež na seba nenechal dlho čakať. Po celý čas ich "opatery" sa všetci snažia získať tetinu priazeň akýmikoľvek prostriedkami. V hre je predsa dvadsať miliónov!</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20261225035000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_622" start="20261225035000 +0100" stop="20261225051000 +0100">
     <title lang="cs">Mačka a pes: Bláznivé dobrodružstvo</title>
   </programme>
   <programme channel="ch_622" start="20261225051000 +0100" stop="20261225070500 +0100">
@@ -1481,7 +1475,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_589" start="20261225033500 +0100" stop="20261225042000 +0100">
     <title lang="cs">Lodě duchů (4)</title>
   </programme>
-  <programme channel="ch_589" start="20261225042000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_589" start="20261225042000 +0100" stop="20261225060000 +0100">
     <title lang="cs">Pohřebiště laguny Truk</title>
   </programme>
   <programme channel="ch_589" start="20261225060000 +0100" stop="20261225070000 +0100">
@@ -1654,7 +1648,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_567" start="20261225041000 +0100" stop="20261225043000 +0100">
     <title lang="cs">Ve jménu spravedlnosti (6)</title>
   </programme>
-  <programme channel="ch_567" start="20261225043000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_567" start="20261225043000 +0100" stop="20261225061500 +0100">
     <title lang="cs">Hitler a jeho svět</title>
   </programme>
   <programme channel="ch_567" start="20261225061500 +0100" stop="20261225070000 +0100">
@@ -1792,7 +1786,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
     <desc lang="cs">Tri slobodné sestry, Katka (Anna Polívková), Eliška (Kateřina Klausová) a Magda (Anita Krausová), vyrážajú na predĺžený wellness víkend do luxusného hotela v Špindlerovom Mlyne. Najstaršia Katka neznáša svoju prácu, v ktorej trávi toľko času, že nemá šancu sa s nikým zoznámiť. Magda je potetovaná voľnomyšlienkarka a najmladšia Eliška, ktorá celý výlet vymyslela, je vcelku úspešná modelka. Dámy majú v pláne lyžovať a tiež zbaliť nejakých bohatých mužov. Avšak v systéme rezervácií došlo k chybe a všetky tri skončia v náhradnom ubytovaní, ktoré má od luxusu ďaleko. V postkomunistickej ubytovni je okrem iného ubytovaná skupina opileckých hudobníkov, pár oplzlých šesťdesiatnikov a svojrázny správca... Keď do hôr, tak do Špindlu. Práve sem vyrážajú tri sestry Eliška (Kateřina Klausová), Katka (Anna Polívková) a Magda (Anita Krausová) na svoju dámsku jazdu. Síce si lyže vzali, ale rozhodne to nie sú typy, čo vstávajú skoro ráno, aby boli na zjazdovke ako prvé. V pláne majú predovšetkým relax s vareným vínkom, zábavu a snáď aj trochu milostných dobrodružstiev. Eliška je v pohode, ale Katka aj Magda už majú po tridsiatke a stále sú single. Objaví sa ten pravý v iskrivom snehu? Možno, ale isté je, že na krkonošských svahoch, v bielych stopách a v horských chalupách stretnú ďalších účastníkov zimných radovánok. Zábavných, svojráznych, charizmatických alebo jednoducho podivných. Ako to už na zájazdoch býva, všetky potom počas týždňového pobytu zavalí lavína erotických a životných lapálií a karambolov. Zažijú nielen kalné rána v cudzích izbách s cudzími ľuďmi, prejdené lyže a zrážky na svahu, ale tiež spoznajú mnohých atraktívnych inštruktorov. Špindl ponúka ideálny začiatok zimnej dovolenky, táto komédia totiž nejazdí pomalým pluhom, ale ide z prudkého kopca.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261225032500 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_623" start="20261225032500 +0100" stop="20261225060000 +0100">
     <title lang="cs">Matky rebelky: Šťastné a veselé</title>
   </programme>
   <programme channel="ch_623" start="20261225060000 +0100" stop="20261225062000 +0100">
@@ -1925,7 +1919,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_618" start="20261225040000 +0100" stop="20261225043000 +0100">
     <title lang="cs">Smotánka</title>
   </programme>
-  <programme channel="ch_618" start="20261225043000 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_618" start="20261225043000 +0100" stop="20261225051000 +0100">
     <title lang="cs">Adela show</title>
   </programme>
   <programme channel="ch_618" start="20261225051000 +0100" stop="20261225060000 +0100">
@@ -2119,7 +2113,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
     <desc lang="cs">Stres sa najlepšie odbúrava smiechom. Hovorí sa, že naozaj najlepší je ten škodoradostný. Preto ani dnes si nenechajte ujsť smiechoty - komické situácie zachytené domácim videom. Aj dnešným večerom vás bude sprevádzať Vilo Rozboril.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_617" start="20261225043500 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_617" start="20261225043500 +0100" stop="20261225060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261225060000 +0100" stop="20261225063500 +0100">
@@ -2302,7 +2296,7 @@ Emma dokonca zanedbáva svoj vlastný začínajúci vzťah s fešákom Joshom a 
   <programme channel="ch_651" start="20261225035500 +0100" stop="20261225044500 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261225044500 +0100" stop="20261225045900 +0100">
+  <programme channel="ch_651" start="20261225044500 +0100" stop="20261225060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261225060000 +0100" stop="20261225070000 +0100">
