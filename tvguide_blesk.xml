@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-24 12:05:38">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-24 19:22:31">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -626,9 +626,6 @@
   </programme>
   <programme channel="ch_621" start="20261224012500 +0100" stop="20261224030500 +0100">
     <title lang="cs">Pasca na zlodeja</title>
-    <desc lang="cs">Vianočný triler plný prekvapení a zvratov poteší každého, kto miluje vianočné filmy a ľutuje, že snímka Sám doma nebola dosť krvavá. Aj preto sa táto sadistická hororová komédia často považuje za akúsi kombináciu filmov Sám doma a Funny Games Michaela Hanekeho, a tej sa len veľmi ťažko odoláva.
-V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sledujeme typickú blonďavú krásku bojovať proti brutálnemu zabijakovi, ktorého zručnosti a predstavivosť presahujú hranice aj veľmi divokej fantázie.</desc>
-    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_621" start="20261224030500 +0100" stop="20261224034000 +0100">
     <title lang="cs">Noviny TV JOJ</title>
