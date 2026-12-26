@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-26 04:25:37">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-26 11:25:29">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -131,9 +131,13 @@
   </programme>
   <programme channel="ch_616" start="20261227004300 +0100" stop="20261227013500 +0100">
     <title lang="cs">Správy</title>
+    <desc lang="cs">SR (2026) (50 min)</desc>
+    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_616" start="20261227013500 +0100" stop="20261227015000 +0100">
     <title lang="cs">Góly - body - sekundy</title>
+    <desc lang="cs">SR (2026) (16 min)</desc>
+    <category lang="cs">Sport</category>
   </programme>
   <programme channel="ch_616" start="20261227015000 +0100" stop="20261227032500 +0100">
     <title lang="cs">Bachov vianočný zázrak</title>
@@ -283,6 +287,8 @@
   </programme>
   <programme channel="ch_619" start="20261227013600 +0100" stop="20261227024000 +0100">
     <title lang="cs">Správy</title>
+    <desc lang="cs">SR (2026) (48 min)</desc>
+    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_619" start="20261227060000 +0100" stop="20261227063000 +0100">
     <title lang="cs">Raz na Vianoce</title>
@@ -521,7 +527,7 @@
   <programme channel="ch_625" start="20261227033000 +0100" stop="20261227040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261227040000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_625" start="20261227040000 +0100" stop="20261227050000 +0100">
     <title lang="cs">Záznam TB/Štúdio TA3</title>
   </programme>
   <programme channel="ch_625" start="20261227050000 +0100" stop="20261227053000 +0100">
@@ -722,11 +728,15 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_621" start="20261227004500 +0100" stop="20261227021500 +0100">
     <title lang="cs">Krampus: Choď do čerta!</title>
+    <desc lang="cs">Tínedžer Max (EMJAY ANTHONY) žije v obyčajnej rodine, kde sú vzťahy a emócie ako na hojdačke, teda chvíľu hore a chvíľu dole. Aktuálne sú na bode mrazu, pretože sa blíži vypäté obdobie Vianoc a na Štedrý deň dorazí neznesiteľná rodina maminej sestry Lindy (ALLISON TOLMANOVÁ). Namiesto mieru a pokoja v rodine vypukne peklo. Rozrušený Max v strese vyhlási, že Vianoce by najradšej zrušil. Ani nevie, koho tým privolal. V tej chvíli začne vonku zúriť snehová metelica a nič už nebude ako predtým. Nejde elektrina, nedá sa nikam dovolať a za oknami sa začnú zjavovať strašidelné tiene, ktoré získavajú konkrétne obrysy. Krampus na čele armády monštier prichádza potrestať tých, čo zavrhli Vianoce. Namiesto vianočného punču a vareného vína preto potečie krv. A nikto netuší, ako pekelnú skazu zastaviť.</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_621" start="20261227021500 +0100" stop="20261227035000 +0100">
     <title lang="cs">Moje neobyčajné Vianoce</title>
+    <desc lang="cs">Zoey Clarkeová je softvérová vývojárka, ktorá zistí, že má schopnosť počuť najvnútornejšie myšlienky ľudí v podobe piesní. Schopnosť pochopiť emócie iných ľudí prostredníctvom hudby sa jej zíde aj počas nadchádzahúcich vianočných sviatkov. Zoey Clarkeovú a jej rodinu zastihneme po smrti otca Mitcha. V Zoeyinej mysli sú dokonalé Vianoce presne také, aké vždy plánoval a vytvoril jej otec, a tak, aby opäť spojila celú svoju rodinu, sa pokúsi ísť v jeho šľapajach. Zoey zisťuje, že napodobniť otca bude poriadne náročná úloha. Počas hľadania vlastnej cesty si spolu s objavovaním skrytých spomienok vytvára aj nové, špeciálne vianočné tradície.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_621" start="20261227035000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_621" start="20261227035000 +0100" stop="20261227052500 +0100">
     <title lang="cs">Agatha a prekliatie bohyne Ištar</title>
   </programme>
   <programme channel="ch_621" start="20261227052500 +0100" stop="20261227060500 +0100">
@@ -822,14 +832,30 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_620" start="20261227000000 +0100" stop="20261227014000 +0100">
     <title lang="cs">Čeľuste: Odplata</title>
+    <desc lang="cs">Ellen Brodyová stále žije v prímorskom mestečku Amity aj po smrti svojho manžela, policajného náčelníka Martina Brodyho, ktorý zomrel na infarkt vyvolaný jeho celoživotným strachom zo žralokov a bojom s vraždiacimi beštiami. V mestečku vládne predvianočná atmosféra a Ellen Brodyová spolu so synom Seanom chystajú oslavu. Sean, ktorý pracuje v miestnom policajnom zbore, sa musí neplánovane postarať o porušenú bóju na mori neďaleko prístavu. Keď sa vyberie na more, napadne ho obrovský biely žralok a Sean útok neprežije. Ellen sa nevie spamätať zo šoku a prijme pozvanie svojho druhého syna Michaela a jeho ženy Carly, aby sa odsťahovala k nim na Bahamy. Michael však čoskoro zistí, že nebezpečný žralok sa presťahoval tiež. Zaútočil na Michaela a jeho kamaráta Jakea, a neskôr aj na Michaelovu dcéru Theu, ktorá sa s kamarátkami plavila pri pobreží. Carla zúri, že ju Michael neinformoval o žralokovi, ale Michael s Jakeom to zatajili zámerne, aby nerozrušili Ellen a nezbabrali jej pobyt na Bahamách. Napriek tomu sa to Ellen dozvie a je presvedčená, že žralok cieľavedome prenasleduje jej rodinu, aby sa pomstil. Preto sa na Michaelovej lodi vyberie sama na more, aby žraloka zabila. Podarí sa Michaelovi, Hoagieovi a Jakeovi nájsť Ellen, skôr než sa stane ďalšou obeťou žraloka?</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_620" start="20261227014000 +0100" stop="20261227030000 +0100">
     <title lang="cs">Náhodná láska</title>
+    <desc lang="cs">Mladá, nádejná marketingová manažérka bojuje o povýšenie a zisťuje, že lásku stretnete vždy, keď to najmenej čakáte. A niekedy stačí malá chyba, aby sa to stalo. Ako napríklad to, že si nezapamätáte telefónne číslo svojho najlepšieho priateľa. Tak sa zrodila láska Alexy a Jasona. Z nepriateľov po zamilovaný pár a povýšenie vo vrecku.
+
+Schopná, skúsená Alexa a uhladený nováčik Jason súťažia o vedúcu pozíciu vo vplyvnej reklamnej firme. Keď to najmenej čakajú, ich partneri sa s nimi rozídu. Alexa sa chce zveriť priateľke a omylom pošle Jasonovi textovku so zlomeným srdcom. A tak nadviažu anonymný vzťah iba po telefóne, pričom ani jeden sa neodváži opýtať, kto ten druhý skutočne je. Zbližujú sa a podporujú navzájom v pracovných aj srdcových problémoch. Keď sa dohovoria na stretnutí a pravda vyjde najavo, dokážu odložiť svoju rivalitu a nechajú zvíťaziť pravú lásku?
+
+Mladá, ambiciózna marketingová manažérka bojuje o povýšenie a zisťuje, že lásku stretnete vždy, keď to najmenej čakáte. A niekedy stačí malá chyba, aby sa to stalo.
+*
+Schopná, skúsená Alexa a sympatický nováčik Jason súperia o vedúcu pozíciu vo vplyvnej reklamnej firme. Keď to najmenej očakávajú, ich partneri sa s nimi rozídu. Alexa sa chce zveriť priateľke a omylom pošle Jasonovi esemesku so zlomeným srdcom.
+A tak nadviažu svoj anonymný vzťah len cez telefón, pričom ani jeden z nich sa neodváži opýtať, kto ten druhý v skutočnosti je. Vzájomne sa zblížia a podporujú sa pri riešení pracovných a srdcových problémov. Keď si dohodnú stretnutie a pravda vyjde najavo, dokážu odložiť rivalitu a nechať zvíťaziť skutočnú lásku?</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_620" start="20261227030000 +0100" stop="20261227043500 +0100">
     <title lang="cs">Listy pre Júliu</title>
+    <desc lang="cs">Sophie Hallová (AMANDA SEYFRIEDOVÁ) je mladá začínajúca novinárka z New Yorku, ktorá sa vydá so svojím snúbencom Victorom (GAEL GARCIA BERNAL) na predsvadobnú cestu do talianskej Verony. Victor však žije prípravami na otvorenie svojej reštaurácie v New Yorku a v Taliansku hľadá dodávateľov. Sophie blúdi mestom večných milencov sama, prezerá si pamiatky a nevynechá ani balkón, na ktorom podľa Shakespearovej ľúbostnej tragédie stávala Júlia Kapuletová. Nešťastne zamilovaní ľudia lepia na stenu pod balkón lístky, kde sa Júlii zverujú so svojím trápením a prosia ju o radu.
+Sophie zoznámi so skupinou dobrovoľníčok, miestnych žien zvaných Júliine sekretárky. Ich prácou je odpovedať na listy, ktoré bezradne zamilované dievčatá a ženy vkladajú do medzier v stenách starobylého domu Casa di Giulietta, ktorý bol podľa legendy svedkom vášnivej a tragickej lásky Rómea a Júlie. Sophie sa k nim pridá a náhodou nájde list starý päťdesiat rokov. Aj napriek tomu na neho odpovie a vyzve jeho pisateľku, aby sa za svojou láskou do Talianska ešte raz vrátila.
+Autorka listu, Angličanka Claire Smithová (VANESSA REDGRAVEOVÁ), pricestuje so svojím vnukom Charliem (CHRISTOPHER EGAN), pripravená vyhľadať svoju prvú lásku Lorenza Bartolliho (FRANCO NERO), ktorého pred polstoročím opustila. Nadšená Sophie plná ideálov jej ponúkne pomoc, a tak spoločne cestujú po Toskánsku a hľadajú toho pravého Lorenza. Na lásku totiž nie je nikdy neskoro...
+Čaká ich romantický výlet po krásnom Taliansku, plnom slnka, viníc a lásky. A akú úlohu zohrá v príbehu Sophiin snúbenec Victor?</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_620" start="20261227043500 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_620" start="20261227043500 +0100" stop="20261227055500 +0100">
     <title lang="cs">Skutočné paničky z Budapešti (4)</title>
   </programme>
   <programme channel="ch_620" start="20261227055500 +0100" stop="20261227063000 +0100">
@@ -935,17 +961,23 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_624" start="20261227002500 +0100" stop="20261227010500 +0100">
     <title lang="cs">Zákon a neporiadok (4)</title>
+    <desc lang="cs">Inšpektorovi Fowlerovi ukradnú peňaženku a kreditnú kartu. Problémy má aj so svojou priateľkou Patriciou. Tá od neho netrpezlivo očakáva darček k desiatemu výročiu ich vzťahu. Fowler však myslí len na darček pre kráľovnú! Blížia sa oficiálne narodeniny kráľovnej, ako aj desiate výročie vzťahu inšpektora Fowlera a jeho priateľky, seržantky Patricie Dawkinsovej. Fowler, nie celkom prekvapivo, na výročie zabudne a myslí len na darček pre kráľovnú, čo vytvorí v ich vzťahu veľké napätie. Rowan Atkinson v kultovom britskom sitkome! Inšpektor Fowler je puntičkár, kladie veľký dôraz na dokonalý vzhľad a jeho bibliou je zbierka zákonov. Tento snaživý a neúnavný britský strážca zákona riadi policajnú stanicu v Gasforthe a rád privádza svojich podriadených na pokraj šialenstva. Alebo naopak! Zapadnutá policajná stanica kdesi v Anglicku nemá veľa práce, a tak si často nechtiac a zbytočne vyrába vlastné problémy. A nie je to vôbec také ťažké, keď svojráznemu a trochu natvrdnutému policajnému zboru velí čudácky inšpektor Raymond Fowler. Neustále žabomyšie boje a spory v jeho kancelárii majú nečakané konce, šialené riešenia a nezvyčajne prekvapivé rozuzlenia.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_624" start="20261227010500 +0100" stop="20261227013000 +0100">
     <title lang="cs">Zákon a neporiadok (5)</title>
+    <desc lang="cs">Rowan Atkinson v kultovom britskom sitkome! Inšpektor Fowler je puntičkár, kladie veľký dôraz na dokonalý vzhľad a jeho bibliou je zbierka zákonov. Tento snaživý a neúnavný britský strážca zákona riadi policajnú stanicu v Gasforthe a rád privádza svojich podriadených na pokraj šialenstva. Alebo naopak! Zapadnutá policajná stanica kdesi v Anglicku nemá veľa práce, a tak si často nechtiac a zbytočne vyrába vlastné problémy. A nie je to vôbec také ťažké, keď svojráznemu a trochu natvrdnutému policajnému zboru velí čudácky inšpektor Raymond Fowler. Neustále žabomyšie boje a spory v jeho kancelárii majú nečakané konce, šialené riešenia a nezvyčajne prekvapivé rozuzlenia.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_624" start="20261227013000 +0100" stop="20261227020000 +0100">
     <title lang="cs">Zákon a neporiadok (6)</title>
+    <desc lang="cs">Rowan Atkinson v kultovom britskom sitkome! Inšpektor Fowler je puntičkár, kladie veľký dôraz na dokonalý vzhľad a jeho bibliou je zbierka zákonov. Tento snaživý a neúnavný britský strážca zákona riadi policajnú stanicu v Gasforthe a rád privádza svojich podriadených na pokraj šialenstva. Alebo naopak! Zapadnutá policajná stanica kdesi v Anglicku nemá veľa práce, a tak si často nechtiac a zbytočne vyrába vlastné problémy. A nie je to vôbec také ťažké, keď svojráznemu a trochu natvrdnutému policajnému zboru velí čudácky inšpektor Raymond Fowler. Neustále žabomyšie boje a spory v jeho kancelárii majú nečakané konce, šialené riešenia a nezvyčajne prekvapivé rozuzlenia.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_624" start="20261227020000 +0100" stop="20261227035000 +0100">
     <title lang="cs">Vražda v horách</title>
   </programme>
-  <programme channel="ch_624" start="20261227035000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_624" start="20261227035000 +0100" stop="20261227051000 +0100">
     <title lang="cs">Nebezpečný Valentín</title>
   </programme>
   <programme channel="ch_624" start="20261227051000 +0100" stop="20261227063000 +0100">
@@ -1069,11 +1101,13 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_578" start="20261227023500 +0100" stop="20261227040500 +0100">
     <title lang="cs">Tenhle rok to vyjde</title>
+    <desc lang="cs">Ve snaze využít zdánlivě poslední šanci na získání dívky svých snů se nesmělý šprtský středoškolák Josh a jeho nejlepší kamarádi vydají na výlet za svou oblíbenou kapelou na největší hudební festival roku. Během cesty si uvědomí, že promyšlené plány nikdy neprobíhají hladce a že pravou lásku lze najít na těch nejneočekávanějších místech. Jake Short, Jeff Garlin, David Henrie, Gregg Christie, Kate Katzmanová a další.</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_578" start="20261227040500 +0100" stop="20261227043000 +0100">
     <title lang="cs">Krimi</title>
   </programme>
-  <programme channel="ch_578" start="20261227043000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_578" start="20261227043000 +0100" stop="20261227050000 +0100">
     <title lang="cs">Noviny</title>
   </programme>
   <programme channel="ch_578" start="20261227050000 +0100" stop="20261227062000 +0100">
@@ -1160,11 +1194,13 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_622" start="20261227013000 +0100" stop="20261227032000 +0100">
     <title lang="cs">Ricky Stanicky</title>
+    <desc lang="cs">Traja najlepší kamaráti z detstva urobia žart, ktorý sa nevydarí, a tak si vymyslia imaginárneho Rickyho Stanickyho, aby sa dostali z problémov. Dvadsať rokov po stvorení tohto „priateľa“ Dean, JT a Wes (Zac Efron, Andrew Santino a Jermaine Fowler) stále používajú neexistujúceho Rickyho ako šikovné alibi pre svoje nezrelé správanie. Keď ich manželky a partnerky začnú mať podozrenie a požadujú, aby sa konečne stretli s legendárnym pánom Stanickym, vínná trojica sa rozhodne najať si vyplaveného herca a bujarého imitátora celebrít „Rock Hard“ Roda, aby mu vdýchol život. Keď ale Rod zájde so svojou životnou rolou príliš ďaleko, začnú si želať, aby Ricky nebol nikdy ožil.</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_622" start="20261227032000 +0100" stop="20261227044500 +0100">
     <title lang="cs">Vianočný chvostík</title>
   </programme>
-  <programme channel="ch_622" start="20261227044500 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_622" start="20261227044500 +0100" stop="20261227062500 +0100">
     <title lang="cs">Upír junior</title>
   </programme>
   <programme channel="ch_622" start="20261227062500 +0100" stop="20261227075500 +0100">
@@ -1456,20 +1492,28 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_589" start="20261227003500 +0100" stop="20261227013000 +0100">
     <title lang="cs">Špatný nebo dobrý nacista?</title>
+    <desc lang="cs">Wilm Hosenfeld, nacistický důstojník, je známý především tím, že zachránil „Pianistu“ z filmu Romana Polanského. Nové objevy však ukazují, že během války pomohl přibližně šedesáti Židům a Polákům. Před vstupem do Wehrmachtu byl ředitelem školy v německé vesnici Thalau, která nyní řeší, zda by měl být považován za místního hrdinu. Zatímco někteří chtějí školu pojmenovat po něm, jiní raději nechávají minulost spát. Rozpoutaná debata odkrývá nevyřčené pravdy a ukazuje, jak složitě se Německo vyrovnává se svou historií.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_589" start="20261227013000 +0100" stop="20261227021500 +0100">
     <title lang="cs">Dny, které změnily Asii (1)</title>
+    <desc lang="cs">Během jediného dne lze proměnit celý svět a důsledky lze pociťovat i dnes. Teroristický čin může přivést sousedy na pokraj války, náboženský kult se může pokusit otrávit tisíce lidí v metru a přírodní katastrofa může kontaminovat půdu, zemi a vzduch na celé generace. Prostřednictvím svědectví očitých svědků a dramatických záběrů z filmových týdeníků poskytuje tato série bezprecedentní pohled na některé z největších nedávných událostí v Asii.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_589" start="20261227021500 +0100" stop="20261227023500 +0100">
     <title lang="cs">Labyrint záhad (2)</title>
+    <desc lang="cs">Cyklus dokumentárních filmů Arnošta Vašíčka o tom, že náš svět není tak obyčejný, jak se zdá. Kdesi hluboko pod nánosem všednosti jsou ukryty stopy fascinujících tajemství. Útržky dávno odvátých dějů, minulost plná záhad a nevysvětlených okamžiků.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_589" start="20261227023500 +0100" stop="20261227032500 +0100">
     <title lang="cs">Senzace 20. století (4)</title>
+    <desc lang="cs">Velkolepý televizní projekt. Polský právník, novinář a popularizátor historie Boguslaw Woloszanski odhaluje největší tajemství 20. století. V seriálu, který byl v polské TVP1 vysílán od září 1983 do srpna 2005 a znovu od dubna 2015, odhaluje málo známé události první a především druhé světové války, ale také dalších historických momentů, když například hledá spojení mezi pokusem o atentát na kubánského vůdce Fidela Castra a smrtí amerického prezidenta J. F. Kennedyho. Tento unikátní dokumentární seriál je fascinující procházkou po historii 20. století, která stojí za zhlédnutí.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_589" start="20261227032500 +0100" stop="20261227041500 +0100">
     <title lang="cs">Angkor Vat: Ztracený svět (2)</title>
   </programme>
-  <programme channel="ch_589" start="20261227041500 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_589" start="20261227041500 +0100" stop="20261227060000 +0100">
     <title lang="cs">Poklad Lišky pouště</title>
   </programme>
   <programme channel="ch_589" start="20261227060000 +0100" stop="20261227070000 +0100">
@@ -1613,18 +1657,28 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_567" start="20261227002500 +0100" stop="20261227003500 +0100">
     <title lang="cs">Alternativní objevitelé (5)</title>
+    <desc lang="cs">Svět lze objevovat mnoha způsoby. Tento seriál si vybral ten nejodpovědnější – z pohledu udržitelného rozvoje, ochrany přírody a místních iniciativ. Každá epizoda představuje chráněná místa a lidi, kteří o ně pečují, a přináší pozitivní příběhy o úctě k přírodě, zachování přírodních zdrojů a solidaritě. Důraz je kladen na setkávání a sdílení. Režisér Xavier Petit vtiskl sérii osobitou autentičnost a štědrost – pořad, který inspiruje, povzbuzuje a probouzí chuť měnit věci k lepšímu.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_567" start="20261227003500 +0100" stop="20261227012000 +0100">
     <title lang="cs">Lidožravé monstrum: Krokodýlí teror (2)</title>
+    <desc lang="cs">Podaří se jim chytit největšího krokodýla na světě? Dvoudílný dokumentární film vypráví neuvěřitelný příběh filipínské vesnice, která čelí útokům obrovského krokodýla. Po tragické smrti rybáře, nespočtu útoků na domácí zvířata a zmizení dvanáctileté dívky na cestě do školy se celá komunita spojí, aby ulovila nebezpečného predátora. V čele týmu stojí tři zkušení lovci, avšak obrovská a zdánlivě nezachytitelná šelma ničí každou past, kterou nastraží. Až když místní starosta vymyslí úspěšné řešení, situace se začne měnit. Lolong, měřící přes 6 metrů a vážící více než 2 000 kg, získal nakonec Guinnessův rekord jako největší krokodýl, který byl kdy odchycen a umístěn do zajetí. Dvoudílný dokument obsahuje ohromující archivní záběry z odchytu a sleduje tento neobyčejný příběh, přičemž zkoumá složitý vztah mezi člověkem a přírodou.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_567" start="20261227012000 +0100" stop="20261227020000 +0100">
     <title lang="cs">Pomsta ze záhrobí (7)</title>
+    <desc lang="cs">Skutečné příběhy lidí, kteří se stali terčem temných a nevysvětlitelných sil. Každá epizoda sleduje vyprávění hlavní postavy – oběti, jež čelí děsivým útokům paranormálních entit. Pátrání po pravdě diváky zavádí do tajemných míst, přes falešné stopy a šokující odhalení. Pomalu budované napětí, hluboký ponor do psychiky postav a mrazivá atmosféra dělají z této série jedinečný pohled za hranici našeho světa – do sféry, kde pomsta přichází z neznáma.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_567" start="20261227020000 +0100" stop="20261227024500 +0100">
     <title lang="cs">Okultní zločiny (6)</title>
+    <desc lang="cs">Dokumentární série Okultní zločiny II. není pro slabé povahy. V deseti hodinových epizodách diváci uvidí ty nejhrůznější případy vražd motivovaných smrtící kombinací duševních chorob, nebezpečných rituálů a fanatických náboženských přesvědčení. V dramatických rekonstrukcích jednotlivých případů nahlédnou do myšlenkových pochodů lidí, kteří touží získat nesmrtelnost prostřednictvím sadistických činů, jež konají ve jménu ďábla nebo falešných proroků.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_567" start="20261227024500 +0100" stop="20261227033000 +0100">
     <title lang="cs">Blízká setkání u protinožců (3)</title>
+    <desc lang="cs">Seriál Blízká setkání u protinožců odhaluje dosud neznámé příběhy o pozorování UFO, únosech a dalších paranormálních jevech a přináší mrazivá vyšetřování některých z nejbizarnějších setkání s mimozemšťany všech dob. Od novozélandských Alp po drsné australské vnitrozemí, každá epizoda je nabitá vzácnými záběry, nedávno odtajněnými archivy a hrůzostrašnými svědectvími z první ruky. Očití svědci, odborníci a excentričtí vypravěči se zaměřují na události od nedávných incidentů po desítky let staré záhady a prastaré legendy, když sdílejí děsivé příběhy z nejvýznamnějšího mimozemského hotspotu na Zemi.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_567" start="20261227033000 +0100" stop="20261227041500 +0100">
     <title lang="cs">Andy Warhol: Život v umění</title>
@@ -1632,7 +1686,7 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   <programme channel="ch_567" start="20261227041500 +0100" stop="20261227044000 +0100">
     <title lang="cs">Ve jménu spravedlnosti (8)</title>
   </programme>
-  <programme channel="ch_567" start="20261227044000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_567" start="20261227044000 +0100" stop="20261227061000 +0100">
     <title lang="cs">Proroctví o papežích</title>
   </programme>
   <programme channel="ch_567" start="20261227061000 +0100" stop="20261227070000 +0100">
@@ -1748,9 +1802,13 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_623" start="20261227012000 +0100" stop="20261227030000 +0100">
     <title lang="cs">Beetlejuice Beetlejuice</title>
+    <desc lang="cs">Beetlejuice je späť a s ním aj poriadna dávka chaosu! Keď Astrid (Jenna Ortega), dcéra Lydie (Winona Ryder), náhodne otvorí bránu do posmrtného sveta, minulosť opäť ožíva. Stačí trikrát vysloviť jeho meno a nezastaviteľný Beetlejuice (Michael Keaton) sa vracia, aby rozpútal bláznivú jazdu medzi svetom živých a mŕtvych. Beetlejuice je späť! Po nečakanej rodinnej tragédii sa tri generácie rodiny Deetzovcov vracajú domov do Winter River. Lydiin (Winona Ryder) život, stále poznačený stretnutím s duchom Beetlejuiceom (Michael Keaton), sa obráti hore nohami, keď jej rebelujúca dospievajúca dcéra Astrid (Jenna Ortega) objaví tajomný model mesta v podkroví a náhodne otvorí portál do posmrtného života. S problémami v oboch ríšach je len otázkou času, kým niekto trikrát vysloví meno Beetlejuice a zlomyseľný duch sa vráti, aby rozpútal svoj vlastný druh chaosu.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261227030000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_623" start="20261227030000 +0100" stop="20261227050500 +0100">
     <title lang="cs">Malé veci</title>
+    <desc lang="cs">Zástupca šerifa z Kern County v Kalifornii Joe „Deke“ Deacon (Denzel Washington) je vyslaný do Los Angeles na rutinnú prácu spojenú so zbieraním dôkazov. Namiesto toho sa zapletie do pátrania po vrahovi, ktorý terorizuje celé mesto. Zástupca šerifa Joe „Deke“ Deacon (Denzel Washington) je vyslaný z Kern County v Kalifornii do Los Angeles na rutinnú prácu spojenú so zbieraním dôkazov. Namiesto toho sa spolu so svojím novým partnerom Jimom Baxterom (Rami Malek) priamo zapojí do pátrania po sériovom vrahovi, ktorý terorizuje celé mesto. Počas sledovania a vyšetrovania podozrivého Alberta Sparmu (Jared Leto) sa začnú odhaľovať znepokojujúce tajomstvá z Deaconovej minulosti, ktoré by mohli ohroziť nielen tento prípad.</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_623" start="20261227050500 +0100" stop="20261227060000 +0100">
     <title lang="cs">Smotánka</title>
@@ -1860,11 +1918,15 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_618" start="20261227012000 +0100" stop="20261227024000 +0100">
     <title lang="cs">Vianoce s priateľmi</title>
+    <desc lang="cs">Julie (Erica Durance) sa snaží zvládnuť novú životnú situáciu – po strate manžela zostala sama so smútiacim synom a zároveň musí viesť vlastnú firmu. Keď sa blížia prvé Vianoce bez neho, cíti sa preťažená a osamelá. No vďaka dobrosrdečnej staršej susedke Irene (Lynn Whitfield) zistí, že pomoc a priateľstvo môžu priniesť do života viac svetla, než by čakala – a spoločne možno obidve prežijú Vianoce, aké si zaslúžia. Julie (Erica Durance) je čerstvá vdova, ktorá sa snaží udržať nad vodou – vedie svoju firmu, stará sa o syna Gavina (Azriel Dalman) a zároveň čelí prvým Vianociam bez svojho manžela. Po nedávnom presťahovaní sa snaží zachovať čo najviac rodinných tradícií, aby Gavin cítil aspoň kúsok starých, známych Vianoc. No čoskoro si uvedomí, že všetko nezvládne sama. Našťastie spozná svoju novú susedku Irene (Lynn Whitfield), srdečnú vdovu, ktorá pomáha ako dobrovoľníčka v detskom vianočnom tábore, kam chodí aj Gavin. Medzi Irene a Gavinom sa rýchlo vytvorí krásne puto, ktoré obom pomáha nájsť radosť v tomto náročnom období. Postupne si k Irene nájde cestu aj Julie a vzniká medzi nimi hlboké priateľstvo plné porozumenia, empatie a ľudskej blízkosti. Keď však Gavin začne Irene dôverovať viac než vlastnej mame, Julie si uvedomí, že jej snaha držať sa starých tradícií možno nie je to, čo jej syn skutočne potrebuje. Aby si k sebe opäť našli cestu, musia obaja prijať, že Vianoce nemusia byť rovnaké ako kedysi – aby mohli byť krásne nanovo.</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_618" start="20261227024000 +0100" stop="20261227040000 +0100">
     <title lang="cs">Vianoce s pani Zázračnou</title>
+    <desc lang="cs">Keď rodina čelí osamelosti a strate viery, pani Zázračná priletí, aby obnovila ich vianočného ducha, a oni zažijú sviatky nebeských rozmerov. Laurel (Kaitlin Doubleday) by sa na začiatku vianočného obdobia hodila nejaká dobrá správa. Spolu s manželom Willom (Steve Lund) sa modlia za bábätko, ktoré sa čoraz viac zdá ako nesplniteľný sen, a museli sa presťahovať k jej milovanej babičke Helen (Paula Shaw), ktorá má problémy postarať sa o seba. Keď Laurel kontaktuje miestnu organizáciu domácej starostlivosti s prosbou o pomoc, nie sú k dispozícii žiadne opatrovateľky. Až kým sa vo dverách neobjaví pani Zázračná (Caroline Rhea). Pani Zázračná, ktorej nie je cudzie podať pomocnú ruku rodine v núdzi, sa ukáže ako dar z nebies. S blížiacimi sa Vianocami sa zdá, že pani Zázračná v sebe skrýva ešte viac, než sa na prvý pohľad zdá.</desc>
+    <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_618" start="20261227040000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_618" start="20261227040000 +0100" stop="20261227060000 +0100">
     <title lang="cs">Noc splnených prianí</title>
   </programme>
   <programme channel="ch_618" start="20261227060000 +0100" stop="20261227072000 +0100">
@@ -2038,20 +2100,27 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   </programme>
   <programme channel="ch_617" start="20261227001000 +0100" stop="20261227014500 +0100">
     <title lang="cs">Nico - viac než zákon</title>
+    <desc lang="cs">Nico a jeho súrodenci boli vychovávaní tak, aby milovali svoju krajinu. Raz zobral otec malého Nica na basebal, kde boli počas prestávky uvedené aj ukážky bojových umení, vtedy Nico po prvý raz začal snívať o ceste na ďaleký východ. Keď mal sedemnásť, jeho sen sa splnil... Nico Toscani (Steven Seagal) sa narodil v Palerme na Sicílii. Keď mal sedem rokov, jeho rodina emigrovala do Chicaga. Nico a jeho súrodenci boli vychovávaní tak, aby milovali svoju krajinu. Raz zobral otec malého Nica na bejzbal, kde boli počas prestávky uvedené aj ukážky bojových umení. Vtedy Nico po prvý raz začal snívať o ceste na ďaleký východ. Keď mal sedemnásť, jeho sen sa splnil. Začal študovať bojové umenie u starých majstrov. V roku 1969, keď žil v Tokiu, pozval Nica jeden z jeho priateľov na večierok na Americké veľvyslanectvo. Tu sa zoznámil s opilcom menom Nelson Fox (Chelcie Ross), vďaka ktorému dostal Nico jedinečnú šancu vstúpiť do služieb CIA. Nico mal vtedy iba dvadsať rokov…</desc>
+    <category lang="cs">Film</category>
   </programme>
   <programme channel="ch_617" start="20261227014500 +0100" stop="20261227020000 +0100">
     <title lang="cs">Športové noviny</title>
+    <category lang="cs">Zprávy</category>
   </programme>
   <programme channel="ch_617" start="20261227020000 +0100" stop="20261227022500 +0100">
     <title lang="cs">To najlepšie zo Susedov</title>
+    <desc lang="cs">Najúspešnejší slovenský seriál.</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_617" start="20261227022500 +0100" stop="20261227032500 +0100">
     <title lang="cs">Horná Dolná (4)</title>
+    <desc lang="cs">Do Hornej Dolnej dorazia pozostatky slávneho rodáka - vynálezcu Jozefa Čorblíka. Pre dedinu je to veľká udalosť. Jediný, kto sa neteší, je starosta...</desc>
+    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_617" start="20261227032500 +0100" stop="20261227043500 +0100">
     <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_617" start="20261227043500 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_617" start="20261227043500 +0100" stop="20261227060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261227060000 +0100" stop="20261227064500 +0100">
@@ -2222,7 +2291,7 @@ V tomto nablýskanom žánrovom mixe, ktorý sa nesie v duchu 80. rokov, sleduje
   <programme channel="ch_651" start="20261227040500 +0100" stop="20261227045000 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261227045000 +0100" stop="20261227045900 +0100">
+  <programme channel="ch_651" start="20261227045000 +0100" stop="20261227060000 +0100">
     <title lang="cs">Aj múdry schybí</title>
   </programme>
   <programme channel="ch_651" start="20261227060000 +0100" stop="20261227064500 +0100">
