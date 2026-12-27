@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-27 08:07:29">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-27 15:50:20">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -571,7 +571,7 @@
   <programme channel="ch_625" start="20261228033000 +0100" stop="20261228040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261228040000 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_625" start="20261228040000 +0100" stop="20261228050000 +0100">
     <title lang="cs">Záznam TB/Štúdio TA3</title>
   </programme>
   <programme channel="ch_625" start="20261228050000 +0100" stop="20261228053000 +0100">
@@ -774,7 +774,7 @@ Po liečbe zo zranenia sa detektív John Shaw (JONATHAN GOOD) vracia do služby.
 Medzitým sa hudobník Blake Cutter (IWAN RHEON) nechá presvedčiť svojou smrteľne chorou a Vianocami posadnutou neterou Ninou (HELENA ZENGELOVÁ), aby jej napísal dokonalú vianočnú pieseň a dal si kvôli tomu pauzu od svojej thrashmetalovej kapely Scurve. Akoby náhodou Meg natrafí na Blakeovu vianočnú pieseň. Je to tá pieseň, ktorú chlapčenská skupina tak zúfalo hľadá? Alebo sa Meg vďaka Blakovi a Nine naučí, čo je v živote naozaj dôležité?</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_621" start="20261228040500 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_621" start="20261228040500 +0100" stop="20261228053000 +0100">
     <title lang="cs">Agatha a polnočné vraždy</title>
   </programme>
   <programme channel="ch_621" start="20261228053000 +0100" stop="20261228062500 +0100">
@@ -907,7 +907,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
     <desc lang="cs">Spolu s realitnými maklérmi a moderátorom Vladom Voštinárom ponúkneme účastníkom relácie tri možnosti na nové bývanie. Záujemcovia si postupne prehliadnu vytipované byty či domy, zhodnotia všetky klady a zápory a následne si vyberú tú možnosť, ktorá im najviac vyhovuje. V relácii sa dozvieme aj mnohé užitočné informácie a rady, ktoré by sme si nemali dať ujsť. V každej epizóde nám odborník poradí rôzne zaujímavosti ohľadom bývania, napríklad, čo je dôležité skontrolovať pri kupovaní staršieho rodinného domu alebo bytu, aké sú najčastejšie chyby v elektroinštaláciách, ako sa popasovať s problémovými strechami. Moderuje: Vlado Voštinár.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_620" start="20261228041500 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_620" start="20261228041500 +0100" stop="20261228050500 +0100">
     <title lang="cs">Nové bývanie</title>
   </programme>
   <programme channel="ch_620" start="20261228050500 +0100" stop="20261228063000 +0100">
@@ -1031,7 +1031,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
   <programme channel="ch_624" start="20261228034000 +0100" stop="20261228042500 +0100">
     <title lang="cs">Divoká dvojka (10)</title>
   </programme>
-  <programme channel="ch_624" start="20261228042500 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_624" start="20261228042500 +0100" stop="20261228054000 +0100">
     <title lang="cs">Lesný vrah</title>
   </programme>
   <programme channel="ch_624" start="20261228054000 +0100" stop="20261228062000 +0100">
@@ -1158,7 +1158,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
   <programme channel="ch_578" start="20261228035000 +0100" stop="20261228044000 +0100">
     <title lang="cs">Nové bydlení</title>
   </programme>
-  <programme channel="ch_578" start="20261228044000 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_578" start="20261228044000 +0100" stop="20261228050500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_578" start="20261228050500 +0100" stop="20261228053500 +0100">
@@ -1270,7 +1270,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
   <programme channel="ch_622" start="20261228033000 +0100" stop="20261228045500 +0100">
     <title lang="cs">Jednorožec k Vianociam</title>
   </programme>
-  <programme channel="ch_622" start="20261228045500 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_622" start="20261228045500 +0100" stop="20261228072500 +0100">
     <title lang="cs">Černobyľ</title>
   </programme>
   <programme channel="ch_622" start="20261228072500 +0100" stop="20261228085500 +0100">
@@ -1576,7 +1576,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
     <desc lang="cs">Dvoudílný dokument odhaluje jeden z největších úspěchů lidstva – Velkou pyramidu v Gíze. Jak mohli starověcí Egypťané vůbec postavit tuto velkolepou hrobku faraona Chufua? Poslední archeologické objevy s pomocí moderní technologie přispívají k poodhalení této záhady. Dokument přináší dechberoucí rekonstrukci realizace nepředstavitelného úkolu a pečlivě promyšleného pracovního postupu, a přitom vysvětluje, jak se díky tomuto dobře zachovalému zázraku starověkého světa navždy změnily egyptská říše, její lid i celý svět.</desc>
     <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_589" start="20261228040500 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_589" start="20261228040500 +0100" stop="20261228060000 +0100">
     <title lang="cs">Válka ve vzduchu</title>
   </programme>
   <programme channel="ch_589" start="20261228060000 +0100" stop="20261228070000 +0100">
@@ -1749,7 +1749,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
   <programme channel="ch_567" start="20261228042500 +0100" stop="20261228045000 +0100">
     <title lang="cs">Ve jménu spravedlnosti (9)</title>
   </programme>
-  <programme channel="ch_567" start="20261228045000 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_567" start="20261228045000 +0100" stop="20261228055500 +0100">
     <title lang="cs">Francouz na pláži Omaha</title>
   </programme>
   <programme channel="ch_567" start="20261228055500 +0100" stop="20261228070000 +0100">
@@ -1869,7 +1869,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
     <desc lang="cs">Agent CIA, známy ako Protagonista, sa zúčastňuje na operácii v kyjevskej opere. Po získaní dôležitého artefaktu je zajatý žoldniermi. Tí ho mučia, a tak mu nezostáva nič iné, len prehltnúť kyanid. Po prebudení zistí, že kyanid bol len skúškou lojality. Jeho tím bol vyvraždený a artefakt zmizol... Po zážitku na prahu smrti je agent CIA, známy ako Protagonista (John David Washington), vybraný do radov temnej vládnej organizácie Tenet: skupiny, ktorej úlohou je zabezpečiť prežitie ľudskej rasy. Protagonista, poverený úlohou vyrovnať sa s desivou, najmodernejšou technológiou a hroziacim útokom z budúcnosti, sa spojí so svojím tajomným novým partnerom Neilom (Robert Pattinson) a sledujú čriepky stôp, ktoré vedú k zlovestnému ruskému oligarchovi Satorovi (Kenneth Branagh). Protagonista preto osloví Satorovu odcudzenú manželku Kat (Elizabeth Debicki), znalkyňu umenia, aby sa dostal do jeho blízkosti. Ide však o preteky s časom, a ako sa dusivé zovretie neviditeľnej hrozby uťahuje, budúcnosť nášho sveta čoraz viac visí na vlásku. Dokážu dvaja agenti, ktorí pracujú samostatne, odvrátiť hroziaci armagedon?</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261228033000 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_623" start="20261228033000 +0100" stop="20261228050000 +0100">
     <title lang="cs">Annapurna: Boj o život</title>
     <desc lang="cs">Horolezec Mateo podniká sólo výstup na Annapurnu, avšak padá a zraňuje sa. Zachraňuje ho Ione, špičková horolezkyňa, ktorá ho ošetruje vo vysokohorskej núdzovej útulni. Už je to rok, čo Mateovi (Javier Rey) zomrela manželka. Nebola to len žena, ku ktorej prídete po práci, navečeriate sa a idete spať. Boli jedno telo a jedna duša. Bola jeho partnerkou v živote aj na lane – pred tromi rokmi sa spolu neúspešne pokúšali zdolať Annapurnu. Nový pokus však už nikdy nepríde, pretože zahynula minulý rok v Alpách. Mateo má napriek tomu pocit, že je stále s ním, a aj preto trénuje na nový výstup na ich osudovú horu. Keď nadišiel ten deň a on sa opäť ocitol v Himalájach, na nič nečakal a rovno sa pustil do výstupu. A rovnako netrpezlivý, ako bol, tak rovnako neúspešný. Čoskoro spadol a teraz leží v bezvedomí pod stenou, kde ho v snehu našla Ione (Patricia López Arnaiz). Ione je tiež horolezkyňa, medzi himalájistami dokonca známa svojimi výkonmi – ako najrýchlejšia zo všetkých zdolala všetky osemtisícovky. Lenže pred tromi mesiacmi, keď dosiahla vrchol tej poslednej, štrnástej, uvedomila si, že si splnila všetky svoje sny. Nemá pred sebou žiadny ďalší životný cieľ, cíti sa úplne vyhorená a prežíva zo dňa na deň v opustenej útulni vysoko v Himalájach, pretože sa nechce vrátiť domov – tam ju čakajú problémy, ktorým nerozumie a ktoré sú jej zároveň ľahostajné. Mateo pri páde utrpel otras mozgu a prišiel aj o zrak, no po niekoľkých dňoch sa jeho stav začína zlepšovať. Vtedy rozpráva, čo všetko preňho táto hora znamená. Nepovedal však, že so sebou nesie popol svojej lásky, ktorý chce rozptýliť na vrchole. Skúsená horolezkyňa ho odhovára od nového pokusu – aspoň na pár dní, kvôli zlej predpovedi. No ráno sa Ione zobudila a chata bola prázdna. Na stole ležal len lístok s odkazom…</desc>
     <category lang="cs">Film</category>
@@ -1976,7 +1976,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
     <desc lang="cs">Keď si kráľovská rodina z Ancadie najme Lilu (Rachel Boston), aby zreštaurovala ich kolotoč ako vianočné prekvapenie pre princovu neter, Lila pracuje s princom po boku, aby kolotoč dokončila do Vianoc. Počas toho si všimnú, že sú si podobnejší, než by si mysleli a pomáhajú si vzájomne v uvedomení si životnej cesty, ktorú im ukazujú ich srdcia. Lilu (Rachel Boston) a jej otca Roya (Stuart Hughes), ktorí sú známi svojimi zručnosťami v reštaurovaní kolotočov, si najme kráľovská rodina z Ancadie, aby prinavrátili pôvodný lesk ich kolotoču, ktorý má byť vianočným darčekom pre neter princa Whitakera (Neal Bledsoe). Hoci Lilin prvý dojem z princa – alebo Whita, ako preferuje byť oslovovaný, nie je najlepší, čoskoro spozná aj jeho inú stránku. Whit dohliada na projekt reštaurovania a ako s Lilou spoločne pracujú, zblíži ich jeho náklonnosť k umeniu. Čím viac času spolu trávia, tým sú si bližší a začínajú sa v nich prebúdzať city. Lila a Whit si tiež vzájomne pomáhajú v uvedomení si životnej cesty, ktorú im ukazujú ich srdcia. Keď je Lila presvedčená, že Whitova kráľovská povinnosť ho vedie k oznámeniu zásnub s predstaviteľkou šľachty na vianočnom večierku, náhle sa rozhodne vrátiť sa domov. Ale želanie vyslovené na kolotočovom koníkovi želaní sa môže ukázať ako vianočné kúzlo potrebné na to, aby sa dve srdcia spojili...</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_618" start="20261228034000 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_618" start="20261228034000 +0100" stop="20261228054000 +0100">
     <title lang="cs">Tanec medzi vločkami</title>
   </programme>
   <programme channel="ch_618" start="20261228054000 +0100" stop="20261228065000 +0100">
@@ -2141,7 +2141,7 @@ Stredoškoláčka Ansiedad má už všetkého po krk. Stará sa o svoju matku, k
   <programme channel="ch_617" start="20261228033000 +0100" stop="20261228041500 +0100">
     <title lang="cs">Vaši Susedia</title>
   </programme>
-  <programme channel="ch_617" start="20261228041500 +0100" stop="20261228045900 +0100">
+  <programme channel="ch_617" start="20261228041500 +0100" stop="20261228051000 +0100">
     <title lang="cs">Horná Dolná (5)</title>
   </programme>
   <programme channel="ch_617" start="20261228051000 +0100" stop="20261228060000 +0100">
