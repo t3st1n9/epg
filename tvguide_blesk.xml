@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-28 07:41:47">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-28 18:29:35">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -320,25 +320,28 @@
     <desc lang="cs">SR (2026) (50 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261229055000 +0100" stop="20261229060000 +0100">
+  <programme channel="ch_619" start="20261229055000 +0100" stop="20261229055500 +0100">
     <title lang="cs">Zázračný miniateliér</title>
   </programme>
-  <programme channel="ch_619" start="20261229060000 +0100" stop="20261229061000 +0100">
+  <programme channel="ch_619" start="20261229055500 +0100" stop="20261229060000 +0100">
+    <title lang="cs">Zázračný miniateliér</title>
+  </programme>
+  <programme channel="ch_619" start="20261229060000 +0100" stop="20261229061500 +0100">
     <title lang="cs">Môj zvierací miláčik</title>
   </programme>
-  <programme channel="ch_619" start="20261229061000 +0100" stop="20261229062000 +0100">
+  <programme channel="ch_619" start="20261229061500 +0100" stop="20261229062500 +0100">
     <title lang="cs">Slimák Maťo a škriatok Klinček</title>
   </programme>
-  <programme channel="ch_619" start="20261229062000 +0100" stop="20261229063000 +0100">
+  <programme channel="ch_619" start="20261229062500 +0100" stop="20261229063500 +0100">
     <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
-  <programme channel="ch_619" start="20261229063000 +0100" stop="20261229064000 +0100">
+  <programme channel="ch_619" start="20261229063500 +0100" stop="20261229064000 +0100">
     <title lang="cs">Bluey</title>
   </programme>
-  <programme channel="ch_619" start="20261229064000 +0100" stop="20261229065000 +0100">
+  <programme channel="ch_619" start="20261229064000 +0100" stop="20261229065500 +0100">
     <title lang="cs">Rodinka líšok a jazvecov</title>
   </programme>
-  <programme channel="ch_619" start="20261229065000 +0100" stop="20261229071500 +0100">
+  <programme channel="ch_619" start="20261229065500 +0100" stop="20261229071500 +0100">
     <title lang="cs">Tiger, ktorý prišiel na čaj</title>
   </programme>
   <programme channel="ch_619" start="20261229071500 +0100" stop="20261229080000 +0100">
@@ -347,31 +350,31 @@
   <programme channel="ch_619" start="20261229080000 +0100" stop="20261229083000 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261229083000 +0100" stop="20261229084000 +0100">
+  <programme channel="ch_619" start="20261229083000 +0100" stop="20261229084500 +0100">
     <title lang="cs">Herbárium</title>
   </programme>
-  <programme channel="ch_619" start="20261229084000 +0100" stop="20261229085500 +0100">
+  <programme channel="ch_619" start="20261229084500 +0100" stop="20261229090000 +0100">
     <title lang="cs">Komu sa nelení, tomu sa zelení</title>
   </programme>
-  <programme channel="ch_619" start="20261229085500 +0100" stop="20261229091500 +0100">
+  <programme channel="ch_619" start="20261229090000 +0100" stop="20261229091500 +0100">
     <title lang="cs">Kto tu býval</title>
   </programme>
-  <programme channel="ch_619" start="20261229091500 +0100" stop="20261229104000 +0100">
+  <programme channel="ch_619" start="20261229091500 +0100" stop="20261229104500 +0100">
     <title lang="cs">Štipku soli (2)</title>
   </programme>
-  <programme channel="ch_619" start="20261229104000 +0100" stop="20261229115000 +0100">
+  <programme channel="ch_619" start="20261229104500 +0100" stop="20261229115500 +0100">
     <title lang="cs">Parížski mohykáni (5)</title>
   </programme>
-  <programme channel="ch_619" start="20261229115000 +0100" stop="20261229122000 +0100">
+  <programme channel="ch_619" start="20261229115500 +0100" stop="20261229122000 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
   <programme channel="ch_619" start="20261229122000 +0100" stop="20261229133000 +0100">
     <title lang="cs">Biele objatie</title>
   </programme>
-  <programme channel="ch_619" start="20261229133000 +0100" stop="20261229142500 +0100">
+  <programme channel="ch_619" start="20261229133000 +0100" stop="20261229142000 +0100">
     <title lang="cs">Pán profesor - Stanislav Párnický</title>
   </programme>
-  <programme channel="ch_619" start="20261229142500 +0100" stop="20261229152500 +0100">
+  <programme channel="ch_619" start="20261229142000 +0100" stop="20261229152500 +0100">
     <title lang="cs">Kamila</title>
   </programme>
   <programme channel="ch_619" start="20261229152500 +0100" stop="20261229162500 +0100">
@@ -596,7 +599,7 @@
   <programme channel="ch_625" start="20261229033000 +0100" stop="20261229040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261229040000 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_625" start="20261229040000 +0100" stop="20261229050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20261229050000 +0100" stop="20261229053000 +0100">
@@ -791,7 +794,7 @@ Medzitým sa hudobník Blake Cutter (IWAN RHEON) nechá presvedčiť svojou smrt
   <programme channel="ch_621" start="20261229020500 +0100" stop="20261229033500 +0100">
     <title lang="cs">Silvestrovské Inkognito</title>
   </programme>
-  <programme channel="ch_621" start="20261229033500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_621" start="20261229033500 +0100" stop="20261229054000 +0100">
     <title lang="cs">Strieborné korčule</title>
   </programme>
   <programme channel="ch_621" start="20261229054000 +0100" stop="20261229063000 +0100">
@@ -917,7 +920,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
   <programme channel="ch_620" start="20261229040500 +0100" stop="20261229044500 +0100">
     <title lang="cs">Top Chef: Najlepší kuchár (5)</title>
   </programme>
-  <programme channel="ch_620" start="20261229044500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_620" start="20261229044500 +0100" stop="20261229061000 +0100">
     <title lang="cs">Vianoce v Bell Harbor</title>
   </programme>
   <programme channel="ch_620" start="20261229061000 +0100" stop="20261229070500 +0100">
@@ -1037,7 +1040,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
     <desc lang="cs">Seriál malých príbehov inšpirovaných skutočnými policajnými zásahmi na základe reálnych výjazdov. Seriál TV JOJ sa inšpiroval policajnými správami o skutočných policajných zásahoch. Policajti riešia od ukradnutých bicyklov či suseda, ktorého pohrýzol pes, až po podozrenia z trestných činov lúpeže peňazí na benzínovej čerpacej stanici či podvody na senioroch, bitky a útoky na manželov alebo rodičov. Veľa prípadov slúži ako výstraha, ako sa nedať podviesť či oklamať zlodejmi a takzvanými profesionálnymi klamármi, ktorí denne pripravujú Slovákov o majetok a úspory. Sú príbehy, ktoré vyvolajú úsmev, lebo sa končia relatívne dobre a zmierlivo, pretože vinník si prizná chybu, ospravedlní sa, prosí kamaráta, suseda, brata o odpustenie a dostane len blokovú pokutu. V seriáli uvidíme veľa známych hereckých tvárí, ktoré sa objavia v úlohách policajtov alebo okradnutých, zbitých či inak poškodených občanov.</desc>
     <category lang="cs">Seriál</category>
   </programme>
-  <programme channel="ch_624" start="20261229032000 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_624" start="20261229032000 +0100" stop="20261229052000 +0100">
     <title lang="cs">Dievča, ktoré sa hralo s ohňom</title>
   </programme>
   <programme channel="ch_624" start="20261229052000 +0100" stop="20261229060500 +0100">
@@ -1192,7 +1195,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
   <programme channel="ch_578" start="20261229033000 +0100" stop="20261229041500 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_578" start="20261229041500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_578" start="20261229041500 +0100" stop="20261229050500 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
   <programme channel="ch_578" start="20261229050500 +0100" stop="20261229052500 +0100">
@@ -1306,7 +1309,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
 Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (RORY CULKIN) sa vydali na svoju posledná lúpež pred tým, než zanechajú zločinný život a začnú žiť počestne. No aj keď všetko do detailov naplánovali, táto akcia sa skončí nešťastne. Na úteku pred políciou hľadajú všetci traja útočisko v obrovskom sklade. Nie sú tam však sami. Keďže sa v týchto priestoroch často konajú nelegálne psie zápasy, číha na nich obrovské nebezpečenstvo – krvilačný bojový pes, ktorý tu jediný zostal po dnešnom zápase a čaká na svojho pána. A s ním sa rozhodne nedá žartovať rovnako ako sa nedá ani s jeho pánom, zločineckým bossom Blueom, ktorého zatiaľ nepoznajú, pretože ešte upratuje ring po psích zápasoch. Všetci traja lupiči majú skúsenosti len s domácimi maznáčikmi, krvilačný bojový pes je však celkom iná liga. Obrovský kanársky mastif vycvičený pre boj a vedený ku krutosti je otvorená hrozba smrti rovnako ako jeho pán Blue, ktorý sa už čochvíľa vráti do skladu a rozpúta peklo. Začne sa boj na život a na smrť.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20261229033000 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_622" start="20261229033000 +0100" stop="20261229061500 +0100">
     <title lang="cs">Posledná hranica</title>
   </programme>
   <programme channel="ch_622" start="20261229061500 +0100" stop="20261229075000 +0100">
@@ -1621,7 +1624,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_589" start="20261229031500 +0100" stop="20261229040500 +0100">
     <title lang="cs">Ztracená tajemství Velké pyramidy (2)</title>
   </programme>
-  <programme channel="ch_589" start="20261229040500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_589" start="20261229040500 +0100" stop="20261229060000 +0100">
     <title lang="cs">Válečné námořnictvo</title>
   </programme>
   <programme channel="ch_589" start="20261229060000 +0100" stop="20261229070000 +0100">
@@ -1792,7 +1795,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_567" start="20261229042500 +0100" stop="20261229044500 +0100">
     <title lang="cs">Ve jménu spravedlnosti (10)</title>
   </programme>
-  <programme channel="ch_567" start="20261229044500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_567" start="20261229044500 +0100" stop="20261229055500 +0100">
     <title lang="cs">Barbarský stát a jednotky SS</title>
   </programme>
   <programme channel="ch_567" start="20261229055500 +0100" stop="20261229070000 +0100">
@@ -1914,7 +1917,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
     <desc lang="cs">Film o mužovi, ktorý sa vzoprel moci sovietskeho impéria a postavil sa mu do cesty. Lekár a politik František Kriegel bol jednou z tvárí pražskej jari. Strhujúci príbeh lekára a politika Františka Kriegla (Tomáš Töpfer) zachytáva dramatické udalosti 21. augusta 1968, kedy bol v noci spoločne s hlavnými predstaviteľmi KSČ (Alexander Dubček, Oldřich Černík, Jozef Smrkovský, Jozef Špaček, Bohumil Šimon) zatknutý a unesený. Bol jediným československým politikom, ktorý sa v zajatí aj pod hrozbou likvidácie postavil Leonidovi Iľjičovi Brežnevovi a nepodpísal Moskovský protokol, dokument, ktorý znamenal súhlas s okupáciou Československa. Filmová dráma v hlavnej úlohe s Tomášom Töpferom odhaľuje hrôzy komunistického režimu so zameraním na hrdinu Pražskej jari a najvyhrotenejší úsek jeho života i novodobých dejín Československa.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261229042000 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_623" start="20261229042000 +0100" stop="20261229050000 +0100">
     <title lang="cs">Rodinné prípady</title>
   </programme>
   <programme channel="ch_623" start="20261229050000 +0100" stop="20261229060000 +0100">
@@ -2027,7 +2030,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_618" start="20261229035000 +0100" stop="20261229042500 +0100">
     <title lang="cs">Smotánka</title>
   </programme>
-  <programme channel="ch_618" start="20261229042500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_618" start="20261229042500 +0100" stop="20261229054000 +0100">
     <title lang="cs">Adela show</title>
   </programme>
   <programme channel="ch_618" start="20261229054000 +0100" stop="20261229063000 +0100">
@@ -2202,7 +2205,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_617" start="20261229024500 +0100" stop="20261229042000 +0100">
     <title lang="cs">Smiechoty</title>
   </programme>
-  <programme channel="ch_617" start="20261229042000 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_617" start="20261229042000 +0100" stop="20261229060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261229060000 +0100" stop="20261229064000 +0100">
@@ -2358,7 +2361,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_651" start="20261229030500 +0100" stop="20261229045500 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261229045500 +0100" stop="20261229045900 +0100">
+  <programme channel="ch_651" start="20261229045500 +0100" stop="20261229060000 +0100">
     <title lang="cs">Aj múdry schybí - Silvester 2006</title>
   </programme>
   <programme channel="ch_651" start="20261229060000 +0100" stop="20261229073000 +0100">
