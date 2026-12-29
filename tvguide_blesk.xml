@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-29 10:23:45">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-29 18:29:38">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -271,11 +271,8 @@
   <programme channel="ch_619" start="20261229184000 +0100" stop="20261229184500 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
-  <programme channel="ch_619" start="20261229184500 +0100" stop="20261229185500 +0100">
+  <programme channel="ch_619" start="20261229184500 +0100" stop="20261229190500 +0100">
     <title lang="cs">Bluey</title>
-  </programme>
-  <programme channel="ch_619" start="20261229185500 +0100" stop="20261229190500 +0100">
-    <title lang="cs">Paddington a jeho dobrodružstvá</title>
   </programme>
   <programme channel="ch_619" start="20261229190500 +0100" stop="20261229191000 +0100">
     <title lang="cs">Fidlibumove pokusy</title>
@@ -283,36 +280,39 @@
   <programme channel="ch_619" start="20261229191000 +0100" stop="20261229194000 +0100">
     <title lang="cs">Dráčik Zog</title>
   </programme>
-  <programme channel="ch_619" start="20261229194000 +0100" stop="20261229200000 +0100">
+  <programme channel="ch_619" start="20261229194000 +0100" stop="20261229195000 +0100">
     <title lang="cs">Môj zvierací miláčik: Príbeh z Galapág</title>
   </programme>
-  <programme channel="ch_619" start="20261229200000 +0100" stop="20261229200700 +0100">
+  <programme channel="ch_619" start="20261229195000 +0100" stop="20261229195700 +0100">
     <title lang="cs">Správy v slovenskom posunkovom jazyku</title>
   </programme>
-  <programme channel="ch_619" start="20261229200700 +0100" stop="20261229201000 +0100">
+  <programme channel="ch_619" start="20261229195700 +0100" stop="20261229200000 +0100">
     <title lang="cs">Informácia pre tipujúcich: KENO 10, Keno Joker, Euromilióny, Euromilióny Joker, Všetko alebo nič</title>
   </programme>
-  <programme channel="ch_619" start="20261229201000 +0100" stop="20261229213500 +0100">
+  <programme channel="ch_619" start="20261229200000 +0100" stop="20261229203000 +0100">
+    <title lang="cs">Putovanie storočím Branislava Tvarožka</title>
+  </programme>
+  <programme channel="ch_619" start="20261229203000 +0100" stop="20261229215500 +0100">
     <title lang="cs">Večný Jožo</title>
   </programme>
-  <programme channel="ch_619" start="20261229213500 +0100" stop="20261229230000 +0100">
+  <programme channel="ch_619" start="20261229215500 +0100" stop="20261229231500 +0100">
     <title lang="cs">Meky</title>
   </programme>
-  <programme channel="ch_619" start="20261229230000 +0100" stop="20261230001800 +0100">
+  <programme channel="ch_619" start="20261229231500 +0100" stop="20261230003700 +0100">
     <title lang="cs">Miro Žbirka Symphonic Night</title>
   </programme>
-  <programme channel="ch_619" start="20261230001800 +0100" stop="20261230001900 +0100">
+  <programme channel="ch_619" start="20261230003700 +0100" stop="20261230003900 +0100">
     <title lang="cs">Hymna SR</title>
   </programme>
-  <programme channel="ch_619" start="20261230001900 +0100" stop="20261230013000 +0100">
+  <programme channel="ch_619" start="20261230003900 +0100" stop="20261230015000 +0100">
     <title lang="cs">Správy</title>
     <desc lang="cs">SR (2026) (50 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261230055500 +0100" stop="20261230060500 +0100">
+  <programme channel="ch_619" start="20261230055500 +0100" stop="20261230060000 +0100">
     <title lang="cs">Zázračný miniateliér</title>
   </programme>
-  <programme channel="ch_619" start="20261230060500 +0100" stop="20261230062000 +0100">
+  <programme channel="ch_619" start="20261230060000 +0100" stop="20261230062000 +0100">
     <title lang="cs">Môj zvierací miláčik: Príbeh z Galapág</title>
   </programme>
   <programme channel="ch_619" start="20261230062000 +0100" stop="20261230063000 +0100">
@@ -339,43 +339,52 @@
   <programme channel="ch_619" start="20261230083000 +0100" stop="20261230084000 +0100">
     <title lang="cs">Herbárium</title>
   </programme>
-  <programme channel="ch_619" start="20261230084000 +0100" stop="20261230085500 +0100">
+  <programme channel="ch_619" start="20261230084000 +0100" stop="20261230090000 +0100">
     <title lang="cs">Komu sa nelení, tomu sa zelení</title>
   </programme>
-  <programme channel="ch_619" start="20261230085500 +0100" stop="20261230092500 +0100">
+  <programme channel="ch_619" start="20261230090000 +0100" stop="20261230092500 +0100">
     <title lang="cs">Vstup zakázaný</title>
   </programme>
   <programme channel="ch_619" start="20261230092500 +0100" stop="20261230105500 +0100">
     <title lang="cs">Štipku soli (3)</title>
   </programme>
-  <programme channel="ch_619" start="20261230105500 +0100" stop="20261230115500 +0100">
+  <programme channel="ch_619" start="20261230105500 +0100" stop="20261230120000 +0100">
     <title lang="cs">Parížski mohykáni (6)</title>
   </programme>
-  <programme channel="ch_619" start="20261230115500 +0100" stop="20261230123000 +0100">
+  <programme channel="ch_619" start="20261230120000 +0100" stop="20261230123000 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261230123000 +0100" stop="20261230142000 +0100">
+  <programme channel="ch_619" start="20261230123000 +0100" stop="20261230141500 +0100">
     <title lang="cs">Silvester 1966</title>
   </programme>
-  <programme channel="ch_619" start="20261230142000 +0100" stop="20261230152000 +0100">
+  <programme channel="ch_619" start="20261230141500 +0100" stop="20261230152500 +0100">
     <title lang="cs">Herečky</title>
   </programme>
-  <programme channel="ch_619" start="20261230152000 +0100" stop="20261230162500 +0100">
+  <programme channel="ch_619" start="20261230152500 +0100" stop="20261230162500 +0100">
     <title lang="cs">Zlatá lýra</title>
   </programme>
-  <programme channel="ch_619" start="20261230162500 +0100" stop="20261230172500 +0100">
+  <programme channel="ch_619" start="20261230162500 +0100" stop="20261230173000 +0100">
     <title lang="cs">Popstory</title>
   </programme>
   <programme channel="ch_619" start="20261230172500 +0100" stop="20261230183000 +0100">
     <title lang="cs">Textári</title>
   </programme>
-  <programme channel="ch_619" start="20261230183000 +0100" stop="20261230184000 +0100">
+  <programme channel="ch_619" start="20261230173000 +0100" stop="20261230183000 +0100">
+    <title lang="cs">Textári</title>
+  </programme>
+  <programme channel="ch_619" start="20261230183000 +0100" stop="20261230184500 +0100">
     <title lang="cs">Večerníček</title>
   </programme>
   <programme channel="ch_619" start="20261230184000 +0100" stop="20261230184500 +0100">
     <title lang="cs">Medvedík Pompon</title>
   </programme>
+  <programme channel="ch_619" start="20261230184500 +0100" stop="20261230185000 +0100">
+    <title lang="cs">Medvedík Pompon</title>
+  </programme>
   <programme channel="ch_619" start="20261230184500 +0100" stop="20261230190000 +0100">
+    <title lang="cs">Bluey</title>
+  </programme>
+  <programme channel="ch_619" start="20261230185000 +0100" stop="20261230190000 +0100">
     <title lang="cs">Bluey</title>
   </programme>
   <programme channel="ch_619" start="20261230190000 +0100" stop="20261230191000 +0100">
@@ -396,7 +405,7 @@
   <programme channel="ch_619" start="20261230211500 +0100" stop="20261230221000 +0100">
     <title lang="cs">Deep Purple - koncert na festivale Wacken Open Air</title>
   </programme>
-  <programme channel="ch_619" start="20261230221000 +0100" stop="20261231000900 +0100">
+  <programme channel="ch_619" start="20261230221000 +0100" stop="20261231001000 +0100">
     <title lang="cs">Black Sabbath naživo: "Gathered in Their Masses"</title>
   </programme>
   <programme channel="ch_625" start="20261229000000 +0100" stop="20261229003000 +0100">
@@ -929,8 +938,6 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
   </programme>
   <programme channel="ch_624" start="20261229000500 +0100" stop="20261229010500 +0100">
     <title lang="cs">Šťastné a krvavé: Vraždy cez Vianoce (8)</title>
-    <desc lang="cs">V roku 2014 počas búrlivej noci uniesli podnikateľa Menachema Starka priamo spred jeho kancelárie v New Yorku. O niekoľko dní našli jeho telo spálené v kontajneri. Brooklynská polícia musí vyriešiť záhadný prípad, ktorý sa odohral počas sviatkov. Mali Starkove vysoké dlhy niečo spoločné s jeho ohavnou vraždou? Skutočné prípady vrážd spáchaných počas vianočných a zimných sviatkov. Dokumentárny seriál o skutočných zločinoch popisuje vraždy, ktoré sa stali počas Vianoc, ale nezabúda ani na iné sviatky, ktoré bývajú plné konfliktov spôsobených rodinnými stretnutiami, napríklad Deň vďakyvzdania. Každá časť rekonštruuje jeden reálny zločin, ktorý narušil sviatočnú atmosféru. Tvorcovia kombinujú hrané rekonštrukcie s výpoveďami vyšetrovateľov, príbuzných obetí a forenzných expertov. Popisujú rodinné tragédie, toxické vzťahy a odhalenie nečakaných páchateľov z okruhu najbližších, ako v prípade prepadnutia počas Dňa vďakyvzdania alebo otravy na Vianoce. Moderuje: Jacqueline Hennessyová.</desc>
-    <category lang="cs">Seriál</category>
   </programme>
   <programme channel="ch_624" start="20261229010500 +0100" stop="20261229015000 +0100">
     <title lang="cs">Policajti v akcii</title>
