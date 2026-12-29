@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-29 02:08:43">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-29 10:23:45">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -309,11 +309,6 @@
     <desc lang="cs">SR (2026) (50 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261230002000 +0100" stop="20261230013000 +0100">
-    <title lang="cs">Správy</title>
-    <desc lang="cs">SR (2026) (50 min)</desc>
-    <category lang="cs">Zprávy</category>
-  </programme>
   <programme channel="ch_619" start="20261230055500 +0100" stop="20261230060500 +0100">
     <title lang="cs">Zázračný miniateliér</title>
   </programme>
@@ -575,7 +570,7 @@
   <programme channel="ch_625" start="20261230033000 +0100" stop="20261230040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20261230040000 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_625" start="20261230040000 +0100" stop="20261230050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20261230050000 +0100" stop="20261230053000 +0100">
@@ -763,7 +758,7 @@ Sir Gawain (DEV PATEL), statočný, ale tvrdohlavý rytier okrúhleho stola a sy
   <programme channel="ch_621" start="20261230034000 +0100" stop="20261230043000 +0100">
     <title lang="cs">Nemocnica (24)</title>
   </programme>
-  <programme channel="ch_621" start="20261230043000 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_621" start="20261230043000 +0100" stop="20261230052000 +0100">
     <title lang="cs">Divoké kone (26)</title>
   </programme>
   <programme channel="ch_621" start="20261230052000 +0100" stop="20261230055500 +0100">
@@ -890,7 +885,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
   <programme channel="ch_620" start="20261230033000 +0100" stop="20261230041500 +0100">
     <title lang="cs">Top Chef: Najlepší kuchár (6)</title>
   </programme>
-  <programme channel="ch_620" start="20261230041500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_620" start="20261230041500 +0100" stop="20261230050000 +0100">
     <title lang="cs">Top Chef: Najlepší kuchár (7)</title>
   </programme>
   <programme channel="ch_620" start="20261230050000 +0100" stop="20261230062500 +0100">
@@ -1035,7 +1030,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
   <programme channel="ch_624" start="20261230040000 +0100" stop="20261230044500 +0100">
     <title lang="cs">Šťastné a krvavé: Vraždy cez Vianoce (8)</title>
   </programme>
-  <programme channel="ch_624" start="20261230044500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_624" start="20261230044500 +0100" stop="20261230063000 +0100">
     <title lang="cs">Princezná D.</title>
   </programme>
   <programme channel="ch_624" start="20261230063000 +0100" stop="20261230065500 +0100">
@@ -1187,7 +1182,7 @@ Majiteľom zvieraťa je však plukovník Kraus von Zillergut (Vladimír Leraus),
   <programme channel="ch_578" start="20261230040000 +0100" stop="20261230044500 +0100">
     <title lang="cs">Soudní síň</title>
   </programme>
-  <programme channel="ch_578" start="20261230044500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_578" start="20261230044500 +0100" stop="20261230050500 +0100">
     <title lang="cs">Krimi</title>
   </programme>
   <programme channel="ch_578" start="20261230050500 +0100" stop="20261230054000 +0100">
@@ -1297,7 +1292,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
     <desc lang="cs">Búrlivý, krásny a tragický príbeh života najväčšej opernej speváčky sveta. Maria Callas, najikonickejšia, legendárna sopranistka a jedinečná svetová operná speváčka. Táto očarujúca, mimoriadna operná diva, ktorá svojím hlasom okúzľovala a dojímala poslucháčov celého sveta, prežíva posledné dni svojho života v Paríži 70. rokov 20. storočia, kde sa konfrontuje so svojou identitou. V roku 1977 žije Maria Callas v parížskom byte so svojim komorníkom Ferrucciom a gazdinou Brunou. Po rokoch prestávky v opernej kariére spôsobenej zhoršujúcim sa zdravím sa pokúša znovu spievať… Film v medzinárodnej koprodukcii Talianska, Čile, Nemecka a Spojených štátov sleduje posledný týždeň jej života, zasväteného hudbe, naplneného spomienkami na skvelú kariéru a komplikovaný osobný život.</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20261230034500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_622" start="20261230034500 +0100" stop="20261230061500 +0100">
     <title lang="cs">Čarovná flauta</title>
   </programme>
   <programme channel="ch_622" start="20261230061500 +0100" stop="20261230074500 +0100">
@@ -1619,7 +1614,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_589" start="20261230033000 +0100" stop="20261230042500 +0100">
     <title lang="cs">Vraždy slavných (1)</title>
   </programme>
-  <programme channel="ch_589" start="20261230042500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_589" start="20261230042500 +0100" stop="20261230060000 +0100">
     <title lang="cs">Bunkr: Poslední dny Adolfa Hitlera</title>
   </programme>
   <programme channel="ch_589" start="20261230060000 +0100" stop="20261230070000 +0100">
@@ -1781,6 +1776,8 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   </programme>
   <programme channel="ch_567" start="20261230024500 +0100" stop="20261230033000 +0100">
     <title lang="cs">Blízká setkání u protinožců (6)</title>
+    <desc lang="cs">Seriál Blízká setkání u protinožců odhaluje dosud neznámé příběhy o pozorování UFO, únosech a dalších paranormálních jevech a přináší mrazivá vyšetřování některých z nejbizarnějších setkání s mimozemšťany všech dob. Od novozélandských Alp po drsné australské vnitrozemí, každá epizoda je nabitá vzácnými záběry, nedávno odtajněnými archivy a hrůzostrašnými svědectvími z první ruky. Očití svědci, odborníci a excentričtí vypravěči se zaměřují na události od nedávných incidentů po desítky let staré záhady a prastaré legendy, když sdílejí děsivé příběhy z nejvýznamnějšího mimozemského hotspotu na Zemi.</desc>
+    <category lang="cs">Dokument</category>
   </programme>
   <programme channel="ch_567" start="20261230033000 +0100" stop="20261230041500 +0100">
     <title lang="cs">Smrtící asteroidy: Záchrana Země</title>
@@ -1788,7 +1785,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_567" start="20261230041500 +0100" stop="20261230044000 +0100">
     <title lang="cs">Ve jménu spravedlnosti (11)</title>
   </programme>
-  <programme channel="ch_567" start="20261230044000 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_567" start="20261230044000 +0100" stop="20261230055500 +0100">
     <title lang="cs">Centrála - Historie antikomunismu</title>
   </programme>
   <programme channel="ch_567" start="20261230055500 +0100" stop="20261230070000 +0100">
@@ -1902,7 +1899,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
     <desc lang="cs">Film opisuje život a hudbu Elvisa Presleyho (Austin Butler) na pozadí komplikovaného, 20-ročného vzťahu s jeho manažérom, Colonelom Tomom Parkerom (Tom Hanks), od Presleyho začiatkov až po jeho hviezdnu slávu. Ústredným bodom tejto cesty je jedna z najvýznamnejších a najvplyvnejších osôb v Elvisovom živote, Priscilla Presley (Olivia DeJonge). Film Baza Luhrmanna Elvis sa ponára do života a hudby Elvisa Presleyho (Austin Butler) a jeho vzťahu s jeho záhadným manažérom, plukovníkom Tomom Parkerom (Tom Hanks). Príbeh sa ponára do komplexnej dynamiky medzi Presleym a Parkerom trvajúcej viac ako 20 rokov, od Presleyho vzostupu k sláve až po jeho neslýchaný úspech, na pozadí rozvíjajúcej sa kultúry a straty nevinnosti v Amerike. Stredobodom tejto cesty je jedna z najvýznamnejších a najvplyvnejších osôb v Elvisovom živote, Priscilla Presley (Olivia DeJonge).</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_623" start="20261230032000 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_623" start="20261230032000 +0100" stop="20261230050000 +0100">
     <title lang="cs">Jeden život: Príbeh Nicholasa Wintona</title>
   </programme>
   <programme channel="ch_623" start="20261230050000 +0100" stop="20261230060000 +0100">
@@ -2035,7 +2032,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_618" start="20261230030500 +0100" stop="20261230043000 +0100">
     <title lang="cs">Zasnežené spomienky</title>
   </programme>
-  <programme channel="ch_618" start="20261230043000 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_618" start="20261230043000 +0100" stop="20261230050000 +0100">
     <title lang="cs">Smotánka</title>
   </programme>
   <programme channel="ch_618" start="20261230050000 +0100" stop="20261230054000 +0100">
@@ -2212,7 +2209,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
     <desc lang="cs">Stres sa najlepšie odbúrava smiechom. Hovorí sa, že naozaj najlepší je ten škodoradostný. Preto ani dnes si nenechajte ujsť smiechoty - komické situácie zachytené domácim videom. Aj dnešným večerom vás bude sprevádzať Vilo Rozboril.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_617" start="20261230041500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_617" start="20261230041500 +0100" stop="20261230060000 +0100">
     <title lang="cs">Zig a Sharko</title>
   </programme>
   <programme channel="ch_617" start="20261230060000 +0100" stop="20261230064500 +0100">
@@ -2371,7 +2368,7 @@ Profesionálni zločinci Walker (JOHN MALKOVICH), Stacy (ADRIEN BRODY) a Gage (R
   <programme channel="ch_651" start="20261230035000 +0100" stop="20261230043500 +0100">
     <title lang="cs">Dereš</title>
   </programme>
-  <programme channel="ch_651" start="20261230043500 +0100" stop="20261230045900 +0100">
+  <programme channel="ch_651" start="20261230043500 +0100" stop="20261230060000 +0100">
     <title lang="cs">Aj múdry schybí - Silvester 2007</title>
   </programme>
   <programme channel="ch_651" start="20261230060000 +0100" stop="20261230075500 +0100">
