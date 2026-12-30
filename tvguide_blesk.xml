@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-30 15:44:36">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-30 21:46:48">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -292,40 +292,40 @@
     <desc lang="cs">SR (2026) (50 min)</desc>
     <category lang="cs">Zprávy</category>
   </programme>
-  <programme channel="ch_619" start="20261231052500 +0100" stop="20261231055500 +0100">
+  <programme channel="ch_619" start="20261231052000 +0100" stop="20261231055000 +0100">
     <title lang="cs">Dekretovo dedičstvo</title>
   </programme>
-  <programme channel="ch_619" start="20261231055500 +0100" stop="20261231065000 +0100">
+  <programme channel="ch_619" start="20261231055000 +0100" stop="20261231064500 +0100">
     <title lang="cs">Na programe televízia</title>
   </programme>
-  <programme channel="ch_619" start="20261231065000 +0100" stop="20261231074500 +0100">
+  <programme channel="ch_619" start="20261231064500 +0100" stop="20261231074500 +0100">
     <title lang="cs">Na programe televízia</title>
   </programme>
-  <programme channel="ch_619" start="20261231074500 +0100" stop="20261231082000 +0100">
+  <programme channel="ch_619" start="20261231074500 +0100" stop="20261231081500 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
-  <programme channel="ch_619" start="20261231082000 +0100" stop="20261231084500 +0100">
+  <programme channel="ch_619" start="20261231081500 +0100" stop="20261231084500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
-  <programme channel="ch_619" start="20261231084500 +0100" stop="20261231091500 +0100">
+  <programme channel="ch_619" start="20261231084500 +0100" stop="20261231091000 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
-  <programme channel="ch_619" start="20261231091500 +0100" stop="20261231094000 +0100">
+  <programme channel="ch_619" start="20261231091000 +0100" stop="20261231093500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
-  <programme channel="ch_619" start="20261231094000 +0100" stop="20261231100500 +0100">
+  <programme channel="ch_619" start="20261231093500 +0100" stop="20261231100500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
   <programme channel="ch_619" start="20261231100500 +0100" stop="20261231103500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
-  <programme channel="ch_619" start="20261231103500 +0100" stop="20261231110500 +0100">
+  <programme channel="ch_619" start="20261231103500 +0100" stop="20261231110000 +0100">
     <title lang="cs">Adele</title>
   </programme>
-  <programme channel="ch_619" start="20261231110500 +0100" stop="20261231114500 +0100">
+  <programme channel="ch_619" start="20261231110000 +0100" stop="20261231114000 +0100">
     <title lang="cs">Beyoncé</title>
   </programme>
-  <programme channel="ch_619" start="20261231114500 +0100" stop="20261231124500 +0100">
+  <programme channel="ch_619" start="20261231114000 +0100" stop="20261231124500 +0100">
     <title lang="cs">Lady Gaga: Tancuj alebo padni</title>
   </programme>
   <programme channel="ch_619" start="20261231124500 +0100" stop="20261231135000 +0100">
@@ -334,13 +334,13 @@
   <programme channel="ch_619" start="20261231135000 +0100" stop="20261231162000 +0100">
     <title lang="cs">Lýra 50</title>
   </programme>
-  <programme channel="ch_619" start="20261231162000 +0100" stop="20261231171500 +0100">
+  <programme channel="ch_619" start="20261231162000 +0100" stop="20261231171000 +0100">
     <title lang="cs">Hana Zagorová v Lucerně</title>
   </programme>
-  <programme channel="ch_619" start="20261231171500 +0100" stop="20261231185000 +0100">
+  <programme channel="ch_619" start="20261231171000 +0100" stop="20261231184500 +0100">
     <title lang="cs">Karel Svoboda - Šťastná léta</title>
   </programme>
-  <programme channel="ch_619" start="20261231185000 +0100" stop="20261231203500 +0100">
+  <programme channel="ch_619" start="20261231184500 +0100" stop="20261231203500 +0100">
     <title lang="cs">Céline Dion na turné Taking Chances</title>
   </programme>
   <programme channel="ch_619" start="20261231203500 +0100" stop="20261231213000 +0100">
