@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-31 02:07:18">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-31 10:07:40">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -255,9 +255,6 @@
   </programme>
   <programme channel="ch_619" start="20270101000000 +0100" stop="20270101000100 +0100">
     <title lang="cs">Hymna SR</title>
-  </programme>
-  <programme channel="ch_619" start="20270101000100 +0100" stop="20270101010000 +0100">
-    <title lang="cs">Iron Maiden: Somewhere Back in Time</title>
   </programme>
   <programme channel="ch_619" start="20270101000100 +0100" stop="20270101010000 +0100">
     <title lang="cs">Iron Maiden: Somewhere Back in Time</title>
@@ -839,7 +836,7 @@ Tridsaťročná spisovateľka Mack (ELIZABETH LAILOVÁ) je vyčerpaná spoločen
   <programme channel="ch_620" start="20270101035000 +0100" stop="20270101045000 +0100">
     <title lang="cs">Silné reči</title>
   </programme>
-  <programme channel="ch_620" start="20270101045000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_620" start="20270101045000 +0100" stop="20270101062000 +0100">
     <title lang="cs">Vtip za stovku - najvtipnejší Silvester</title>
   </programme>
   <programme channel="ch_620" start="20270101062000 +0100" stop="20270101075500 +0100">
@@ -1220,7 +1217,7 @@ Claude a Marie tak budú musieť pod svojou strechou privítať rodičov svojich
 Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrlivých udalostí, veď tieto rodiny pochádzajú z celého sveta a rozhodne ich nespája rovnaká viera ani kultúra. Dokáže sa takáto nesúrodá spoločnosť znášať niekoľko dní pod jednou strechou? Ako sa rodinná oslava bude odvíjať? Dajme sa prekvapiť i pobaviť!</desc>
     <category lang="cs">Film</category>
   </programme>
-  <programme channel="ch_622" start="20270101043000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_622" start="20270101043000 +0100" stop="20270101061500 +0100">
     <title lang="cs">Lietadlá, vlaky a vianočné stromčeky</title>
   </programme>
   <programme channel="ch_622" start="20270101061500 +0100" stop="20270101081500 +0100">
@@ -1543,7 +1540,7 @@ Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrliv�
     <desc lang="cs">Tato třídílná dokumentární série nás zavede zpět do historie a připomene nám šokující okamžiky, kdy se osobnosti veřejného života ocitly uprostřed skandálních vražd. Prezident John Fitzgerald Kennedy, známý jako JFK, byl zavražděn v Dallasu v Texasu během jízdy prezidentské kolony 22. listopadu 1963. John Winston Ono Lennon, anglický zpěvák a skladatel, byl zastřelen před vchodem do svého bydliště v New Yorku 8. prosince 1980. Na rozdíl od předchozích dvou příkladů, se poslední díl zabývá slavnou osobností, která byla obviněna z vraždy, a ne obětí. Orenthal James Simpson byl souzen a zproštěn obvinění z vražd jeho bývalé manželky Nicole Brown Simpson a jejího přítele Ronalda Goldmana. Oběti byly zabity před Brownovým bytovým domem v losangeleské čtvrti Brentwood 12. června 1994. Všechny tři tyto proslulé zločiny vyvolaly konspirační teorie, kontroverzi ohledně podezřelých pachatelů a rozruch ve světových médiích.</desc>
     <category lang="cs">Dokument</category>
   </programme>
-  <programme channel="ch_589" start="20270101042000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_589" start="20270101042000 +0100" stop="20270101060000 +0100">
     <title lang="cs">Studená válka na šachovnici</title>
   </programme>
   <programme channel="ch_589" start="20270101060000 +0100" stop="20270101070500 +0100">
@@ -1718,7 +1715,7 @@ Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrliv�
   <programme channel="ch_567" start="20270101043000 +0100" stop="20270101045000 +0100">
     <title lang="cs">Ve jménu spravedlnosti (13)</title>
   </programme>
-  <programme channel="ch_567" start="20270101045000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_567" start="20270101045000 +0100" stop="20270101060000 +0100">
     <title lang="cs">Zlatý věk: Normané na Sicílii</title>
   </programme>
   <programme channel="ch_567" start="20270101060000 +0100" stop="20270101070000 +0100">
@@ -1837,7 +1834,7 @@ Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrliv�
   <programme channel="ch_623" start="20270101022500 +0100" stop="20270101041000 +0100">
     <title lang="cs">Možné je všetko! - Silvester 2026</title>
   </programme>
-  <programme channel="ch_623" start="20270101041000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_623" start="20270101041000 +0100" stop="20270101050000 +0100">
     <title lang="cs">Silvester so Susedmi</title>
   </programme>
   <programme channel="ch_623" start="20270101050000 +0100" stop="20270101060000 +0100">
@@ -2057,7 +2054,7 @@ Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrliv�
     <desc lang="cs">Susedia opäť slávia Silvester spoločne. Po minuloročnom pokuse o spoločenskú zábavu sa rozhodli stráviť posledný deň roka doma. Pochopiteľne vypukne hádka, v ktorom byte sa bude oslavovať. Nie je to jedno najmä Lászlóvi, ktorý pripravuje prekvapenie - efektný domácky ohňostroj - a potrebuje vedieť, z ktorého balkóna sa naň budú pozerať. Všetci vkladajú veľké nádeje do Silvestrovskej lotérie. Výherný žreb im má priniesť splnenie snov. Podarí sa im vsadiť na správne čísla a ako dopadne experiment s ohňostrojom?</desc>
     <category lang="cs">Seriál</category>
   </programme>
-  <programme channel="ch_617" start="20270101040500 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_617" start="20270101040500 +0100" stop="20270101050000 +0100">
     <title lang="cs">Je to možné?! - Silvester</title>
   </programme>
   <programme channel="ch_617" start="20270101050000 +0100" stop="20270101060000 +0100">
@@ -2210,7 +2207,7 @@ Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrliv�
   <programme channel="ch_651" start="20270101025000 +0100" stop="20270101044000 +0100">
     <title lang="cs">Retro-sexi Silvester</title>
   </programme>
-  <programme channel="ch_651" start="20270101044000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_651" start="20270101044000 +0100" stop="20270101053000 +0100">
     <title lang="cs">Silvestrohity</title>
   </programme>
   <programme channel="ch_651" start="20270101053000 +0100" stop="20270101060000 +0100">
