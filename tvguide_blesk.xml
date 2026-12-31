@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-31 10:07:40">
+<tv source-info-name="Blesk TV Program" source-data-url="https://tvprogram.blesk.cz" generator-info-name="Czech TV EPG Generator" date-generated="2026-12-31 18:23:07">
   <channel id="ch_616">
     <display-name>Jednotka HD</display-name>
   </channel>
@@ -208,7 +208,16 @@
   <programme channel="ch_619" start="20261231081500 +0100" stop="20261231084500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
+  <programme channel="ch_619" start="20261231081500 +0100" stop="20261231084500 +0100">
+    <title lang="cs">DNA popu</title>
+  </programme>
   <programme channel="ch_619" start="20261231084500 +0100" stop="20261231091000 +0100">
+    <title lang="cs">DNA popu</title>
+  </programme>
+  <programme channel="ch_619" start="20261231084500 +0100" stop="20261231091000 +0100">
+    <title lang="cs">DNA popu</title>
+  </programme>
+  <programme channel="ch_619" start="20261231091000 +0100" stop="20261231093500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
   <programme channel="ch_619" start="20261231091000 +0100" stop="20261231093500 +0100">
@@ -217,8 +226,17 @@
   <programme channel="ch_619" start="20261231093500 +0100" stop="20261231100500 +0100">
     <title lang="cs">DNA popu</title>
   </programme>
+  <programme channel="ch_619" start="20261231093500 +0100" stop="20261231100500 +0100">
+    <title lang="cs">DNA popu</title>
+  </programme>
   <programme channel="ch_619" start="20261231100500 +0100" stop="20261231103500 +0100">
     <title lang="cs">DNA popu</title>
+  </programme>
+  <programme channel="ch_619" start="20261231100500 +0100" stop="20261231103500 +0100">
+    <title lang="cs">DNA popu</title>
+  </programme>
+  <programme channel="ch_619" start="20261231103500 +0100" stop="20261231110000 +0100">
+    <title lang="cs">Adele</title>
   </programme>
   <programme channel="ch_619" start="20261231103500 +0100" stop="20261231110000 +0100">
     <title lang="cs">Adele</title>
@@ -226,8 +244,14 @@
   <programme channel="ch_619" start="20261231110000 +0100" stop="20261231114000 +0100">
     <title lang="cs">Beyoncé</title>
   </programme>
+  <programme channel="ch_619" start="20261231110000 +0100" stop="20261231114000 +0100">
+    <title lang="cs">Beyoncé</title>
+  </programme>
   <programme channel="ch_619" start="20261231114000 +0100" stop="20261231124500 +0100">
     <title lang="cs">Lady Gaga: Tancuj alebo padni</title>
+  </programme>
+  <programme channel="ch_619" start="20261231124500 +0100" stop="20261231135000 +0100">
+    <title lang="cs">Audiencia u Kylie Minogue</title>
   </programme>
   <programme channel="ch_619" start="20261231124500 +0100" stop="20261231135000 +0100">
     <title lang="cs">Audiencia u Kylie Minogue</title>
@@ -268,10 +292,10 @@
   <programme channel="ch_619" start="20270101061500 +0100" stop="20270101064000 +0100">
     <title lang="cs">30 rokov na Námestí SNP v Banskej Bystrici</title>
   </programme>
-  <programme channel="ch_619" start="20270101064000 +0100" stop="20270101071000 +0100">
+  <programme channel="ch_619" start="20270101064000 +0100" stop="20270101071500 +0100">
     <title lang="cs">30 rokov na Hlavnej ulici v Košiciach</title>
   </programme>
-  <programme channel="ch_619" start="20270101071000 +0100" stop="20270101074000 +0100">
+  <programme channel="ch_619" start="20270101071500 +0100" stop="20270101074000 +0100">
     <title lang="cs">Živá panoráma</title>
   </programme>
   <programme channel="ch_619" start="20270101074000 +0100" stop="20270101090500 +0100">
@@ -301,6 +325,9 @@
   <programme channel="ch_619" start="20270101180000 +0100" stop="20270101200000 +0100">
     <title lang="cs">Novoročný koncert Slovenskej filharmónie</title>
   </programme>
+  <programme channel="ch_619" start="20270101180000 +0100" stop="20270101200000 +0100">
+    <title lang="cs">Novoročný koncert Slovenskej filharmónie</title>
+  </programme>
   <programme channel="ch_619" start="20270101200000 +0100" stop="20270101200500 +0100">
     <title lang="cs">Sviatočné slovo</title>
   </programme>
@@ -319,8 +346,17 @@
   <programme channel="ch_619" start="20270101224500 +0100" stop="20270101225500 +0100">
     <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Marián Zajíček (Otázka princípov)</title>
   </programme>
+  <programme channel="ch_619" start="20270101224500 +0100" stop="20270101225500 +0100">
+    <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Marián Zajíček (Otázka princípov)</title>
+  </programme>
   <programme channel="ch_619" start="20270101225500 +0100" stop="20270101230500 +0100">
     <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Martin Beck Matuštík (S odkazom Jana Patočku)</title>
+  </programme>
+  <programme channel="ch_619" start="20270101225500 +0100" stop="20270101230500 +0100">
+    <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Martin Beck Matuštík (S odkazom Jana Patočku)</title>
+  </programme>
+  <programme channel="ch_619" start="20270101230500 +0100" stop="20270101231500 +0100">
+    <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Vladimír a Mária Komárovci (Tí, ktorí štípali režim)</title>
   </programme>
   <programme channel="ch_619" start="20270101230500 +0100" stop="20270101231500 +0100">
     <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Vladimír a Mária Komárovci (Tí, ktorí štípali režim)</title>
@@ -328,13 +364,22 @@
   <programme channel="ch_619" start="20270101231500 +0100" stop="20270101232500 +0100">
     <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Kyra Matuštík (Neskrotná)</title>
   </programme>
+  <programme channel="ch_619" start="20270101231500 +0100" stop="20270101232500 +0100">
+    <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Kyra Matuštík (Neskrotná)</title>
+  </programme>
+  <programme channel="ch_619" start="20270101232500 +0100" stop="20270101233500 +0100">
+    <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Tibor Novotka (Rebel proti vlastnej vôli)</title>
+  </programme>
   <programme channel="ch_619" start="20270101232500 +0100" stop="20270101233500 +0100">
     <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Tibor Novotka (Rebel proti vlastnej vôli)</title>
   </programme>
   <programme channel="ch_619" start="20270101233500 +0100" stop="20270101234500 +0100">
     <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Miroslav Lehký (Z hovorcu Charty 77 vyšetrovateľom komunistických zločinov)</title>
   </programme>
-  <programme channel="ch_619" start="20270101234500 +0100" stop="20270102001500 +0100">
+  <programme channel="ch_619" start="20270101233500 +0100" stop="20270101234500 +0100">
+    <title lang="cs">CHARTA 77 - SIGNATÁRI ZO SLOVENSKA: Miroslav Lehký (Z hovorcu Charty 77 vyšetrovateľom komunistických zločinov)</title>
+  </programme>
+  <programme channel="ch_619" start="20270101234500 +0100" stop="20270102001600 +0100">
     <title lang="cs">Le Monde</title>
   </programme>
   <programme channel="ch_625" start="20261231003000 +0100" stop="20261231010000 +0100">
@@ -502,7 +547,7 @@
   <programme channel="ch_625" start="20270101033000 +0100" stop="20270101040000 +0100">
     <title lang="cs">Hl. správy-záznam</title>
   </programme>
-  <programme channel="ch_625" start="20270101040000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_625" start="20270101040000 +0100" stop="20270101050000 +0100">
     <title lang="cs">Záznam TB/Štúdio ta3</title>
   </programme>
   <programme channel="ch_625" start="20270101050000 +0100" stop="20270101053000 +0100">
@@ -720,7 +765,7 @@ Tridsaťročná spisovateľka Mack (ELIZABETH LAILOVÁ) je vyčerpaná spoločen
     <desc lang="cs">Šou, v ktorej nejde v podstate o nič viac, než o zábavu a dobrú náladu. Hudobná skupina Kandráčovci si pozýva do štúdia hostí a kamarátov.</desc>
     <category lang="cs">Zábava</category>
   </programme>
-  <programme channel="ch_621" start="20270101033000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_621" start="20270101033000 +0100" stop="20270101050500 +0100">
     <title lang="cs">Milujem Slovensko Silvester 2026</title>
   </programme>
   <programme channel="ch_621" start="20270101050500 +0100" stop="20270101054000 +0100">
@@ -982,7 +1027,7 @@ Tridsaťročná spisovateľka Mack (ELIZABETH LAILOVÁ) je vyčerpaná spoločen
   <programme channel="ch_624" start="20270101034500 +0100" stop="20270101043000 +0100">
     <title lang="cs">Policajti v akcii</title>
   </programme>
-  <programme channel="ch_624" start="20270101043000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_624" start="20270101043000 +0100" stop="20270101051500 +0100">
     <title lang="cs">Šťastné a krvavé: Vraždy cez Vianoce (11)</title>
   </programme>
   <programme channel="ch_624" start="20270101051500 +0100" stop="20270101060500 +0100">
@@ -1110,7 +1155,7 @@ Tridsaťročná spisovateľka Mack (ELIZABETH LAILOVÁ) je vyčerpaná spoločen
   <programme channel="ch_578" start="20270101031500 +0100" stop="20270101042500 +0100">
     <title lang="cs">Vtip za stovku</title>
   </programme>
-  <programme channel="ch_578" start="20270101042500 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_578" start="20270101042500 +0100" stop="20270101052000 +0100">
     <title lang="cs">Vtip za stovku</title>
   </programme>
   <programme channel="ch_578" start="20270101052000 +0100" stop="20270101054500 +0100">
@@ -1944,7 +1989,7 @@ Je vopred jasné, že takýto obrovský rodinný zraz sa nezaobíde bez búrliv�
   <programme channel="ch_618" start="20270101033500 +0100" stop="20270101042000 +0100">
     <title lang="cs">Diabolský Silvester alebo čo s načatým večerom</title>
   </programme>
-  <programme channel="ch_618" start="20270101042000 +0100" stop="20270101045900 +0100">
+  <programme channel="ch_618" start="20270101042000 +0100" stop="20270101055500 +0100">
     <title lang="cs">Hitovica</title>
   </programme>
   <programme channel="ch_618" start="20270101055500 +0100" stop="20270101064500 +0100">
